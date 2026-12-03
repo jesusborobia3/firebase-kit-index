@@ -1,0 +1,4192 @@
+{
+  "generated": "2026-12-03T18:53:23Z",
+  "shutdown": "2027-03-31",
+  "source": "https://extensions.dev/extensions",
+  "summary": {
+    "extensions": 112,
+    "by_exit": {
+      "none": 109,
+      "publisher_kit": 2,
+      "third_party_kit": 1
+    },
+    "active_installs": 289040,
+    "active_installs_with_route": 147400
+  },
+  "extensions": [
+    {
+      "ref": "firebase/firestore-bigquery-export",
+      "publisher_id": "firebase",
+      "extension_id": "firestore-bigquery-export",
+      "name": "Stream Firestore to BigQuery",
+      "publisher": "Firebase",
+      "description": "Sends realtime, incremental updates from a specified Cloud Firestore collection to BigQuery.",
+      "active_installs": 105000,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/firebase/extensions",
+      "version": "0.3.3",
+      "tags": [],
+      "released": "2026-07-15",
+      "source": "https://github.com/firebase/extensions/tree/1ac8343194b1b009bbfee5d6da492ab499d4d030",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1",
+        "v2"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "publisher_kit",
+        "package": "@firebase-function-kits/firestore-bigquery-export",
+        "text": "A function kit replacement, @firebase-function-kits/firestore-bigquery-export , for this extension is available now and will be maintained after the Extensions shut down. Learn how to install it"
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/firebase/firestore-bigquery-export",
+      "kits": [
+        {
+          "name": "@firebase-function-kits/firestore-bigquery-export",
+          "version": "0.1.3",
+          "description": "Stream a Cloud Firestore collection to BigQuery as a deployable Firebase Function",
+          "date": "2026-12-02",
+          "keywords": [],
+          "url": "https://www.npmjs.com/package/@firebase-function-kits/firestore-bigquery-export",
+          "kind": "official"
+        }
+      ],
+      "guides": [],
+      "exit": "publisher_kit"
+    },
+    {
+      "ref": "firebase/firestore-send-email",
+      "publisher_id": "firebase",
+      "extension_id": "firestore-send-email",
+      "name": "Trigger Email from Firestore",
+      "publisher": "Firebase",
+      "description": "Composes and sends an email based on the contents of a document written to a specified Cloud Firestore collection.",
+      "active_installs": 47300,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/firebase/extensions",
+      "version": "0.2.10",
+      "tags": [],
+      "released": "2026-07-15",
+      "source": "https://github.com/firebase/extensions/tree/1ac8343194b1b009bbfee5d6da492ab499d4d030",
+      "runtimes": [],
+      "functions_api": [
+        "v2"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/firebase/firestore-send-email",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "algolia/firestore-algolia-search",
+      "publisher_id": "algolia",
+      "extension_id": "firestore-algolia-search",
+      "name": "Search Firestore with Algolia",
+      "publisher": "Algolia",
+      "description": "Enables full text search of your Cloud Firestore data with Algolia.",
+      "active_installs": 36700,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/algolia/firestore-algolia-search",
+      "version": "1.3.0",
+      "tags": [
+        "ai",
+        "search",
+        "semantic-search",
+        "vector-search",
+        "text-search"
+      ],
+      "released": "2026-06-25",
+      "source": "https://github.com/algolia/firestore-algolia-search/tree/36c6ebd00e6a2b43cdc6103ee2f54a5a0d8c56fe",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/algolia/firestore-algolia-search",
+      "kits": [
+        {
+          "name": "firestore-algolia-search-kit",
+          "version": "1.0.0",
+          "description": "Firebase Function Kit (Cloud Functions 2nd gen) to sync Cloud Firestore collections to Algolia. Community migration of the algolia/firestore-algolia-search extension v1.3.0 — not an official Algolia package.",
+          "date": "2026-11-09",
+          "keywords": [
+            "firebase",
+            "firebase-function-kit",
+            "function-kit",
+            "cloud-functions",
+            "firestore",
+            "algolia",
+            "search",
+            "firebase-extensions-migration"
+          ],
+          "url": "https://www.npmjs.com/package/firestore-algolia-search-kit",
+          "kind": "third_party"
+        }
+      ],
+      "guides": [],
+      "exit": "third_party_kit"
+    },
+    {
+      "ref": "firebase/storage-resize-images",
+      "publisher_id": "firebase",
+      "extension_id": "storage-resize-images",
+      "name": "Resize Images",
+      "publisher": "Firebase",
+      "description": "Resizes images uploaded to Cloud Storage to a specified size, and optionally keeps or deletes the original image.",
+      "active_installs": 24800,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/firebase/extensions",
+      "version": "0.3.6",
+      "tags": [],
+      "released": "2026-07-15",
+      "source": "https://github.com/firebase/extensions/tree/1ac8343194b1b009bbfee5d6da492ab499d4d030",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/firebase/storage-resize-images",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "stripe/firestore-stripe-payments",
+      "publisher_id": "stripe",
+      "extension_id": "firestore-stripe-payments",
+      "name": "Run Payments with Stripe",
+      "publisher": "Stripe",
+      "description": "Controls access to paid content by syncing your one-time and recurring payments with Firebase Authentication.",
+      "active_installs": 16400,
+      "verified": true,
+      "deprecated": true,
+      "repo": "https://github.com/stripe/stripe-firebase-extensions",
+      "version": "0.3.4",
+      "tags": [],
+      "released": "2023-08-14",
+      "source": "https://github.com/stripe/stripe-firebase-extensions/tree/107031923116d776ace0d33011a28d29e48fe827",
+      "runtimes": [
+        "nodejs14"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/stripe/firestore-stripe-payments",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "firebase/delete-user-data",
+      "publisher_id": "firebase",
+      "extension_id": "delete-user-data",
+      "name": "Delete User Data",
+      "publisher": "Firebase",
+      "description": "Deletes data keyed on a userId from Cloud Firestore, Realtime Database, or Cloud Storage when a user deletes their account.",
+      "active_installs": 10800,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/firebase/extensions",
+      "version": "0.1.30",
+      "tags": [],
+      "released": "2026-07-15",
+      "source": "https://github.com/firebase/extensions/tree/1ac8343194b1b009bbfee5d6da492ab499d4d030",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/firebase/delete-user-data",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "invertase/firestore-stripe-payments",
+      "publisher_id": "invertase",
+      "extension_id": "firestore-stripe-payments",
+      "name": "Run Payments with Stripe",
+      "publisher": "Invertase",
+      "description": "Controls access to paid content by syncing your one-time and recurring payments with Firebase Authentication.",
+      "active_installs": 6700,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/invertase/stripe-firebase-extensions",
+      "version": "0.3.12",
+      "tags": [
+        "payments"
+      ],
+      "released": "2025-07-08",
+      "source": "https://github.com/invertase/stripe-firebase-extensions/tree/96df62858190bac67572a73c75f49f8ec12c4f12",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/invertase/firestore-stripe-payments",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "revenuecat/firestore-revenuecat-purchases",
+      "publisher_id": "revenuecat",
+      "extension_id": "firestore-revenuecat-purchases",
+      "name": "Enable In-App Purchases with RevenueCat",
+      "publisher": "RevenueCat",
+      "description": "Facilitates in-app purchases and subscriptions, controls access to premium content, and syncs purchase information to Firestore.",
+      "active_installs": 5700,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/RevenueCat/firestore-revenuecat-purchases",
+      "version": "0.2.1",
+      "tags": [],
+      "released": "2026-11-24",
+      "source": "https://github.com/RevenueCat/firestore-revenuecat-purchases/tree/52fc851a55fcfd64a10a0ba1c4fdd451742b019c",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "apache-2.0",
+      "hub_kit": {
+        "status": "publisher_kit",
+        "package": "@revenuecat/firestore-revenuecat-purchases",
+        "text": "A function kit replacement, @revenuecat/firestore-revenuecat-purchases , for this extension is available now and will be maintained after the Extensions shut down. Learn how to install it"
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/revenuecat/firestore-revenuecat-purchases",
+      "kits": [
+        {
+          "name": "@revenuecat/firestore-revenuecat-purchases",
+          "version": "1.0.0",
+          "description": "RevenueCat function kit for Cloud Functions for Firebase: syncs purchases and entitlements to Cloud Firestore and Firebase Auth custom claims. Replaces the RevenueCat Firebase Extension.",
+          "date": "2026-11-12",
+          "keywords": [
+            "revenuecat",
+            "firebase",
+            "firebase-function-kit",
+            "cloud-functions",
+            "firestore",
+            "in-app-purchases"
+          ],
+          "url": "https://www.npmjs.com/package/@revenuecat/firestore-revenuecat-purchases",
+          "kind": "third_party"
+        }
+      ],
+      "guides": [],
+      "exit": "publisher_kit"
+    },
+    {
+      "ref": "typesense/firestore-typesense-search",
+      "publisher_id": "typesense",
+      "extension_id": "firestore-typesense-search",
+      "name": "Search Firestore with Typesense",
+      "publisher": "Typesense",
+      "description": "Indexes data from Firestore into Typesense for full-text search",
+      "active_installs": 4500,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/typesense/firestore-typesense-search",
+      "version": "3.0.0",
+      "tags": [],
+      "released": "2026-10-05",
+      "source": "https://github.com/typesense/firestore-typesense-search/tree/b8e04ff3ffaa4fb27015bfb799a360dee80d6014",
+      "runtimes": [],
+      "functions_api": [
+        "v2"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/typesense/firestore-typesense-search",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "firebase/firestore-translate-text",
+      "publisher_id": "firebase",
+      "extension_id": "firestore-translate-text",
+      "name": "Translate Text in Firestore",
+      "publisher": "Firebase",
+      "description": "Translates strings written to a Cloud Firestore collection into multiple languages (uses Cloud Translation API).",
+      "active_installs": 4400,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/firebase/extensions",
+      "version": "0.1.30",
+      "tags": [
+        "ai"
+      ],
+      "released": "2026-07-15",
+      "source": "https://github.com/firebase/extensions/tree/1ac8343194b1b009bbfee5d6da492ab499d4d030",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/firebase/firestore-translate-text",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "mailchimp/mailchimp-firebase-sync",
+      "publisher_id": "mailchimp",
+      "extension_id": "mailchimp-firebase-sync",
+      "name": "Manage Marketing with Mailchimp",
+      "publisher": "Mailchimp",
+      "description": "Syncs user data with a Mailchimp audience for sending personalized email marketing campaigns.",
+      "active_installs": 3500,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/mailchimp/Firebase",
+      "version": "0.5.4",
+      "tags": [],
+      "released": "2023-10-04",
+      "source": "https://github.com/mailchimp/Firebase/tree/a9d2887d439f4c4985bac4751a5e2eae6380603c",
+      "runtimes": [
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/mailchimp/mailchimp-firebase-sync",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "googlecloud/firestore-genai-chatbot",
+      "publisher_id": "googlecloud",
+      "extension_id": "firestore-genai-chatbot",
+      "name": "Build Chatbot with the Gemini API",
+      "publisher": "Google Cloud",
+      "description": "Deploys customizable chatbots using Gemini models and Firestore.",
+      "active_installs": 3100,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/googlecloudplatform/firebase-extensions",
+      "version": "0.1.0",
+      "tags": [
+        "ai",
+        "chatbot-ai",
+        "generative-ai",
+        "text-ai",
+        "generative-ai",
+        "vertex-ai",
+        "generative-models",
+        "llm",
+        "nlp",
+        "google-ai"
+      ],
+      "released": "2026-09-30",
+      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/6b5ea3d0c56ab9c64d109c2d5be0428d0642b8ee",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/googlecloud/firestore-genai-chatbot",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "twilio/send-message",
+      "publisher_id": "twilio",
+      "extension_id": "send-message",
+      "name": "Send Messages with Twilio",
+      "publisher": "Twilio",
+      "description": "Sends a message using the Twilio API based on the contents of a document written to a specified Cloud Firestore collection.",
+      "active_installs": 1800,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/twilio-labs/twilio-firebase-extensions",
+      "version": "0.3.4",
+      "tags": [],
+      "released": "2024-01-24",
+      "source": "https://github.com/twilio-labs/twilio-firebase-extensions/tree/0053d1cc89f06b188e4577096da33c496c930b7f",
+      "runtimes": [
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/twilio/send-message",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "firebase/firestore-counter",
+      "publisher_id": "firebase",
+      "extension_id": "firestore-counter",
+      "name": "Distributed Counter",
+      "publisher": "Firebase",
+      "description": "Records event counters at scale to accommodate high-velocity writes to Cloud Firestore.",
+      "active_installs": 1100,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/firebase/extensions",
+      "version": "0.2.17",
+      "tags": [],
+      "released": "2026-07-15",
+      "source": "https://github.com/firebase/extensions/tree/1ac8343194b1b009bbfee5d6da492ab499d4d030",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/firebase/firestore-counter",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "googlecloud/firestore-multimodal-genai",
+      "publisher_id": "googlecloud",
+      "extension_id": "firestore-multimodal-genai",
+      "name": "Multimodal Tasks with the Gemini API",
+      "publisher": "Google Cloud",
+      "description": "Performs multimodel generative tasks on text and images, customizable with prompt engineering, using Gemini models and Firestore.",
+      "active_installs": 1100,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/googlecloudplatform/firebase-extensions",
+      "version": "1.2.0",
+      "tags": [
+        "ai",
+        "generative-ai",
+        "text-ai",
+        "generative-ai",
+        "vertex-ai",
+        "generative-models",
+        "llm",
+        "nlp",
+        "google-ai"
+      ],
+      "released": "2026-12-01",
+      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/a120ca0f864f720172fdba8eb8260e8ebe6eb504",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/googlecloud/firestore-multimodal-genai",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "kurtweston/functions-auto-stop-billing",
+      "publisher_id": "kurtweston",
+      "extension_id": "functions-auto-stop-billing",
+      "name": "Auto Stop Services",
+      "publisher": "Kurt Weston",
+      "description": "Stops cost overruns by disabling Firebase services when a billing threshold has been reached.",
+      "active_installs": 1000,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/deep-rock-development/auto-stop-firebase-ext",
+      "version": "2.0.0",
+      "tags": [
+        "utilities",
+        "billing",
+        "budget",
+        "cost",
+        "stop",
+        "cease",
+        "disable",
+        "shutdown"
+      ],
+      "released": "2026-06-12",
+      "source": "https://github.com/deep-rock-development/auto-stop-firebase-ext/tree/f1ee9119fa50fcae29a3886e2e6f47b4081c57aa",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/kurtweston/functions-auto-stop-billing",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "meilisearch/firestore-meilisearch",
+      "publisher_id": "meilisearch",
+      "extension_id": "firestore-meilisearch",
+      "name": "Search with Meilisearch",
+      "publisher": "Meilisearch",
+      "description": "Full-text search & Hybrid search enhanced by AI on your Firestore collections with Meilisearch",
+      "active_installs": 900,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/meilisearch/firestore-meilisearch",
+      "version": "0.4.0",
+      "tags": [],
+      "released": "2026-09-30",
+      "source": "https://github.com/meilisearch/firestore-meilisearch/tree/6593e46442dae0ff33b5363afea229009c3527ce",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/meilisearch/firestore-meilisearch",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "elastic/firestore-elastic-app-search",
+      "publisher_id": "elastic",
+      "extension_id": "firestore-elastic-app-search",
+      "name": "Search with Elastic App Search",
+      "publisher": "Elastic",
+      "description": "Syncs documents from a Firestore collection to Elastic App Search to enable full-text search.",
+      "active_installs": 800,
+      "verified": true,
+      "deprecated": false,
+      "repo": "",
+      "version": "0.4.1",
+      "tags": [],
+      "released": "2021-10-07",
+      "source": "",
+      "runtimes": [
+        "nodejs14"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/elastic/firestore-elastic-app-search",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "firebase/firestore-shorten-urls-bitly",
+      "publisher_id": "firebase",
+      "extension_id": "firestore-shorten-urls-bitly",
+      "name": "Shorten URLs in Firestore",
+      "publisher": "Firebase",
+      "description": "Shortens URLs written to a specified Cloud Firestore collection (uses Bitly).",
+      "active_installs": 800,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/firebase/extensions",
+      "version": "0.2.6",
+      "tags": [],
+      "released": "2026-07-15",
+      "source": "https://github.com/firebase/extensions/tree/1ac8343194b1b009bbfee5d6da492ab499d4d030",
+      "runtimes": [],
+      "functions_api": [
+        "v2"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/firebase/firestore-shorten-urls-bitly",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "googlecloud/firestore-vector-search",
+      "publisher_id": "googlecloud",
+      "extension_id": "firestore-vector-search",
+      "name": "Vector Search with Firestore",
+      "publisher": "Google Cloud",
+      "description": "Perform vector similarity search with Firestore",
+      "active_installs": 800,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/googlecloudplatform/firebase-extensions",
+      "version": "0.1.3",
+      "tags": [
+        "ai",
+        "search",
+        "semantic-search",
+        "vector-search",
+        "text-search",
+        "generative-ai",
+        "nlp",
+        "llm",
+        "large-language-models",
+        "gemini",
+        "embeddings",
+        "google-ai",
+        "firestore"
+      ],
+      "released": "2026-03-26",
+      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/99c6b644876d4f78f2167e7cf2473fbb5528c450",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/googlecloud/firestore-vector-search",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "htsuruo/back-up-firestore-to-storage",
+      "publisher_id": "htsuruo",
+      "extension_id": "back-up-firestore-to-storage",
+      "name": "Back up Firestore to Storage",
+      "publisher": "htsuruo",
+      "description": "Exports Firestore documents to Cloud Storage at any scheduled time.",
+      "active_installs": 700,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/htsuruo/firebase-extensions",
+      "version": "0.1.1",
+      "tags": [
+        "utilities"
+      ],
+      "released": "2026-01-31",
+      "source": "https://github.com/htsuruo/firebase-extensions/tree/59d3f9991438101b46549654add29e2e39547848",
+      "runtimes": [],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/htsuruo/back-up-firestore-to-storage",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "invertase/export-user-data",
+      "publisher_id": "invertase",
+      "extension_id": "export-user-data",
+      "name": "Export User Data",
+      "publisher": "Invertase",
+      "description": "Export certain data keyed on a user ID from Firestore, Realtime Database, or Cloud Storage to a Google Cloud Storage bucket.",
+      "active_installs": 700,
+      "verified": true,
+      "deprecated": false,
+      "repo": "",
+      "version": "0.1.0",
+      "tags": [],
+      "released": "2022-10-14",
+      "source": "",
+      "runtimes": [
+        "nodejs14"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/invertase/export-user-data",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "rowy/firestore-user-document",
+      "publisher_id": "rowy",
+      "extension_id": "firestore-user-document",
+      "name": "Firestore User Document",
+      "publisher": "Rowy",
+      "description": "Creates a document in a specified Firestore collection whenever a new user is created in Firebase Authentication. The document is populated with fields that you select from the user record. You can also choose to delete the user's document when the user is deleted from Firebase Authentication.",
+      "active_installs": 700,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/rowyio/firebase-extensions",
+      "version": "0.0.6",
+      "tags": [
+        "utilities"
+      ],
+      "released": "2023-05-10",
+      "source": "https://github.com/rowyio/firebase-extensions/tree/1c991e26aa40a660dc959b38bb6a26144c7199e2",
+      "runtimes": [
+        "nodejs16"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": false,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/rowy/firestore-user-document",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "firebase/firestore-bundle-builder",
+      "publisher_id": "firebase",
+      "extension_id": "firestore-bundle-builder",
+      "name": "Firestore Bundle Builder",
+      "publisher": "Firebase",
+      "description": "Caches publicly available documents in Cloud Firestore data bundles that are served from either Firebase Hosting CDN or from Firebase storage",
+      "active_installs": 600,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/firebase/firestore-bundle-builder",
+      "version": "0.1.7",
+      "tags": [],
+      "released": "2026-12-01",
+      "source": "https://github.com/firebase/firestore-bundle-builder/tree/1034741815452eac2f675ba76fa8e63e984a235c",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/firebase/firestore-bundle-builder",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "mailersend/mailersend-email",
+      "publisher_id": "mailersend",
+      "extension_id": "mailersend-email",
+      "name": "Send email with MailerSend",
+      "publisher": "MailerSend",
+      "description": "Send transactional emails using MailerSend.",
+      "active_installs": 600,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/mailersend/mailersend-firebase",
+      "version": "0.3.0",
+      "tags": [
+        "messaging"
+      ],
+      "released": "2026-04-21",
+      "source": "https://github.com/mailersend/mailersend-firebase/tree/2951b0375d5b03e7ab70d286304947457329511c",
+      "runtimes": [],
+      "functions_api": [
+        "v2"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/mailersend/mailersend-email",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "firebase/rtdb-limit-child-nodes",
+      "publisher_id": "firebase",
+      "extension_id": "rtdb-limit-child-nodes",
+      "name": "Limit Child Nodes",
+      "publisher": "Firebase",
+      "description": "Limits the number of nodes to a specified maximum count in a specified Realtime Database path.",
+      "active_installs": 500,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/firebase/extensions",
+      "version": "0.1.20",
+      "tags": [],
+      "released": "2026-07-15",
+      "source": "https://github.com/firebase/extensions/tree/1ac8343194b1b009bbfee5d6da492ab499d4d030",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/firebase/rtdb-limit-child-nodes",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "googlecloud/storage-extract-image-text",
+      "publisher_id": "googlecloud",
+      "extension_id": "storage-extract-image-text",
+      "name": "Extract Image Text with Cloud Vision AI",
+      "publisher": "Google Cloud",
+      "description": "Extracts text from images and saves to Firestore using Cloud Vision API.",
+      "active_installs": 500,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/googlecloudplatform/firebase-extensions",
+      "version": "0.1.10",
+      "tags": [
+        "ai",
+        "image",
+        "text-extraction",
+        "cloud-vision",
+        "image-recognition",
+        "image-classification",
+        "text-recognition",
+        "character-recognition",
+        "ocr",
+        "google-ai",
+        "cloud-vision-api"
+      ],
+      "released": "2026-12-03",
+      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/c3b399c4bd4c84b5806b9b544bb712cdd04ab1eb",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/googlecloud/storage-extract-image-text",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "googlecloud/speech-to-text",
+      "publisher_id": "googlecloud",
+      "extension_id": "speech-to-text",
+      "name": "Transcribe Speech to Text",
+      "publisher": "Google Cloud",
+      "description": "Transcribes audio files in Cloud Storage to .txt files using Cloud Speech To Text.",
+      "active_installs": 400,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/googlecloudplatform/firebase-extensions",
+      "version": "0.1.10",
+      "tags": [
+        "ai",
+        "speech-to-text",
+        "speech-transcription",
+        "google-ai"
+      ],
+      "released": "2026-12-03",
+      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/c3b399c4bd4c84b5806b9b544bb712cdd04ab1eb",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": false,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/googlecloud/speech-to-text",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "invertase/image-processing-api",
+      "publisher_id": "invertase",
+      "extension_id": "image-processing-api",
+      "name": "Image Processing API",
+      "publisher": "Invertase",
+      "description": "Use this extension to optimize and transform images via a powerful HTTP API with over 30 different image operations to enhance and manipulate your images.",
+      "active_installs": 400,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/invertase/firebase-extensions",
+      "version": "0.2.1",
+      "tags": [],
+      "released": "2025-04-03",
+      "source": "https://github.com/invertase/firebase-extensions/tree/26f6ebcd0cc6c6888c371dc5f87c7dab20504c87",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/invertase/image-processing-api",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "messagebird/firestore-messagebird-send-msg",
+      "publisher_id": "messagebird",
+      "extension_id": "firestore-messagebird-send-msg",
+      "name": "Send Messages with MessageBird",
+      "publisher": "MessageBird",
+      "description": "Sends messages and notifications using the MessageBird Conversations API.",
+      "active_installs": 400,
+      "verified": true,
+      "deprecated": false,
+      "repo": "",
+      "version": "0.2.0",
+      "tags": [],
+      "released": "2021-11-23",
+      "source": "",
+      "runtimes": [
+        "nodejs10"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/messagebird/firestore-messagebird-send-msg",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "pdfplum/firestore-pdf-generator",
+      "publisher_id": "pdfplum",
+      "extension_id": "firestore-pdf-generator",
+      "name": "Generate PDFs with Firestore",
+      "publisher": "PDFPlum",
+      "description": "Generates PDF files from HTML templates and Firestore documents using Puppeteer and Handlebars.js and stores them in Firebase Storage and/or returns them in response.",
+      "active_installs": 400,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/pdfplum/pdfplum",
+      "version": "0.19.0",
+      "tags": [
+        "pdf",
+        "template",
+        "firestore",
+        "pdf-generator",
+        "template-bundle",
+        "html",
+        "css",
+        "javascript",
+        "markdown",
+        "handlebars",
+        "utilities"
+      ],
+      "released": "2025-10-08",
+      "source": "https://github.com/pdfplum/pdfplum/tree/ccdf1993cd868d1dd73d2e7880f7bb08022b8929",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/pdfplum/firestore-pdf-generator",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "stream/auth-chat",
+      "publisher_id": "stream",
+      "extension_id": "auth-chat",
+      "name": "Authenticate with Stream Chat",
+      "publisher": "Stream",
+      "description": "Synchronizes Firebase Authentication users with Stream, and creates and revoke Stream Chat authentication tokens.",
+      "active_installs": 400,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/GetStream/stream-firebase-extensions",
+      "version": "0.2.7",
+      "tags": [],
+      "released": "2026-05-29",
+      "source": "https://github.com/GetStream/stream-firebase-extensions/tree/6291ec1f5796fe93ab3ae66493dfc5da506847ad",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/stream/auth-chat",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "stripe/firestore-stripe-invoices",
+      "publisher_id": "stripe",
+      "extension_id": "firestore-stripe-invoices",
+      "name": "Send Invoices using Stripe",
+      "publisher": "Stripe",
+      "description": "Creates and sends brandable customer invoices using the Stripe payments platform.",
+      "active_installs": 400,
+      "verified": true,
+      "deprecated": true,
+      "repo": "https://github.com/stripe/stripe-firebase-extensions",
+      "version": "0.2.2",
+      "tags": [],
+      "released": "2023-08-14",
+      "source": "https://github.com/stripe/stripe-firebase-extensions/tree/107031923116d776ace0d33011a28d29e48fe827",
+      "runtimes": [
+        "nodejs10"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/stripe/firestore-stripe-invoices",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "googlecloud/text-to-speech",
+      "publisher_id": "googlecloud",
+      "extension_id": "text-to-speech",
+      "name": "Convert Text to Speech",
+      "publisher": "Google Cloud",
+      "description": "Converts Firestore documents to audio files stored in Cloud Storage using Cloud Text to Speech.",
+      "active_installs": 300,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/googlecloudplatform/firebase-extensions",
+      "version": "0.1.10",
+      "tags": [
+        "ai",
+        "text-to-speech",
+        "speech-synthesis",
+        "google-ai",
+        "voice-generation",
+        "speech-generation"
+      ],
+      "released": "2026-12-03",
+      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/c3b399c4bd4c84b5806b9b544bb712cdd04ab1eb",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/googlecloud/text-to-speech",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "jasurbekergashev/firestore-importer",
+      "publisher_id": "jasurbekergashev",
+      "extension_id": "firestore-importer",
+      "name": "Firestore Importer",
+      "publisher": "Jasurbek Ergashev",
+      "description": "Automatically imports JSON and CSV files from Cloud Storage into Firestore collections.",
+      "active_installs": 300,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/JasurbekErgashev/firestore-importer-extension",
+      "version": "0.0.3",
+      "tags": [
+        "utilities"
+      ],
+      "released": "2025-06-16",
+      "source": "https://github.com/JasurbekErgashev/firestore-importer-extension/tree/45259197e1a52a6fe3f26bb66b07cf8ffc688c27",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/jasurbekergashev/firestore-importer",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "jauntybrain/firebase-flow-links",
+      "publisher_id": "jauntybrain",
+      "extension_id": "firebase-flow-links",
+      "name": "FlowLinks - Dynamic Links Alternative",
+      "publisher": "jauntybrain",
+      "description": "A powerful alternative to Dynamic Links.",
+      "active_installs": 300,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/jauntybrain/flow-links-extension",
+      "version": "0.1.6",
+      "tags": [
+        "marketing",
+        "utilities"
+      ],
+      "released": "2026-01-06",
+      "source": "https://github.com/jauntybrain/flow-links-extension/tree/7a7470a7a3dd9db2e02314bdaba1b02a5704641e",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/jauntybrain/firebase-flow-links",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "shiftescape/firestore-chatgpt-bot",
+      "publisher_id": "shiftescape",
+      "extension_id": "firestore-chatgpt-bot",
+      "name": "Chatbot with ChatGPT",
+      "publisher": "shiftEscape",
+      "description": "Deploy customizable chatbots using ChatGPT API and Cloud Firestore.",
+      "active_installs": 300,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/shiftEscape/firebase-extensions",
+      "version": "1.0.1",
+      "tags": [
+        "ai",
+        "chatgpt",
+        "chatbot-api",
+        "generative-ai",
+        "text-ai",
+        "language-ai",
+        "large-language-models",
+        "conversational-ai",
+        "llm",
+        "nlp",
+        "open-ai"
+      ],
+      "released": "2025-09-21",
+      "source": "https://github.com/shiftEscape/firebase-extensions/tree/16defed9fb687eac493c0c797bd8dac55cb021da",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/shiftescape/firestore-chatgpt-bot",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "adamnathanlewis/ext-firestore-soft-deletes",
+      "publisher_id": "adamnathanlewis",
+      "extension_id": "ext-firestore-soft-deletes",
+      "name": "Firestore Soft Deletes",
+      "publisher": "adamnathanlewis",
+      "description": "When firestore records are deleted, an exact copy of the deleted document is created in a separate collection.",
+      "active_installs": 200,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/adamnathanlewis/ext-firestore-soft-deletes",
+      "version": "1.0.0",
+      "tags": [],
+      "released": "2023-05-05",
+      "source": "https://github.com/adamnathanlewis/ext-firestore-soft-deletes/tree/720e84c43a8a55a017431ad4a93ff22361aef5d6",
+      "runtimes": [
+        "nodejs16"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": false,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/adamnathanlewis/ext-firestore-soft-deletes",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "djawadi/http-export-sheets",
+      "publisher_id": "djawadi",
+      "extension_id": "http-export-sheets",
+      "name": "Save Forms to Google Sheets",
+      "publisher": "djawadi",
+      "description": "Easily save the data from landing pages or contact forms directly into a Google Spreadsheet.",
+      "active_installs": 200,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/amin3mej/firebase-http-export-sheets",
+      "version": "0.2.0",
+      "tags": [
+        "utilities"
+      ],
+      "released": "2024-02-02",
+      "source": "https://github.com/amin3mej/firebase-http-export-sheets/tree/15af7c02d49a2f480ee6e00d88581137cf7f0f11",
+      "runtimes": [
+        "nodejs16"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/djawadi/http-export-sheets",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "googlecloud/bigquery-firestore-export",
+      "publisher_id": "googlecloud",
+      "extension_id": "bigquery-firestore-export",
+      "name": "Export BigQuery to Firestore",
+      "publisher": "Google Cloud",
+      "description": "Schedules BigQuery queries and exports the results to Firestore.",
+      "active_installs": 200,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/googlecloudplatform/firebase-extensions",
+      "version": "0.2.2",
+      "tags": [
+        "utilities"
+      ],
+      "released": "2026-03-02",
+      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/02b12c7c61c4ac7d7e0be1df966f2610e8c25fc2",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/googlecloud/bigquery-firestore-export",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "nickschaefer/storage-generate-thumbnails",
+      "publisher_id": "nickschaefer",
+      "extension_id": "storage-generate-thumbnails",
+      "name": "Generate Thumbnails",
+      "publisher": "Nick Schaefer",
+      "description": "Create thumbnails from videos uploaded to Cloud Storage",
+      "active_installs": 200,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/naturalnick/firebase-extension-generate-thumbnails",
+      "version": "0.0.4",
+      "tags": [
+        "utilities",
+        "videos",
+        "images",
+        "thumbnails"
+      ],
+      "released": "2024-09-23",
+      "source": "https://github.com/naturalnick/firebase-extension-generate-thumbnails/tree/5e6d51e38b9e78138caae82b56f1cd6fe88eb647",
+      "runtimes": [
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/nickschaefer/storage-generate-thumbnails",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "nushio/historian",
+      "publisher_id": "nushio",
+      "extension_id": "historian",
+      "name": "Historian",
+      "publisher": "Nushio",
+      "description": "Store your Firestore document history in a subcollection.",
+      "active_installs": 200,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/nushio/historian",
+      "version": "0.3.0",
+      "tags": [
+        "utilities"
+      ],
+      "released": "2026-01-21",
+      "source": "https://github.com/nushio/historian/tree/1edec889c0ab8c897e5b2362e894f8a037674ab9",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/nushio/historian",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "pdfplum/http-pdf-generator",
+      "publisher_id": "pdfplum",
+      "extension_id": "http-pdf-generator",
+      "name": "Generate PDFs via HTTP",
+      "publisher": "PDFPlum",
+      "description": "Generates PDF files from HTML templates and HTTP calls using Puppeteer and Handlebars.js and stores them in Firebase Storage and/or returns them in response.",
+      "active_installs": 200,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/pdfplum/pdfplum",
+      "version": "0.19.0",
+      "tags": [
+        "pdf",
+        "template",
+        "firestore",
+        "pdf-generator",
+        "template-bundle",
+        "html",
+        "css",
+        "javascript",
+        "markdown",
+        "handlebars",
+        "utilities"
+      ],
+      "released": "2025-10-08",
+      "source": "https://github.com/pdfplum/pdfplum/tree/ccdf1993cd868d1dd73d2e7880f7bb08022b8929",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/pdfplum/http-pdf-generator",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "twilio/sendgrid-sync-contacts",
+      "publisher_id": "twilio",
+      "extension_id": "sendgrid-sync-contacts",
+      "name": "Sync Contacts with SendGrid",
+      "publisher": "Twilio",
+      "description": "Keeps a Firestore collection of contact data synced with a SendGrid Marketing Campaign contacts list",
+      "active_installs": 200,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/twilio-labs/twilio-firebase-extensions",
+      "version": "0.1.4",
+      "tags": [],
+      "released": "2024-01-29",
+      "source": "https://github.com/twilio-labs/twilio-firebase-extensions/tree/bb6b895d9671f4ed122c9ad192fd35d3eff82907",
+      "runtimes": [
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/twilio/sendgrid-sync-contacts",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "50fifty/auth-scheduled-backup",
+      "publisher_id": "50fifty",
+      "extension_id": "auth-scheduled-backup",
+      "name": "Backup Users to Cloud Storage",
+      "publisher": "50Fifty",
+      "description": "Schedule a daily/weekly/monthly backup of your Firebase Authentication users to a Cloud Storage bucket.",
+      "active_installs": 100,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/50Fifty/auth-scheduled-backup",
+      "version": "1.0.2",
+      "tags": [
+        "auth",
+        "backup",
+        "scheduled",
+        "cron",
+        "cloud",
+        "storage",
+        "bucket"
+      ],
+      "released": "2024-04-23",
+      "source": "https://github.com/50Fifty/auth-scheduled-backup/tree/7a35860bab13a5419dbad012bdba4feaff4b10e4",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/50fifty/auth-scheduled-backup",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "gavinsawyer/firebase-web-authn",
+      "publisher_id": "gavinsawyer",
+      "extension_id": "firebase-web-authn",
+      "name": "Authenticate with WebAuthn",
+      "publisher": "Gavin Sawyer",
+      "description": "Adds support for biometrics as a primary or multi-factor auth provider using WebAuthn passkeys.",
+      "active_installs": 100,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/gavinsawyer/firebase-web-authn",
+      "version": "10.4.2",
+      "tags": [
+        "utilities"
+      ],
+      "released": "2024-10-11",
+      "source": "https://github.com/gavinsawyer/firebase-web-authn/tree/7eebfca78b5dd06e5762ed2be1c655c5d105c919",
+      "runtimes": [
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/gavinsawyer/firebase-web-authn",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "googlecloud/firestore-incremental-capture",
+      "publisher_id": "googlecloud",
+      "extension_id": "firestore-incremental-capture",
+      "name": "Firestore Incremental Backup Stream",
+      "publisher": "Google Cloud",
+      "description": "Offers a cost-effective, flexible disaster recovery mechanism for Firestore.",
+      "active_installs": 100,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/googlecloudplatform/firebase-extensions",
+      "version": "0.1.0",
+      "tags": [],
+      "released": "2026-12-02",
+      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/d802fcaba447f5a10970893f45151cfa04285133",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/googlecloud/firestore-incremental-capture",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "googlecloud/firestore-semantic-search",
+      "publisher_id": "googlecloud",
+      "extension_id": "firestore-semantic-search",
+      "name": "Semantic Search with Vertex AI",
+      "publisher": "Google Cloud",
+      "description": "Search for semantically similar text documents in Firestore with Gemini API and Vertex AI Matching Engine.",
+      "active_installs": 100,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/googlecloudplatform/firebase-extensions",
+      "version": "0.2.0",
+      "tags": [
+        "ai",
+        "search",
+        "semantic-search",
+        "vector-search",
+        "text-search",
+        "nlp",
+        "llm",
+        "large-language-models",
+        "palm",
+        "embeddings",
+        "google-ai"
+      ],
+      "released": "2026-12-02",
+      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/d802fcaba447f5a10970893f45151cfa04285133",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1",
+        "v2"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/googlecloud/firestore-semantic-search",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "googlecloud/storage-label-images",
+      "publisher_id": "googlecloud",
+      "extension_id": "storage-label-images",
+      "name": "Label Images with Cloud Vision AI",
+      "publisher": "Google Cloud",
+      "description": "Extracts labels from images and saves to Firestore using Cloud Vision API.",
+      "active_installs": 100,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/googlecloudplatform/firebase-extensions",
+      "version": "0.1.11",
+      "tags": [
+        "ai",
+        "videos",
+        "cloud-vision",
+        "image-recognition",
+        "image-classification",
+        "google-ai",
+        "cloud-vision-api"
+      ],
+      "released": "2026-12-03",
+      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/c3b399c4bd4c84b5806b9b544bb712cdd04ab1eb",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/googlecloud/storage-label-images",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "googlemapsplatform/firestore-geocode-address",
+      "publisher_id": "googlemapsplatform",
+      "extension_id": "firestore-geocode-address",
+      "name": "Geocode Address in Firestore",
+      "publisher": "Google Maps Platform",
+      "description": "Geocodes addresses in Firestore and finds the best route between two addresses using the Geocoding and Distance Matrix APIs by Google Maps Platform.",
+      "active_installs": 100,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/googlemaps/gmp-firebase-extensions",
+      "version": "0.1.3",
+      "tags": [
+        "utilities",
+        "google-maps",
+        "location",
+        "logistics"
+      ],
+      "released": "2024-01-30",
+      "source": "https://github.com/googlemaps/gmp-firebase-extensions/tree/cb1360cd6e8a0b09dd18069787370c6e104fd09e",
+      "runtimes": [
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/googlemapsplatform/firestore-geocode-address",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "grid/grid-cms",
+      "publisher_id": "grid",
+      "extension_id": "grid-cms",
+      "name": "GRID/CMS",
+      "publisher": "GRID",
+      "description": "Add simple CMS for your project.",
+      "active_installs": 100,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/gridws/grid-cms-extension",
+      "version": "1.2.1",
+      "tags": [
+        "utilities",
+        "auth",
+        "firestore",
+        "storage",
+        "cms"
+      ],
+      "released": "2024-08-22",
+      "source": "https://github.com/gridws/grid-cms-extension/tree/5693ff17d264ac9e5dd07a0685600607bae0229b",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/grid/grid-cms",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "jigsaw/firestore-perspective-toxicity",
+      "publisher_id": "jigsaw",
+      "extension_id": "firestore-perspective-toxicity",
+      "name": "Analyze Comment Toxicity with Perspective API",
+      "publisher": "Jigsaw",
+      "description": "Analyze the perceived impact the text of a comment might have on a conversation using Perspective API.",
+      "active_installs": 100,
+      "verified": true,
+      "deprecated": false,
+      "repo": "",
+      "version": "0.1.6",
+      "tags": [],
+      "released": "2022-08-09",
+      "source": "",
+      "runtimes": [
+        "nodejs10"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/jigsaw/firestore-perspective-toxicity",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "mark/storage-googledrive-export",
+      "publisher_id": "mark",
+      "extension_id": "storage-googledrive-export",
+      "name": "Export Storage Files to Google Drive",
+      "publisher": "Mark",
+      "description": "Exports cloud storage files to google drive in real-time.",
+      "active_installs": 100,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/marknesh/storage-googledrive-export",
+      "version": "2.0.3",
+      "tags": [
+        "utilities"
+      ],
+      "released": "2025-07-23",
+      "source": "https://github.com/marknesh/storage-googledrive-export/tree/4217330766182b103f4ab08828f29fad2d55b075",
+      "runtimes": [
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/mark/storage-googledrive-export",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "moralis/moralis-streams",
+      "publisher_id": "moralis",
+      "extension_id": "moralis-streams",
+      "name": "Stream Blockchain Events to Firestore",
+      "publisher": "Moralis",
+      "description": "Synchronize Blockchain state with your app easily.",
+      "active_installs": 100,
+      "verified": true,
+      "deprecated": false,
+      "repo": "",
+      "version": "0.1.16",
+      "tags": [],
+      "released": "2023-04-05",
+      "source": "",
+      "runtimes": [
+        "nodejs14"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/moralis/moralis-streams",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "msg91/msg91-send-msg",
+      "publisher_id": "msg91",
+      "extension_id": "msg91-send-msg",
+      "name": "Send Messages with MSG91",
+      "publisher": "MSG91",
+      "description": "Best solution for sending cost effective SMS from firebase.",
+      "active_installs": 100,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/Walkover-Web-Solution/MSG91-Firebase",
+      "version": "0.0.5",
+      "tags": [
+        "marketing",
+        "messaging"
+      ],
+      "released": "2026-08-17",
+      "source": "https://github.com/Walkover-Web-Solution/MSG91-Firebase/tree/a5cafbd168ff3887d10fe62eaa699bd0f28bbc86",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/msg91/msg91-send-msg",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "yaman/firestore-connect-document",
+      "publisher_id": "yaman",
+      "extension_id": "firestore-connect-document",
+      "name": "Connect Firestore Document",
+      "publisher": "Yaman",
+      "description": "Keeps denormalized data in sync between two collections in Cloud Firestore, simplifies data maintenance across multiple documents and reduces the risk of data inconsistency.",
+      "active_installs": 100,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/yamankatby/firebase-extensions",
+      "version": "0.0.8",
+      "tags": [
+        "utilities"
+      ],
+      "released": "2023-05-10",
+      "source": "https://github.com/yamankatby/firebase-extensions/tree/298a979afe0de5c6355c5af058beeff46f2fe52f",
+      "runtimes": [
+        "nodejs16"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": false,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/yaman/firestore-connect-document",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "googlemapsplatform/firestore-validate-address",
+      "publisher_id": "googlemapsplatform",
+      "extension_id": "firestore-validate-address",
+      "name": "Validate Address in Firestore",
+      "publisher": "Google Maps Platform",
+      "description": "Validates addresses in Firestore using the Address Validation API by Google Maps Platform.",
+      "active_installs": 90,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/googlemaps/gmp-firebase-extensions",
+      "version": "0.1.3",
+      "tags": [
+        "utilities",
+        "shipping",
+        "google-maps",
+        "location",
+        "logistics"
+      ],
+      "released": "2024-01-30",
+      "source": "https://github.com/googlemaps/gmp-firebase-extensions/tree/cb1360cd6e8a0b09dd18069787370c6e104fd09e",
+      "runtimes": [
+        "nodejs16",
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/googlemapsplatform/firestore-validate-address",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "jauntybrain/storage-detect-objects",
+      "publisher_id": "jauntybrain",
+      "extension_id": "storage-detect-objects",
+      "name": "Detect Objects with Cloud Vision AI",
+      "publisher": "jauntybrain",
+      "description": "Detects multiple objects in provided images and saves them to Firestore using Cloud Vision API.",
+      "active_installs": 90,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/jauntybrain/firebase-object-detection-ext",
+      "version": "0.1.0",
+      "tags": [
+        "ai",
+        "images",
+        "cloud-vision",
+        "object-detection",
+        "image-recognition",
+        "image-classification",
+        "google-ai",
+        "cloud-vision-api"
+      ],
+      "released": "2023-08-20",
+      "source": "https://github.com/jauntybrain/firebase-object-detection-ext/tree/e9549a594512a10922e023af7838ef9c3c392cc6",
+      "runtimes": [
+        "nodejs16"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/jauntybrain/storage-detect-objects",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "stream/auth-activity-feeds",
+      "publisher_id": "stream",
+      "extension_id": "auth-activity-feeds",
+      "name": "Authenticate with Stream Feeds",
+      "publisher": "Stream",
+      "description": "Synchronizes Firebase Authentication users with Stream, and creates Stream Activity Feed authentication tokens.",
+      "active_installs": 90,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/GetStream/stream-firebase-extensions",
+      "version": "0.2.7",
+      "tags": [],
+      "released": "2026-05-29",
+      "source": "https://github.com/GetStream/stream-firebase-extensions/tree/6291ec1f5796fe93ab3ae66493dfc5da506847ad",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/stream/auth-activity-feeds",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "cloudflare/cloudflare-turnstile-app-check-provider",
+      "publisher_id": "cloudflare",
+      "extension_id": "cloudflare-turnstile-app-check-provider",
+      "name": "Cloudflare Turnstile App Check Provider",
+      "publisher": "Cloudflare",
+      "description": "The Cloudflare Turnstile App Check Provider for Firebase.",
+      "active_installs": 80,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/cloudflare/turnstile-firebase-app-check-provider",
+      "version": "0.1.0",
+      "tags": [
+        "cloudflare",
+        "turnstile",
+        "appcheck",
+        "appcheck-provider"
+      ],
+      "released": "2024-07-10",
+      "source": "https://github.com/cloudflare/turnstile-firebase-app-check-provider/tree/d50a9855b424f8fc7d56626e77e3f4fbd3d81118",
+      "runtimes": [
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/cloudflare/cloudflare-turnstile-app-check-provider",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "googlecloud/storage-label-videos",
+      "publisher_id": "googlecloud",
+      "extension_id": "storage-label-videos",
+      "name": "Label Videos with Cloud Video AI",
+      "publisher": "Google Cloud",
+      "description": "Extracts labels from videos and saves to Cloud Storage using Cloud Video Intelligence API.",
+      "active_installs": 80,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/googlecloudplatform/firebase-extensions",
+      "version": "0.1.7",
+      "tags": [
+        "ai",
+        "cloud-video",
+        "video-recognition",
+        "video-classification",
+        "google-ai",
+        "video-intelligence-api"
+      ],
+      "released": "2026-12-03",
+      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/c3b399c4bd4c84b5806b9b544bb712cdd04ab1eb",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/googlecloud/storage-label-videos",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "invertase/firestore-stripe-invoices",
+      "publisher_id": "invertase",
+      "extension_id": "firestore-stripe-invoices",
+      "name": "Send Invoices using Stripe",
+      "publisher": "Invertase",
+      "description": "Creates and sends brandable customer invoices using the Stripe payments platform.",
+      "active_installs": 80,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/invertase/stripe-firebase-extensions",
+      "version": "0.2.7",
+      "tags": [
+        "payments"
+      ],
+      "released": "2025-04-10",
+      "source": "https://github.com/invertase/stripe-firebase-extensions/tree/c1e37af56b6b6f825dfbfbaa5035beacbbfd97c0",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/invertase/firestore-stripe-invoices",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "mskvitalii/auth-send-message-to-slack",
+      "publisher_id": "mskvitalii",
+      "extension_id": "auth-send-message-to-slack",
+      "name": "Message to Slack on auth",
+      "publisher": "mskVitalii",
+      "description": "Sends a message to your Slack channel once a new user is created in Firebase Authentication.",
+      "active_installs": 80,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/mskVitalii/auth-send-message-to-slack",
+      "version": "0.0.2",
+      "tags": [
+        "auth",
+        "messaging",
+        "slack"
+      ],
+      "released": "2026-01-18",
+      "source": "https://github.com/mskVitalii/auth-send-message-to-slack/tree/6c85a945917ea08baa4d63c886d686b8aa73794d",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/mskvitalii/auth-send-message-to-slack",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "customerio/sync-customerio",
+      "publisher_id": "customerio",
+      "extension_id": "sync-customerio",
+      "name": "Sync contacts with Customer.io",
+      "publisher": "Customer.io",
+      "description": "Sync customers to Customer.io for sending transactional and marketing emails, push, and in-app messages.",
+      "active_installs": 70,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/customerio/customerio-firebase-extensions",
+      "version": "0.0.1",
+      "tags": [
+        "marketing",
+        "messaging"
+      ],
+      "released": "2023-04-27",
+      "source": "https://github.com/customerio/customerio-firebase-extensions/tree/887b98b494772b6e7b1aab1ed688aa8f414b59d6",
+      "runtimes": [
+        "nodejs16"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/customerio/sync-customerio",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "mark/auth-send-message-to-telegram",
+      "publisher_id": "mark",
+      "extension_id": "auth-send-message-to-telegram",
+      "name": "Send Message to Telegram",
+      "publisher": "Mark",
+      "description": "Sends a message to your telegram bot once a new user is created.",
+      "active_installs": 60,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/marknesh/auth-send-message-to-telegram",
+      "version": "0.0.6",
+      "tags": [
+        "messaging"
+      ],
+      "released": "2026-11-08",
+      "source": "https://github.com/marknesh/auth-send-message-to-telegram/tree/8d8b2393d10ee3aa027f926f0d4ba2ffcb119ed4",
+      "runtimes": [
+        "nodejs16"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/mark/auth-send-message-to-telegram",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "vonage/firestore-vonage-video-express",
+      "publisher_id": "vonage",
+      "extension_id": "firestore-vonage-video-express",
+      "name": "Create Multiparty Video Calls",
+      "publisher": "Vonage",
+      "description": "Quickly build sophisticated live video apps with many participants.",
+      "active_installs": 60,
+      "verified": true,
+      "deprecated": false,
+      "repo": "",
+      "version": "0.2.3",
+      "tags": [],
+      "released": "2022-10-07",
+      "source": "",
+      "runtimes": [
+        "nodejs14"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/vonage/firestore-vonage-video-express",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "htsuruo/trigger-github-issues-from-crashlytics",
+      "publisher_id": "htsuruo",
+      "extension_id": "trigger-github-issues-from-crashlytics",
+      "name": "Trigger GitHub issues from Crashlytics",
+      "publisher": "htsuruo",
+      "description": "Automatically creates GitHub Issues triggered by Crashlytics alerts.",
+      "active_installs": 40,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/htsuruo/firebase-extensions",
+      "version": "1.0.0",
+      "tags": [
+        "utilities"
+      ],
+      "released": "2025-05-29",
+      "source": "https://github.com/htsuruo/firebase-extensions/tree/23dc5d1e2f59bfdda41e86164c1b2b330ee4030b",
+      "runtimes": [],
+      "functions_api": [
+        "v2"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/htsuruo/trigger-github-issues-from-crashlytics",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "snap/snapchat-login",
+      "publisher_id": "snap",
+      "extension_id": "snapchat-login",
+      "name": "Authenticate with Snap Login Kit",
+      "publisher": "Snap",
+      "description": "Signs in using Snapchat as the identity provider.",
+      "active_installs": 40,
+      "verified": true,
+      "deprecated": false,
+      "repo": "",
+      "version": "0.1.0",
+      "tags": [],
+      "released": "2022-05-10",
+      "source": "",
+      "runtimes": [
+        "nodejs12"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/snap/snapchat-login",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "stream/firestore-activity-feeds",
+      "publisher_id": "stream",
+      "extension_id": "firestore-activity-feeds",
+      "name": "Sync Firestore with Activity Feeds",
+      "publisher": "Stream",
+      "description": "Populates Stream Activity feeds using documents in a Firestore.",
+      "active_installs": 40,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/GetStream/stream-firebase-extensions",
+      "version": "0.2.7",
+      "tags": [],
+      "released": "2026-05-29",
+      "source": "https://github.com/GetStream/stream-firebase-extensions/tree/6291ec1f5796fe93ab3ae66493dfc5da506847ad",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/stream/firestore-activity-feeds",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "alexmamo/firestore-document-size",
+      "publisher_id": "alexmamo",
+      "extension_id": "firestore-document-size",
+      "name": "Firestore Document Size",
+      "publisher": "AlexMamo",
+      "description": "Creates a key-value pair in a specified Realtime Database location, each time a new document is added in a specified Firestore collection. The key is represented by the document ID while the value is a number that represents the size of the Firestore document in bytes. On document update the value is updated with the new document size. On document delete the record is deleted from Realtime Database.",
+      "active_installs": 30,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/alexmamo/firebase-extensions",
+      "version": "0.0.3",
+      "tags": [],
+      "released": "2025-04-01",
+      "source": "https://github.com/alexmamo/firebase-extensions/tree/28f7c8510a1e07e0fffa39d321b00f1858e5e9aa",
+      "runtimes": [
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/alexmamo/firestore-document-size",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "invertase/firestore-record-acknowledgments",
+      "publisher_id": "invertase",
+      "extension_id": "firestore-record-acknowledgments",
+      "name": "Firestore Record Acknowledgments",
+      "publisher": "Invertase",
+      "description": "Provides an out of the box acknowledgment management extension for Firestore",
+      "active_installs": 30,
+      "verified": true,
+      "deprecated": false,
+      "repo": "",
+      "version": "0.1.2",
+      "tags": [],
+      "released": "2022-10-18",
+      "source": "",
+      "runtimes": [
+        "nodejs14"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/invertase/firestore-record-acknowledgments",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "nuverax/nuverax-5bf48",
+      "publisher_id": "nuverax",
+      "extension_id": "nuverax-5bf48",
+      "name": "Image Dinary",
+      "publisher": "NuveraX",
+      "description": "Get on-demand resize, scale and change quality of images in your Storage bucket.",
+      "active_installs": 30,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/nuveraxgroup/image-dinary",
+      "version": "0.0.1",
+      "tags": [
+        "utilities",
+        "image",
+        "cloud",
+        "edit-image"
+      ],
+      "released": "2023-09-15",
+      "source": "https://github.com/nuveraxgroup/image-dinary/tree/1322482e3a7d4b6e0c85737323afb4ee1cc77a64",
+      "runtimes": [
+        "nodejs16"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/nuverax/nuverax-5bf48",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "timeseal/firebase-timeseal-timestamp",
+      "publisher_id": "timeseal",
+      "extension_id": "firebase-timeseal-timestamp",
+      "name": "Synchronize Firebase to Blockchain with TimeSeal",
+      "publisher": "TimeSeal",
+      "description": "TimeSeal is a secure blockchain timestamping solution that ensures data integrity and transforms apps into blockchain applications.",
+      "active_installs": 30,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/vaionex/timeseal-firebase",
+      "version": "0.0.6",
+      "tags": [
+        "utilities"
+      ],
+      "released": "2023-08-02",
+      "source": "https://github.com/vaionex/timeseal-firebase/tree/874c2da53ddfc1e353d021ae46b79d3f805ef78b",
+      "runtimes": [
+        "nodejs16"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": false,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/timeseal/firebase-timeseal-timestamp",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "edgarjc/firestore-send-slack-notification",
+      "publisher_id": "edgarjc",
+      "extension_id": "firestore-send-slack-notification",
+      "name": "Firestore to Slack Notifications",
+      "publisher": "edgarjc",
+      "description": "Sends Slack notifications when documents are created, updated, or deleted in a specified Firestore collection. Supports nested subcollections, rate limiting, and custom message templates.",
+      "active_installs": 20,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/edgarjc/firebase-slack-message",
+      "version": "0.0.4",
+      "tags": [],
+      "released": "2025-12-25",
+      "source": "https://github.com/edgarjc/firebase-slack-message/tree/7952605c2f0bcd0d48ca2ccfe5142e073b839c55",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/edgarjc/firestore-send-slack-notification",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "googlemapsplatform/bigquery-geocode-address",
+      "publisher_id": "googlemapsplatform",
+      "extension_id": "bigquery-geocode-address",
+      "name": "Geocode Address in BigQuery",
+      "publisher": "Google Maps Platform",
+      "description": "Enables running geocoding functions directly in BigQuery queries using Geocoding API by Google Maps Platform.",
+      "active_installs": 20,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/googlemaps/gmp-firebase-extensions",
+      "version": "0.1.4",
+      "tags": [
+        "utilities",
+        "google-maps",
+        "location",
+        "logistics"
+      ],
+      "released": "2024-01-30",
+      "source": "https://github.com/googlemaps/gmp-firebase-extensions/tree/cb1360cd6e8a0b09dd18069787370c6e104fd09e",
+      "runtimes": [
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/googlemapsplatform/bigquery-geocode-address",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "justpass-me/justpass-me",
+      "publisher_id": "justpass-me",
+      "extension_id": "justpass-me",
+      "name": "Authenticate with justpass.me",
+      "publisher": "JustPass-me",
+      "description": "Provide easy passkey biometric authentication integration across web and mobile",
+      "active_installs": 20,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/justpass-me/justpass-me-firebase-ext",
+      "version": "0.1.3",
+      "tags": [],
+      "released": "2023-05-26",
+      "source": "https://github.com/justpass-me/justpass-me-firebase-ext/tree/e2b7c2cf5a3491dcddec4d398016e440d8cff268",
+      "runtimes": [
+        "nodejs16"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/justpass-me/justpass-me",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "oddbit/firebase-alerts",
+      "publisher_id": "oddbit",
+      "extension_id": "firebase-alerts",
+      "name": "Firebase Alerts",
+      "publisher": "Oddbit",
+      "description": "Empower your team with timely Firebase notifications sent directly to your preferred communication platform.",
+      "active_installs": 20,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/oddbit/firebase-alerts",
+      "version": "0.0.15",
+      "tags": [
+        "messaging",
+        "utilities"
+      ],
+      "released": "2024-02-22",
+      "source": "https://github.com/oddbit/firebase-alerts/tree/0a12505b269fddcbf1769468d5d6087ad6993771",
+      "runtimes": [],
+      "functions_api": [
+        "v2"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/oddbit/firebase-alerts",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "pangea/storage-file-intel",
+      "publisher_id": "pangea",
+      "extension_id": "storage-file-intel",
+      "name": "Known Malware Detection",
+      "publisher": "Pangea",
+      "description": "Checks files uploaded to Cloud Storage for known malicious behavior, isolates the file in a gzip formatted container if deemed malicious, and optionally keeps or deletes the original file.",
+      "active_installs": 20,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/pangeacyber/pangea-extensions-firebase",
+      "version": "0.4.0",
+      "tags": [],
+      "released": "2025-09-08",
+      "source": "https://github.com/pangeacyber/pangea-extensions-firebase/tree/0ec54aa3e3f1a5e4d0609e7e7941d117b34f4af0",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/pangea/storage-file-intel",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "shipengine/calculate-rates",
+      "publisher_id": "shipengine",
+      "extension_id": "calculate-rates",
+      "name": "Calculate Shipping Rates with ShipEngine",
+      "publisher": "ShipEngine",
+      "description": "Calculates real-time shipping rates across 60+ carriers using shipment data written to a Cloud Firestore collection.\n",
+      "active_installs": 20,
+      "verified": true,
+      "deprecated": false,
+      "repo": "",
+      "version": "0.0.3",
+      "tags": [],
+      "released": "2021-10-28",
+      "source": "",
+      "runtimes": [
+        "nodejs14"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/shipengine/calculate-rates",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "snap/snapchat-sticker-generator",
+      "publisher_id": "snap",
+      "extension_id": "snapchat-sticker-generator",
+      "name": "Snapchat Sticker Generator",
+      "publisher": "Snap",
+      "description": "Creates custom Snapchat stickers based on product metadata.",
+      "active_installs": 20,
+      "verified": true,
+      "deprecated": false,
+      "repo": "",
+      "version": "0.1.0",
+      "tags": [],
+      "released": "2022-05-10",
+      "source": "",
+      "runtimes": [
+        "nodejs14"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/snap/snapchat-sticker-generator",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "tomas-piaggio/field-uniqueness",
+      "publisher_id": "tomas-piaggio",
+      "extension_id": "field-uniqueness",
+      "name": "Enforce Field Uniqueness",
+      "publisher": "Tomas Piaggio",
+      "description": "Enforces uniqueness on a specified field of a document written to a specified Cloud Firestore collection.",
+      "active_installs": 20,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/tpiaggio/ext-field-uniqueness",
+      "version": "0.1.6",
+      "tags": [
+        "utilities"
+      ],
+      "released": "2023-05-08",
+      "source": "https://github.com/tpiaggio/ext-field-uniqueness/tree/0fc3707979828be542d26dae6dbaa61f6e7ad4e2",
+      "runtimes": [
+        "nodejs14"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/tomas-piaggio/field-uniqueness",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "web3auth/web3-wallet-generator",
+      "publisher_id": "web3auth",
+      "extension_id": "web3-wallet-generator",
+      "name": "Generate Ethereum Wallet Address using Web3Auth",
+      "publisher": "Web3Auth",
+      "description": "Generate Ethereum Wallet Address with Web3Auth using it's MPC based Key Management System (KMS) and store it in Firebase Realtime Database.",
+      "active_installs": 20,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/Web3Auth/web3auth-firebase-extension",
+      "version": "1.0.2",
+      "tags": [
+        "utilities"
+      ],
+      "released": "2023-08-30",
+      "source": "https://github.com/Web3Auth/web3auth-firebase-extension/tree/cb7f56143afdc5c9f45f2c542d63f74c44d9ba0b",
+      "runtimes": [
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/web3auth/web3-wallet-generator",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "yaman/generate-og-image",
+      "publisher_id": "yaman",
+      "extension_id": "generate-og-image",
+      "name": "Dynamic OG Image Generator",
+      "publisher": "Yaman",
+      "description": "Generates dynamic and fully customizable social media images for your website.",
+      "active_installs": 20,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/yamankatby/firebase-extensions",
+      "version": "0.0.8",
+      "tags": [
+        "utilities"
+      ],
+      "released": "2023-04-21",
+      "source": "https://github.com/yamankatby/firebase-extensions/tree/e7df5a8aaf77b0723d8110c59b87e706f232469c",
+      "runtimes": [
+        "nodejs14"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": false,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/yaman/generate-og-image",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "elytron/firestore-search-extension",
+      "publisher_id": "elytron",
+      "extension_id": "firestore-search-extension",
+      "name": "Firestore Search Extension",
+      "publisher": "Elytron",
+      "description": "Provides HTTP-based search functionality for Firestore collections with  intelligent fuzzy search, automatic data transformation, and advanced filtering options. Features include API versioning (/v1/, /v2/ endpoints), JWT authentication for secure access, typo tolerance (1 per 4 characters), clean JSON output with converted timestamps and references,  configurable rate limiting, and enhanced security. The new v2 API offers improved performance,  richer metadata, and enhanced user context. Access via versioned REST API endpoints for  server-to-server or web application integration with full backward compatibility.\n💝 support: If you find this extension useful, consider supporting its development at https://pay.yoco.com/twiqle",
+      "active_installs": 10,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/elytrontwiqle/FirebaseSearch",
+      "version": "2.0.0",
+      "tags": [
+        "search"
+      ],
+      "released": "2025-09-17",
+      "source": "https://github.com/elytrontwiqle/FirebaseSearch/tree/7f9470c7b0140903a2a7a84223271a7cd9b2d736",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/elytron/firestore-search-extension",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "googlecloud/storage-reverse-image-search",
+      "publisher_id": "googlecloud",
+      "extension_id": "storage-reverse-image-search",
+      "name": "Reverse Image Search with Vertex AI",
+      "publisher": "Google Cloud",
+      "description": "Search for similar images in Cloud Storage with Vector Search.",
+      "active_installs": 10,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/googlecloudplatform/firebase-extensions",
+      "version": "0.1.10",
+      "tags": [
+        "ai",
+        "search",
+        "images",
+        "vector-search",
+        "image-search",
+        "image-similarity",
+        "google-ai"
+      ],
+      "released": "2025-09-01",
+      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/f6c7264b757db1ca1e92ad799e207fecc0299073",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1",
+        "v2"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/googlecloud/storage-reverse-image-search",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "inqbarna/traceback",
+      "publisher_id": "inqbarna",
+      "extension_id": "traceback",
+      "name": "TraceBack - Dynamic Links Replacement",
+      "publisher": "inqbarna",
+      "description": "A replacement for dynamic links",
+      "active_installs": 10,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/InQBarna/firebase-traceback-extension",
+      "version": "0.7.1",
+      "tags": [
+        "marketing",
+        "utilities"
+      ],
+      "released": "2026-11-03",
+      "source": "https://github.com/InQBarna/firebase-traceback-extension/tree/747a450fd9765be84af66b96a836b46ea6115507",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/inqbarna/traceback",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "mongodb-atlas/mongodb-functions",
+      "publisher_id": "mongodb-atlas",
+      "extension_id": "mongodb-functions",
+      "name": "Perform Vector Search with MongoDB Atlas",
+      "publisher": "mongodb-atlas",
+      "description": "Perform operations like findOne, InsertOne and vectorSearch on MongoDB Atlas",
+      "active_installs": 10,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/mongodb-partners/Firebase-extension-MongoDB-Atlas",
+      "version": "0.0.3",
+      "tags": [],
+      "released": "2025-03-20",
+      "source": "https://github.com/mongodb-partners/Firebase-extension-MongoDB-Atlas/tree/d26e3923ffc40739729fa2e2f9c3f895a3d53e31",
+      "runtimes": [
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": false,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/mongodb-atlas/mongodb-functions",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "movejourney/firestore-elevenlabs-tts",
+      "publisher_id": "movejourney",
+      "extension_id": "firestore-elevenlabs-tts",
+      "name": "ElevenLabs TTS",
+      "publisher": "Move Journey",
+      "description": "Converts Firestore documents to audio files stored in Cloud Storage using ElevenLabs generative voice AI.",
+      "active_installs": 10,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/sgilroy/elevenlabs-tts-firebase-extension",
+      "version": "1.2.2",
+      "tags": [
+        "ai",
+        "text-to-speech",
+        "speech-synthesis",
+        "voice-generation",
+        "speech-generation",
+        "elevenlabs"
+      ],
+      "released": "2026-04-28",
+      "source": "https://github.com/sgilroy/elevenlabs-tts-firebase-extension/tree/1d8ca9c4918508c9470672ce6f8c0508cf3d81c5",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/movejourney/firestore-elevenlabs-tts",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "pabblyconnect/firestore-pabbly-connector",
+      "publisher_id": "pabblyconnect",
+      "extension_id": "firestore-pabbly-connector",
+      "name": "Firestore Webhook Connector for Pabbly Connect",
+      "publisher": "Pabbly Connect",
+      "description": "Automatically send webhook POST requests to Pabbly Connect when Firestore documents are created, updated, or deleted.",
+      "active_installs": 10,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/pabbly-apps/pc-integration-firestorewebhookextension",
+      "version": "0.1.4",
+      "tags": [],
+      "released": "2025-06-18",
+      "source": "https://github.com/pabbly-apps/pc-integration-firestorewebhookextension/tree/e73021b562c0291a4ec96fa4a086768d3c8fa35e",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": false,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/pabblyconnect/firestore-pabbly-connector",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "pangea/firestore-audit-document",
+      "publisher_id": "pangea",
+      "extension_id": "firestore-audit-document",
+      "name": "Critical Document Auditing",
+      "publisher": "Pangea",
+      "description": "Monitors the specified Firestore collection and logs the changes to its documents on a tamper-proof blockchain using Pangea's Secure Audit Log service.",
+      "active_installs": 10,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/pangeacyber/pangea-extensions-firebase",
+      "version": "0.3.0",
+      "tags": [],
+      "released": "2025-09-08",
+      "source": "https://github.com/pangeacyber/pangea-extensions-firebase/tree/4e25f5dc935660576bb6e0e5c90c345b649c09a3",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/pangea/firestore-audit-document",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "pangea/firestore-redact-text",
+      "publisher_id": "pangea",
+      "extension_id": "firestore-redact-text",
+      "name": "Redact Text",
+      "publisher": "Pangea",
+      "description": "Redact sensitive or Personally Identifiable Information (PII) such as names, phone, credit card or social security numbers from strings written to a Cloud Firestore collection based on defined rulesets (uses the Pangea Redact API).",
+      "active_installs": 10,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/pangeacyber/pangea-extensions-firebase",
+      "version": "0.3.0",
+      "tags": [],
+      "released": "2025-09-08",
+      "source": "https://github.com/pangeacyber/pangea-extensions-firebase/tree/95cbc78444c1469c53561b58ac2d74954da9fd2c",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/pangea/firestore-redact-text",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "purchasely/purchasely-in-app-purchases",
+      "publisher_id": "purchasely",
+      "extension_id": "purchasely-in-app-purchases",
+      "name": "Run In-App Purchases & Subscriptions with Purchasely",
+      "publisher": "Purchasely",
+      "description": "Quickly implement & seamlessly manage your iOS & Android In-App Purchases & In-App Subscriptions with Firebase Authentication & Firebase Firestore.",
+      "active_installs": 10,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/Purchasely/Purchasely-Firebase-Extension",
+      "version": "1.0.9",
+      "tags": [],
+      "released": "2024-04-11",
+      "source": "https://github.com/Purchasely/Purchasely-Firebase-Extension/tree/b65e90b764b1c016b44606959b3db38aab7f507e",
+      "runtimes": [
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/purchasely/purchasely-in-app-purchases",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "shipengine/purchase-labels",
+      "publisher_id": "shipengine",
+      "extension_id": "purchase-labels",
+      "name": "Purchase Shipping Labels with ShipEngine",
+      "publisher": "ShipEngine",
+      "description": "Purchases a shipping label based on the contents of a document written to a specified Cloud Firestore collection.",
+      "active_installs": 10,
+      "verified": true,
+      "deprecated": false,
+      "repo": "",
+      "version": "0.0.4",
+      "tags": [],
+      "released": "2021-10-28",
+      "source": "",
+      "runtimes": [
+        "nodejs14"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/shipengine/purchase-labels",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "shipengine/track-labels",
+      "publisher_id": "shipengine",
+      "extension_id": "track-labels",
+      "name": "Track Shipping Labels with ShipEngine",
+      "publisher": "ShipEngine",
+      "description": "Provides a callable https function for retrieving label tracking data and a https webhook endpoint for live tracking updates from a ShipEngine account.\n",
+      "active_installs": 10,
+      "verified": true,
+      "deprecated": false,
+      "repo": "",
+      "version": "0.0.7",
+      "tags": [],
+      "released": "2021-11-10",
+      "source": "",
+      "runtimes": [
+        "nodejs14"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/shipengine/track-labels",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "twilio/abandoned-cart-emails",
+      "publisher_id": "twilio",
+      "extension_id": "abandoned-cart-emails",
+      "name": "Send Abandoned Cart Reminders with SendGrid",
+      "publisher": "Twilio",
+      "description": "Watches a cart collection keeping track of the last updated time of a cart object. When it is over a certain period, send the user an email based on a SendGrid Dynamic Template.",
+      "active_installs": 10,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/twilio-labs/twilio-firebase-extensions",
+      "version": "0.1.4",
+      "tags": [],
+      "released": "2024-01-29",
+      "source": "https://github.com/twilio-labs/twilio-firebase-extensions/tree/bb6b895d9671f4ed122c9ad192fd35d3eff82907",
+      "runtimes": [
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/twilio/abandoned-cart-emails",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "bkrtools/firemongo-bridge",
+      "publisher_id": "bkrtools",
+      "extension_id": "firemongo-bridge",
+      "name": "FireMongo Bridge",
+      "publisher": "BKR Tools",
+      "description": "Sync Firestore collections to MongoDB in real-time with comprehensive data transformation and management APIs.",
+      "active_installs": null,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/kbouzidi/fireMongo-bridge",
+      "version": "1.0.7",
+      "tags": [
+        "utilities",
+        "Database"
+      ],
+      "released": "2025-10-15",
+      "source": "https://github.com/kbouzidi/fireMongo-bridge/tree/7c2a579205dbfe2cefa68ae5b7e6640c501d53cf",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/bkrtools/firemongo-bridge",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "chatkitty/chatkitty",
+      "publisher_id": "chatkitty",
+      "extension_id": "chatkitty",
+      "name": "ChatKitty",
+      "publisher": "ChatKitty",
+      "description": "ChatKitty is a complete chat platform you can use to build real-time chat features in your app.",
+      "active_installs": null,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/ChatKitty/chatkitty-firebase-extension",
+      "version": "1.1.0",
+      "tags": [
+        "chat",
+        "messaging",
+        "chatkitty"
+      ],
+      "released": "2024-08-16",
+      "source": "https://github.com/ChatKitty/chatkitty-firebase-extension/tree/b41bd08367c75f42f80aa56856a18186670ad655",
+      "runtimes": [
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/chatkitty/chatkitty",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "huan/firegen",
+      "publisher_id": "huan",
+      "extension_id": "firegen",
+      "name": "FireGen - AI Media Generator",
+      "publisher": "huan",
+      "description": "Listens for job requests in Realtime Database and generates videos, images, audio, or text using Vertex AI models (Veo, Imagen, Gemini, Chirp, Lyria). Supports AI-assisted mode (natural language) and explicit mode (structured parameters). Results written back to Realtime Database with signed URLs.\n",
+      "active_installs": null,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/ShipFail/firegen",
+      "version": "0.3.3",
+      "tags": [
+        "ai",
+        "generation",
+        "media",
+        "utilities"
+      ],
+      "released": "2025-12-19",
+      "source": "https://github.com/ShipFail/firegen/tree/7627695369d067f20968e643a5b7d281a28bcd6c",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1",
+        "v2"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/huan/firegen",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "invertase/firestore-huggingface-inference-api",
+      "publisher_id": "invertase",
+      "extension_id": "firestore-huggingface-inference-api",
+      "name": "Trigger Hugging Face inference API from Firestore",
+      "publisher": "Invertase",
+      "description": "This extension triggers the Hugging Face inference API when  a new document is created in a Firestore collection.",
+      "active_installs": null,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/invertase/firebase-extensions",
+      "version": "0.0.1",
+      "tags": [
+        "firestore",
+        "machinelearning",
+        "huggingface",
+        "nlp",
+        "inference"
+      ],
+      "released": "2023-06-06",
+      "source": "https://github.com/invertase/firebase-extensions/tree/ef90ddf3820edb387f25a1968eeeb808d7061d6a",
+      "runtimes": [
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/invertase/firestore-huggingface-inference-api",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "invitteme/invitte-auth-sync",
+      "publisher_id": "invitteme",
+      "extension_id": "invitte-auth-sync",
+      "name": "Send Anniversary Reminder Email to Users from invitte.me",
+      "publisher": "invitte.me",
+      "description": "send Anniversary email to users. This extension will send a reminder email to users on their app Anniversary.",
+      "active_installs": null,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/presswink/invitte-me-extension",
+      "version": "0.0.5",
+      "tags": [
+        "email",
+        "marketing",
+        "messaging"
+      ],
+      "released": "2025-07-22",
+      "source": "https://github.com/presswink/invitte-me-extension/tree/5f832e987d5f39f7e1a7efc3758d2379e463ad6e",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/invitteme/invitte-auth-sync",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "iproov/auth-iproov",
+      "publisher_id": "iproov",
+      "extension_id": "auth-iproov",
+      "name": "Authenticate with iProov",
+      "publisher": "iProov",
+      "description": "Use iProov Biometrics to create accounts and sign in to Firebase Auth.",
+      "active_installs": null,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/iProov/firebase",
+      "version": "0.3.0",
+      "tags": [
+        "iproov",
+        "authentication",
+        "auth",
+        "biometrics",
+        "liveness",
+        "face",
+        "scan",
+        "identity"
+      ],
+      "released": "2024-10-02",
+      "source": "https://github.com/iProov/firebase/tree/127a22f621fbf811f86acb33369c53ec9a6fb391",
+      "runtimes": [
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/iproov/auth-iproov",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "jamiecurnow/firestore-to-mongodb",
+      "publisher_id": "jamiecurnow",
+      "extension_id": "firestore-to-mongodb",
+      "name": "Sync data from Firestore to MongoDB",
+      "publisher": "Jamie Curnow",
+      "description": "This extension syncs a Firestore collection to a MongoDB database. It triggers on all write events (create, update, delete) in the Firestore collection and reflects those changes in the MongoDB collection. Perfect for syncing up to Firestore Enterprise.",
+      "active_installs": null,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/JamieCurnow/firebase-extension-firestore-to-mongodb",
+      "version": "0.0.3",
+      "tags": [],
+      "released": "2025-10-15",
+      "source": "https://github.com/JamieCurnow/firebase-extension-firestore-to-mongodb/tree/e2d1ac563cce37493acd1712abdae07c542cd3a9",
+      "runtimes": [],
+      "functions_api": [
+        "v2"
+      ],
+      "billing_required": true,
+      "license": "apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/jamiecurnow/firestore-to-mongodb",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "modelpilot/modelpilot-router-firebase",
+      "publisher_id": "modelpilot",
+      "extension_id": "modelpilot-router-firebase",
+      "name": "LLM Router with ModelPilot",
+      "publisher": "ModelPilot",
+      "description": "Callable function to process AI prompts using ModelPilot intelligent routing, with support for Handlebars templates for dynamic personalization.",
+      "active_installs": null,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/aposded/modelpilot-firebase",
+      "version": "2.0.0",
+      "tags": [],
+      "released": "2025-12-02",
+      "source": "https://github.com/aposded/modelpilot-firebase/tree/cf2668c9a3129f898a333590d4f97a8f6fd54ca2",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/modelpilot/modelpilot-router-firebase",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "nimbasmsapi/nimbasmsapi",
+      "publisher_id": "nimbasmsapi",
+      "extension_id": "nimbasmsapi",
+      "name": "Send Message with Nimba SMS",
+      "publisher": "Nimba SMS API",
+      "description": "Send messages using the Nimba SMS API based on content written to a specified Cloud Firestore collection.",
+      "active_installs": null,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/nimbasms/nimbasms-firebase",
+      "version": "1.0.3",
+      "tags": [],
+      "released": "2025-04-01",
+      "source": "https://github.com/nimbasms/nimbasms-firebase/tree/6bbeb07c388ca7f70f0102b7a7712d54789dc379",
+      "runtimes": [
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": false,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/nimbasmsapi/nimbasmsapi",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "openfort/firestore-openfort-transactions",
+      "publisher_id": "openfort",
+      "extension_id": "firestore-openfort-transactions",
+      "name": "Manage Smart Wallets with Openfort",
+      "publisher": "Openfort",
+      "description": "Controls management of a smart wallet to send blockchain transactions.",
+      "active_installs": null,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/openfort-xyz/openfort-firebase-extension",
+      "version": "0.0.1",
+      "tags": [],
+      "released": "2023-11-01",
+      "source": "https://github.com/openfort-xyz/openfort-firebase-extension/tree/48e1ea44b428bb6b435caace1e5b1a83ada2d0bc",
+      "runtimes": [
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/openfort/firestore-openfort-transactions",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "pangea/firestore-audit-log",
+      "publisher_id": "pangea",
+      "extension_id": "firestore-audit-log",
+      "name": "Secure Audit Logging",
+      "publisher": "Pangea",
+      "description": "Record security critical app events using Pangea Secure Audit Log service by writing to a specified Cloud Firestore collection (uses the Pangea Secure Audit Log API).",
+      "active_installs": null,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/pangeacyber/pangea-extensions-firebase",
+      "version": "0.3.0",
+      "tags": [],
+      "released": "2025-09-08",
+      "source": "https://github.com/pangeacyber/pangea-extensions-firebase/tree/5945dc61eb8db3140a65e34d34f681669ffc4f34",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1",
+        "v2"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/pangea/firestore-audit-log",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "pushfire-subscribers-sync/pushfire-subscribers-sync",
+      "publisher_id": "pushfire-subscribers-sync",
+      "extension_id": "pushfire-subscribers-sync",
+      "name": "Pushfire Subscribers Sync",
+      "publisher": "pushfire-subscribers-sync",
+      "description": "Syncs subscribers from Firestore to Pushfire.",
+      "active_installs": null,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/FlywheelStudio/pushfire-libs-firebase-extension",
+      "version": "0.2.0",
+      "tags": [],
+      "released": "2026-01-06",
+      "source": "https://github.com/FlywheelStudio/pushfire-libs-firebase-extension/tree/7768eaffaa8288d0c6cb9a6d0ee428f0e7f8fdf7",
+      "runtimes": [
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/pushfire-subscribers-sync/pushfire-subscribers-sync",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "shipengine/validate-addresses",
+      "publisher_id": "shipengine",
+      "extension_id": "validate-addresses",
+      "name": "Validate Addresses with ShipEngine",
+      "publisher": "ShipEngine",
+      "description": "Validates an address based on the contents of a document written to a specified Cloud Firestore collection.\n",
+      "active_installs": null,
+      "verified": true,
+      "deprecated": false,
+      "repo": "",
+      "version": "0.0.3",
+      "tags": [],
+      "released": "2021-10-28",
+      "source": "",
+      "runtimes": [
+        "nodejs14"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/shipengine/validate-addresses",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "summerhammer/firestore-liqpay-payments",
+      "publisher_id": "summerhammer",
+      "extension_id": "firestore-liqpay-payments",
+      "name": "LiqPay Checkout for Firestore",
+      "publisher": "summerhammer",
+      "description": "Integrates LiqPay Checkout for seamless payment processing.\n",
+      "active_installs": null,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/summerhammer/firestore-liqpay-payments",
+      "version": "0.2.1",
+      "tags": [
+        "payments"
+      ],
+      "released": "2024-11-15",
+      "source": "https://github.com/summerhammer/firestore-liqpay-payments/tree/c6570ab400a50375572beeaae87ba574cae2a1c8",
+      "runtimes": [
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/summerhammer/firestore-liqpay-payments",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "tomas-piaggio/field-uniqueness-http",
+      "publisher_id": "tomas-piaggio",
+      "extension_id": "field-uniqueness-http",
+      "name": "Enforce Field Uniqueness HTTP",
+      "publisher": "Tomas Piaggio",
+      "description": "Enforces uniqueness on a specified field of a document written to a specified Cloud Firestore collection, using a HTTP Callable function.",
+      "active_installs": null,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/tpiaggio/ext-field-uniqueness-http",
+      "version": "0.1.6",
+      "tags": [
+        "utilities"
+      ],
+      "released": "2023-05-08",
+      "source": "https://github.com/tpiaggio/ext-field-uniqueness-http/tree/f6ef7c65b3c7336fb453db9cc1ec56ab4bfe8c32",
+      "runtimes": [
+        "nodejs14"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/tomas-piaggio/field-uniqueness-http",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "vonage/firebase-vonage-messages",
+      "publisher_id": "vonage",
+      "extension_id": "firebase-vonage-messages",
+      "name": "Vonage Messages API",
+      "publisher": "Vonage",
+      "description": "Send a Message using the Vonage Communication API Platform",
+      "active_installs": null,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/Vonage/vonage-firebase-extensions",
+      "version": "1.0.2",
+      "tags": [
+        "messaging"
+      ],
+      "released": "2024-01-31",
+      "source": "https://github.com/Vonage/vonage-firebase-extensions/tree/203a4605366a16a9172d5139bb42f2b08fbc74df",
+      "runtimes": [
+        "nodejs16"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/vonage/firebase-vonage-messages",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    },
+    {
+      "ref": "yaman/firestore-one-to-one",
+      "publisher_id": "yaman",
+      "extension_id": "firestore-one-to-one",
+      "name": "Firestore One-To-One",
+      "publisher": "Yaman",
+      "description": "Implements a one-to-one relationship pattern between two collections in Cloud Firestore.",
+      "active_installs": null,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/yamankatby/firebase-extensions",
+      "version": "0.0.4",
+      "tags": [
+        "utilities"
+      ],
+      "released": "2023-04-21",
+      "source": "https://github.com/yamankatby/firebase-extensions/tree/34ca7336e2d72f9e0c68c8da474aaa647ff54709",
+      "runtimes": [
+        "nodejs14"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": false,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/yaman/firestore-one-to-one",
+      "kits": [],
+      "guides": [],
+      "exit": "none"
+    }
+  ],
+  "unmatched_kits": [
+    {
+      "name": "@war10ck222/pocket-url",
+      "version": "0.1.0-rc.0",
+      "description": "Self-hosted short links and deep links for Firebase (a Dynamic Links replacement) with an analytics dashboard, deployable as a Firebase function kit.",
+      "date": "2026-10-15",
+      "keywords": [
+        "firebase",
+        "function-kit",
+        "firebase-functions",
+        "dynamic-links",
+        "short-links",
+        "deep-links",
+        "url-shortener",
+        "analytics"
+      ],
+      "url": "https://www.npmjs.com/package/@war10ck222/pocket-url"
+    },
+    {
+      "name": "@aldel/test-func-kit",
+      "version": "0.0.3",
+      "description": "A minimal, experimental function kit for Firebase.",
+      "date": "2026-10-30",
+      "keywords": [],
+      "url": "https://www.npmjs.com/package/@aldel/test-func-kit"
+    }
+  ]
+}

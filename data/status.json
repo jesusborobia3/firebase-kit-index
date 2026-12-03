@@ -1,0 +1,13 @@
+{
+  "generated": "2026-12-03T18:53:23Z",
+  "ok": true,
+  "errors": [],
+  "extensions": 112,
+  "by_exit": {
+    "none": 109,
+    "publisher_kit": 2,
+    "third_party_kit": 1
+  },
+  "active_installs": 289040,
+  "active_installs_with_route": 147400
+}
