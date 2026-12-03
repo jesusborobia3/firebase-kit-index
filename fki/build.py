@@ -18,7 +18,7 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import hub, npm, runtimes
+from . import events, hub, npm, runtimes
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -188,6 +188,8 @@ def run(limit: int | None = None, use_cache: bool = True, fetcher=fetch) -> dict
            "summary": summarize(records), "extensions": records,
            "unmatched_kits": unmatched}
     (DATA / "extensions.json").write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n")
+    if not limit:  # a partial run would log every missing kit as news next time
+        events.update(DATA / "events.json", previous, records, today)
     status = {"generated": now, "ok": not errors, "errors": errors, **out["summary"]}
     (DATA / "status.json").write_text(json.dumps(status, indent=2) + "\n")
     return status

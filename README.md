@@ -35,19 +35,29 @@ from 2026-12-03 in `fki/runtimes.py` is used and `status.json` says so.
 counts as an exit) and public threads where the move is tracked (`type: issue`, shown only).
 Each entry has a URL and the date it was checked. PRs that add one are welcome.
 
+## Site and feed
+
+<https://jesusborobia3.github.io/firebase-kit-index/> shows the table with filters by replacement and
+runtime, a search box and a countdown to the shutdown. `feed.xml` is an RSS feed with one item when a kit
+appears for an extension, when a kit leaves preview or changes version, and when an extension's
+replacement changes. The log behind it is `data/events.json`.
+
 ## Data
 
 - `data/extensions.json`: one record per extension, sorted by active installs.
 - `data/status.json`: when it was built, counts, and any errors.
+- `data/events.json`: the change log behind the RSS feed (newest first).
 
 ## Run it
 
 ```sh
 python3 -m fki.build          # reads the Hub (1.5 s pause per page) and npm
+python3 -m fki.site .        # writes site/
 python3 -m pytest -q
 ```
 
-No dependencies beyond Python 3.10+. Pages are cached in `.cache/` for 20 hours.
+GitHub Actions runs the build every Monday (`weekly.yml`) and redeploys the site on every push and
+once a day (`pages.yml`). No dependencies beyond Python 3.10+. Pages are cached in `.cache/` for 20 hours.
 If the Hub or npm fails, the previous data is kept and the error goes to `status.json`.
 
 ## Sources

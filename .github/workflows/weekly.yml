@@ -1,0 +1,61 @@
+name: Weekly update
+
+# Monday: read the Extensions Hub (112 pages, 1.5 s apart), npm and the
+# runtime schedule, update data/ (and the RSS log), commit, build the site
+# and publish. Pages that fail keep last week's data (see data/status.json)
+# and the run ends with a warning.
+on:
+  schedule:
+    - cron: "37 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: weekly
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - name: Tests
+        run: python -m pytest -q
+      - name: Read the Hub and npm
+        run: python -m fki.build --no-cache
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Data: weekly update $(date -u +%Y-%m-%d)"
+          git push
+      - name: Build site
+        run: python -m fki.site .
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v5
+      - name: Flag read errors
+        run: |
+          python - <<'PY'
+          import json, sys
+          e = json.load(open("data/status.json")).get("errors") or []
+          if e:
+              print(f"::warning::{len(e)} read errors, those rows kept last week's data: {e[:5]}")
+              sys.exit(1)
+          PY

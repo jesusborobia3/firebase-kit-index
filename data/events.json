@@ -1,0 +1,122 @@
+[
+ {
+  "date": "2026-12-02",
+  "kind": "new_kit",
+  "ref": "firebase/firestore-bigquery-export",
+  "name": "Stream Firestore to BigQuery",
+  "text": "Kit for Stream Firestore to BigQuery: @firebase-function-kits/firestore-bigquery-export 0.1.3 from the publisher.",
+  "url": "https://www.npmjs.com/package/@firebase-function-kits/firestore-bigquery-export"
+ },
+ {
+  "date": "2026-11-12",
+  "kind": "new_kit",
+  "ref": "revenuecat/firestore-revenuecat-purchases",
+  "name": "Enable In-App Purchases with RevenueCat",
+  "text": "Kit for Enable In-App Purchases with RevenueCat: @revenuecat/firestore-revenuecat-purchases 1.0.0 from the publisher.",
+  "url": "https://www.npmjs.com/package/@revenuecat/firestore-revenuecat-purchases"
+ },
+ {
+  "date": "2026-11-09",
+  "kind": "new_kit",
+  "ref": "algolia/firestore-algolia-search",
+  "name": "Search Firestore with Algolia",
+  "text": "Kit for Search Firestore with Algolia: firestore-algolia-search-kit 1.0.0 from a third party.",
+  "url": "https://www.npmjs.com/package/firestore-algolia-search-kit"
+ },
+ {
+  "date": "2026-10-19",
+  "kind": "new_kit",
+  "ref": "firebase/storage-resize-images",
+  "name": "Resize Images",
+  "text": "Kit for Resize Images: @firebase-function-kits/storage-resize-images 0.0.1 from Google (preview).",
+  "url": "https://www.npmjs.com/package/@firebase-function-kits/storage-resize-images"
+ },
+ {
+  "date": "2026-09-15",
+  "kind": "new_kit",
+  "ref": "firebase/firestore-counter",
+  "name": "Distributed Counter",
+  "text": "Kit for Distributed Counter: @firebase-function-kits/firestore-counter 0.0.1 from Google (preview).",
+  "url": "https://www.npmjs.com/package/@firebase-function-kits/firestore-counter"
+ },
+ {
+  "date": "2026-09-14",
+  "kind": "new_kit",
+  "ref": "firebase/delete-user-data",
+  "name": "Delete User Data",
+  "text": "Kit for Delete User Data: @firebase-function-kits/delete-user-data 0.0.1 from Google (preview).",
+  "url": "https://www.npmjs.com/package/@firebase-function-kits/delete-user-data"
+ },
+ {
+  "date": "2026-09-13",
+  "kind": "new_kit",
+  "ref": "googlecloud/bigquery-firestore-export",
+  "name": "Export BigQuery to Firestore",
+  "text": "Kit for Export BigQuery to Firestore: @firebase-function-kits/bigquery-firestore-export 0.0.1 from Google (preview).",
+  "url": "https://www.npmjs.com/package/@firebase-function-kits/bigquery-firestore-export"
+ },
+ {
+  "date": "2026-09-09",
+  "kind": "new_kit",
+  "ref": "firebase/firestore-send-email",
+  "name": "Trigger Email from Firestore",
+  "text": "Kit for Trigger Email from Firestore: @firebase-function-kits/firestore-send-email 0.0.1 from Google (preview).",
+  "url": "https://www.npmjs.com/package/@firebase-function-kits/firestore-send-email"
+ },
+ {
+  "date": "2026-09-08",
+  "kind": "new_kit",
+  "ref": "googlecloud/speech-to-text",
+  "name": "Transcribe Speech to Text",
+  "text": "Kit for Transcribe Speech to Text: @firebase-function-kits/speech-to-text 0.0.1 from Google (preview).",
+  "url": "https://www.npmjs.com/package/@firebase-function-kits/speech-to-text"
+ },
+ {
+  "date": "2026-09-08",
+  "kind": "new_kit",
+  "ref": "googlecloud/firestore-vector-search",
+  "name": "Vector Search with Firestore",
+  "text": "Kit for Vector Search with Firestore: @firebase-function-kits/firestore-vector-search 0.0.1 from Google (preview).",
+  "url": "https://www.npmjs.com/package/@firebase-function-kits/firestore-vector-search"
+ },
+ {
+  "date": "2026-09-08",
+  "kind": "new_kit",
+  "ref": "googlecloud/firestore-incremental-capture",
+  "name": "Firestore Incremental Backup Stream",
+  "text": "Kit for Firestore Incremental Backup Stream: @firebase-function-kits/firestore-incremental-capture 0.0.1 from Google (preview).",
+  "url": "https://www.npmjs.com/package/@firebase-function-kits/firestore-incremental-capture"
+ },
+ {
+  "date": "2026-09-08",
+  "kind": "new_kit",
+  "ref": "googlecloud/firestore-genai-chatbot",
+  "name": "Build Chatbot with the Gemini API",
+  "text": "Kit for Build Chatbot with the Gemini API: @firebase-function-kits/firestore-genai-chatbot 0.0.1 from Google (preview).",
+  "url": "https://www.npmjs.com/package/@firebase-function-kits/firestore-genai-chatbot"
+ },
+ {
+  "date": "2026-09-08",
+  "kind": "new_kit",
+  "ref": "firebase/rtdb-limit-child-nodes",
+  "name": "Limit Child Nodes",
+  "text": "Kit for Limit Child Nodes: @firebase-function-kits/rtdb-limit-child-nodes 0.0.1 from Google (preview).",
+  "url": "https://www.npmjs.com/package/@firebase-function-kits/rtdb-limit-child-nodes"
+ },
+ {
+  "date": "2026-09-08",
+  "kind": "new_kit",
+  "ref": "firebase/firestore-translate-text",
+  "name": "Translate Text in Firestore",
+  "text": "Kit for Translate Text in Firestore: @firebase-function-kits/firestore-translate-text 0.0.1 from Google (preview).",
+  "url": "https://www.npmjs.com/package/@firebase-function-kits/firestore-translate-text"
+ },
+ {
+  "date": "2026-09-08",
+  "kind": "new_kit",
+  "ref": "firebase/firestore-bundle-builder",
+  "name": "Firestore Bundle Builder",
+  "text": "Kit for Firestore Bundle Builder: @firebase-function-kits/firestore-bundle-builder 0.0.1 from Google (preview).",
+  "url": "https://www.npmjs.com/package/@firebase-function-kits/firestore-bundle-builder"
+ }
+]
