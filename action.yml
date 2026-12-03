@@ -1,0 +1,50 @@
+name: Firebase Extensions exit check
+description: Before Firebase Extensions shut down on 31 March 2027, see what replaces each extension your project uses.
+author: firebase-kit-index
+branding:
+  icon: log-out
+  color: orange
+inputs:
+  path:
+    description: Folder to scan for firebase.json (node_modules, .git and build folders are always skipped).
+    default: "."
+  strict:
+    description: Fail the step when an extension has no replacement yet.
+    default: "false"
+  exclude:
+    description: Comma-separated paths to skip.
+    default: ""
+  data-url:
+    description: Optional URL of an extensions.json to use instead of the copy bundled with this action.
+    default: ""
+outputs:
+  found:
+    description: Number of extension instances found.
+    value: ${{ steps.check.outputs.found }}
+  without-exit:
+    description: Instances whose extension has no replacement yet.
+    value: ${{ steps.check.outputs.without-exit }}
+runs:
+  using: composite
+  steps:
+    - id: check
+      shell: bash
+      env:
+        FKI_PATH: ${{ inputs.path }}
+        FKI_STRICT: ${{ inputs.strict }}
+        FKI_EXCLUDE: ${{ inputs.exclude }}
+        FKI_DATA_URL: ${{ inputs.data-url }}
+      run: |
+        data="$GITHUB_ACTION_PATH/data/extensions.json"
+        if [ -n "$FKI_DATA_URL" ]; then
+          if curl -fsSL "$FKI_DATA_URL" -o "$RUNNER_TEMP/fki-extensions.json"; then
+            data="$RUNNER_TEMP/fki-extensions.json"
+          else
+            echo "::warning::Could not download $FKI_DATA_URL, using the bundled data"
+          fi
+        fi
+        strict=""
+        if [ "$FKI_STRICT" = "true" ]; then strict="--strict"; fi
+        # Run the file by path so nothing in the scanned repo can shadow it.
+        python3 -I "$GITHUB_ACTION_PATH/fki/check.py" "$FKI_PATH" \
+          --data "$data" --exclude "$FKI_EXCLUDE" $strict

@@ -42,6 +42,24 @@ runtime, a search box and a countdown to the shutdown. `feed.xml` is an RSS feed
 appears for an extension, when a kit leaves preview or changes version, and when an extension's
 replacement changes. The log behind it is `data/events.json`.
 
+## Check your project (GitHub Action)
+
+`ext-exit-check` reads the `extensions` block of every `firebase.json` in your repo (and the
+`extensions/*.env` files next to it) and leaves one annotation per instance on the line where it is
+declared: a notice when the extension has a replacement, a warning when it has none yet, plus the
+runtime of its latest version and whether your pinned version is behind the Hub.
+
+```yaml
+- uses: actions/checkout@v4
+- uses: jesusborobia3/firebase-kit-index@main
+  with:
+    strict: "false"   # "true" fails the step when an extension has no replacement
+```
+
+Inputs: `path`, `strict`, `exclude` (comma-separated) and `data-url` (another `extensions.json`).
+Outputs: `found` and `without-exit`. The data is the copy in this repo, refreshed every Monday.
+Locally: `python3 -I fki/check.py path/to/project [--strict] [--json]`.
+
 ## Data
 
 - `data/extensions.json`: one record per extension, sorted by active installs.
