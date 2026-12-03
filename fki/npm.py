@@ -11,6 +11,13 @@ from __future__ import annotations
 import re
 import urllib.parse
 
+REGISTRY = "https://registry.npmjs.org"
+# Google publishes its kits under @firebase-function-kits/<extension id>,
+# but npm search does not return most of them (0.0.1 placeholders with the
+# real code on the `next` tag). For these publishers we ask the registry
+# for each extension id directly.
+PROBE_PUBLISHERS = ("firebase", "googlecloud")
+
 SEARCH = "https://registry.npmjs.org/-/v1/search"
 OFFICIAL_SCOPE = "@firebase-function-kits/"
 QUERIES = ["firebase function kit", "keywords:firebase-function-kit", "firebase extension replacement"]
@@ -71,5 +78,46 @@ def match(pkgs: list[dict], extensions: list[dict]) -> tuple[dict, list[dict]]:
             continue
         kind = "official" if p["name"].startswith(OFFICIAL_SCOPE) else "third_party"
         for ref in by_id[hit]:
-            found.setdefault(ref, []).append({**p, "kind": kind})
+            found.setdefault(ref, []).append({**p, "kind": kind, "stage": stage(p["version"], None)})
     return found, unmatched
+
+
+def registry_url(name: str) -> str:
+    return f"{REGISTRY}/{name.replace('/', '%2F')}"
+
+
+def stage(latest: str, nxt: str | None) -> str:
+    """'release' once `latest` leaves 0.0.x; before that the kit is a preview."""
+    return "preview" if latest.startswith("0.0.") else "release"
+
+
+def from_registry(doc: dict) -> dict | None:
+    """Package record from a registry document (None if it has no versions)."""
+    tags = doc.get("dist-tags") or {}
+    latest = tags.get("latest")
+    if not latest or doc.get("error"):
+        return None
+    nxt = tags.get("next")
+    times = doc.get("time") or {}
+    newest = nxt if nxt and times.get(nxt, "") > times.get(latest, "") else latest
+    ver = (doc.get("versions") or {}).get(newest) or {}
+    name = doc.get("name", "")
+    return {
+        "name": name,
+        "version": latest,
+        "next": nxt,
+        "description": ver.get("description") or doc.get("description") or "",
+        "date": (times.get(newest) or "")[:10],
+        "keywords": ver.get("keywords") or [],
+        "url": f"https://www.npmjs.com/package/{name}",
+        "kind": "official" if name.startswith(OFFICIAL_SCOPE) else "third_party",
+        "stage": stage(latest, nxt),
+    }
+
+
+def merge_kits(found: list[dict], probed: dict | None) -> list[dict]:
+    """Add or refresh the probed official package in a kit list."""
+    if not probed:
+        return found
+    out = [k for k in found if k["name"] != probed["name"]]
+    return [probed] + out

@@ -9,14 +9,31 @@ This repo keeps one open table of the 112 extensions on the
 
 | `exit` | Meaning |
 |---|---|
-| `publisher_kit` | The publisher ships a function kit (the Hub says so, or it is in `@firebase-function-kits`) |
+| `publisher_kit` | The publisher ships a released function kit (the Hub says so, or `@firebase-function-kits/<id>` is past 0.0.x) |
+| `kit_preview` | Google has a kit on npm under `@firebase-function-kits`, still at 0.0.1 with a release candidate on the `next` tag. Not announced on the Hub yet |
 | `third_party_kit` | Someone else published a kit on npm. Not checked by Google or by this repo |
-| `guide` | The publisher wrote a migration guide (added by hand, with a source) |
+| `guide` | The publisher wrote a migration guide (in `data/guides.json`, with a source) |
 | `none` | Nothing yet: fork the extension and keep it yourself |
 | `unknown` | The Hub page could not be read |
 
 Each row also has the active install count, the Node runtime(s) of the latest version,
 functions v1/v2, the pinned source commit and the date of the last release.
+
+## Runtimes
+
+`runtime` is the oldest Node.js runtime in the extension's latest version, checked against
+Google's [runtime support schedule](https://cloud.google.com/functions/docs/runtime-support).
+After a runtime's decommission date you can no longer create or update functions on it, and
+Google says existing ones "may be disabled". Node.js 20 was decommissioned on 2026-10-30, so an
+extension pinned to Node.js 20 or older cannot be redeployed as it is. Node.js 22 is deprecated
+on 2027-04-30 and decommissioned on 2027-10-31. If the schedule page cannot be read, the copy
+from 2026-12-03 in `fki/runtimes.py` is used and `status.json` says so.
+
+## Guides and tracking issues
+
+`data/guides.json` is kept by hand: migration guides written by a publisher (`type: guide`,
+counts as an exit) and public threads where the move is tracked (`type: issue`, shown only).
+Each entry has a URL and the date it was checked. PRs that add one are welcome.
 
 ## Data
 
@@ -37,8 +54,10 @@ If the Hub or npm fails, the previous data is kept and the error goes to `status
 
 - Extensions Hub list and detail pages (the data is in the page's Angular transfer state;
   the kit notice is in the rendered HTML).
-- npm registry search: the `@firebase-function-kits` scope and packages that describe
-  themselves as a Firebase function kit.
+- npm registry search for packages that describe themselves as a Firebase function kit, plus
+  a direct registry lookup of `@firebase-function-kits/<id>` for every Firebase and Google Cloud
+  extension (npm search does not return most of them).
+- [Cloud Run functions runtime support schedule](https://cloud.google.com/functions/docs/runtime-support).
 - [Migration guide for extension users](https://firebase.google.com/docs/extensions/users/migrate).
 
 Not affiliated with Google or Firebase.

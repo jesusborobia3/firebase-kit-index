@@ -1,7 +1,8 @@
 import json
+import urllib.error
 from pathlib import Path
 
-from fki import build, hub, npm
+from fki import build, hub, npm, runtimes
 
 FX = Path(__file__).parent / "fixtures"
 
@@ -49,6 +50,12 @@ def fake_fetcher(fail=()):
             raise OSError("boom")
         if url.startswith(npm.SEARCH):
             return npm_body
+        if url == runtimes.URL:
+            return (FX / "runtime_support.html").read_text()
+        if url == npm.registry_url("@firebase-function-kits/delete-user-data"):
+            return (FX / "npm_registry_dud.json").read_text()
+        if url.startswith(npm.REGISTRY):
+            raise urllib.error.HTTPError(url, 404, "Not Found", None, None)
         if url in pages:
             return pages[url]
         raise OSError("not in fixtures")
@@ -64,6 +71,11 @@ def test_run_writes_data(tmp_path, monkeypatch):
     assert by["firebase/firestore-bigquery-export"]["exit"] == "publisher_kit"
     assert by["algolia/firestore-algolia-search"]["exit"] == "third_party_kit"
     assert by["algolia/firestore-algolia-search"]["runtimes"] == ["nodejs22"]
+    assert by["algolia/firestore-algolia-search"]["runtime"]["status"] in ("supported", "deprecated")
+    assert by["firebase/delete-user-data"]["exit"] == "kit_preview"
+    assert by["revenuecat/firestore-revenuecat-purchases"]["guides"][0]["type"] == "guide"
+    assert out["runtime_calendar"]["read"] == "live"
+    assert "by_runtime" in out["summary"]
     # pages missing from fixtures -> errors, not a crash
     assert st["ok"] is False and len(st["errors"]) == 110
     assert out["shutdown"] == "2027-03-31"
@@ -91,5 +103,5 @@ def test_detail_failure_reuses_previous(tmp_path, monkeypatch):
 def test_exit_route_guide_and_none():
     base = {"hub_kit": {"status": "none"}, "kits": [], "guides": []}
     assert build.exit_route(base) == "none"
-    assert build.exit_route({**base, "guides": [{"url": "x"}]}) == "guide"
+    assert build.exit_route({**base, "guides": [{"type": "guide", "url": "x"}]}) == "guide"
     assert build.exit_route({**base, "hub_kit": {"status": "unknown"}}) == "unknown"

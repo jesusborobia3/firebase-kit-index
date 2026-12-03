@@ -13,11 +13,12 @@ import hashlib
 import json
 import sys
 import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import hub, npm
+from . import hub, npm, runtimes
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -41,21 +42,37 @@ def fetch(url: str, use_cache: bool = True, timeout: int = 30) -> str:
     return body
 
 
+GUIDES = DATA / "guides.json"
+
+
+def load_guides(path: Path | None = None) -> dict:
+    """Hand-kept links per extension ref: publisher guides and tracking issues."""
+    f = path or GUIDES
+    if not f.exists():
+        return {}
+    raw = json.loads(f.read_text())
+    return {k: v for k, v in raw.items() if not k.startswith("_")}
+
+
 def exit_route(rec: dict) -> str:
     """One word for the table: what to do before the shutdown."""
     kits = rec.get("kits") or []
-    if rec["hub_kit"]["status"] == "publisher_kit" or any(k["kind"] == "official" for k in kits):
+    official = [k for k in kits if k["kind"] == "official"]
+    if rec["hub_kit"]["status"] == "publisher_kit" or any(k.get("stage") != "preview" for k in official):
         return "publisher_kit"
+    if official:
+        return "kit_preview"
     if any(k["kind"] == "third_party" for k in kits):
         return "third_party_kit"
-    if rec.get("guides"):
+    if any(g.get("type") == "guide" for g in rec.get("guides") or []):
         return "guide"
     if rec["hub_kit"]["status"] == "none":
         return "none"
     return "unknown"
 
 
-def merge(summary: dict, detail: dict | None, kits: list[dict], previous: dict | None) -> dict:
+def merge(summary: dict, detail: dict | None, kits: list[dict], previous: dict | None,
+          guides: list[dict] | None = None, calendar: dict | None = None, today: str = "") -> dict:
     rec = dict(summary)
     if detail is None and previous:
         for k in ("released", "source", "runtimes", "functions_api", "billing_required", "license", "hub_kit"):
@@ -71,7 +88,9 @@ def merge(summary: dict, detail: dict | None, kits: list[dict], previous: dict |
         rec["stale"] = False
     rec["hub_url"] = hub.detail_url(rec["ref"])
     rec["kits"] = kits
-    rec["guides"] = (previous or {}).get("guides", [])
+    rec["guides"] = guides or []
+    rec["runtime"] = runtimes.worst(rec.get("runtimes") or [], calendar or runtimes.FALLBACK,
+                                    today or datetime.now(timezone.utc).strftime("%Y-%m-%d"))
     rec["exit"] = exit_route(rec)
     return rec
 
@@ -81,9 +100,17 @@ def summarize(records: list[dict]) -> dict:
     for r in records:
         counts[r["exit"]] = counts.get(r["exit"], 0) + 1
     installs = sum(r.get("active_installs") or 0 for r in records)
-    covered = sum((r.get("active_installs") or 0) for r in records if r["exit"] in ("publisher_kit", "third_party_kit", "guide"))
+    covered = sum((r.get("active_installs") or 0) for r in records
+                  if r["exit"] in ("publisher_kit", "kit_preview", "third_party_kit", "guide"))
+    rt: dict[str, int] = {}
+    for r in records:
+        k = (r.get("runtime") or {}).get("status", "no_functions")
+        rt[k] = rt.get(k, 0) + 1
+    blocked = sum((r.get("active_installs") or 0) for r in records
+                  if (r.get("runtime") or {}).get("status") == "decommissioned")
     return {"extensions": len(records), "by_exit": dict(sorted(counts.items())),
-            "active_installs": installs, "active_installs_with_route": covered}
+            "active_installs": installs, "active_installs_with_route": covered,
+            "by_runtime": dict(sorted(rt.items())), "active_installs_on_decommissioned_runtime": blocked}
 
 
 def load_previous() -> dict:
@@ -117,6 +144,29 @@ def run(limit: int | None = None, use_cache: bool = True, fetcher=fetch) -> dict
             errors.append(f"npm '{q}': {e}")
     kits_by_ref, unmatched = npm.match(pkgs, summaries)
 
+    for s in summaries:
+        if s.get("publisher_id") not in npm.PROBE_PUBLISHERS:
+            continue
+        name = npm.OFFICIAL_SCOPE + s["extension_id"]
+        try:
+            probed = npm.from_registry(json.loads(fetcher(npm.registry_url(name), use_cache)))
+        except urllib.error.HTTPError as e:
+            if e.code != 404:
+                errors.append(f"npm {name}: {e}")
+            continue
+        except Exception as e:
+            errors.append(f"npm {name}: {e}")
+            continue
+        kits_by_ref[s["ref"]] = npm.merge_kits(kits_by_ref.get(s["ref"], []), probed)
+
+    calendar, calendar_source = runtimes.FALLBACK, "fallback"
+    try:
+        calendar, calendar_source = runtimes.parse(fetcher(runtimes.URL, use_cache)), "live"
+    except Exception as e:
+        errors.append(f"runtime calendar: {e} (using the copy of 2026-12-03)")
+    guides = load_guides()
+    today = now[:10]
+
     records = []
     for s in summaries:
         prev = previous.get(s["ref"])
@@ -128,11 +178,13 @@ def run(limit: int | None = None, use_cache: bool = True, fetcher=fetch) -> dict
         kits = kits_by_ref.get(s["ref"], [])
         if not npm_ok and prev:
             kits = prev.get("kits", [])
-        records.append(merge(s, detail, kits, prev))
+        records.append(merge(s, detail, kits, prev, guides.get(s["ref"]), calendar, today))
     records.sort(key=lambda r: (-(r.get("active_installs") or 0), r["ref"]))
 
     DATA.mkdir(exist_ok=True)
     out = {"generated": now, "shutdown": SHUTDOWN, "source": hub.LIST_URL,
+           "runtime_calendar": {"source": runtimes.URL, "read": calendar_source,
+                                 "dates": {k: list(v) for k, v in sorted(calendar.items()) if k.startswith("nodejs")}},
            "summary": summarize(records), "extensions": records,
            "unmatched_kits": unmatched}
     (DATA / "extensions.json").write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n")

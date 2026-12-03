@@ -1,0 +1,25 @@
+{
+  "_about": "Kept by hand. One list per extension ref. type 'guide' = a migration guide written by the publisher (counts as an exit); type 'issue' = a public thread where the publisher or Google tracks the move (shown, does not count as an exit). Every entry needs a source URL and the date it was checked.",
+  "revenuecat/firestore-revenuecat-purchases": [
+    {"type": "guide", "title": "Migrating from the Firebase extension to the function kit", "url": "https://www.revenuecat.com/docs/integrations/third-party-integrations/firebase-extension-migration", "source": "https://github.com/RevenueCat/firestore-revenuecat-purchases/issues/124", "checked": "2026-12-03"},
+    {"type": "issue", "title": "Plans for nodejs20 runtime deprecation and Firebase Extensions shutdown? (closed: kit released 2026-11-16)", "url": "https://github.com/RevenueCat/firestore-revenuecat-purchases/issues/124", "checked": "2026-12-03"}
+  ],
+  "algolia/firestore-algolia-search": [
+    {"type": "issue", "title": "Migrate this Firebase Extension to Cloud Functions prior to February 2027 (open, no answer from Algolia yet)", "url": "https://github.com/algolia/firestore-algolia-search/issues/258", "checked": "2026-12-03"}
+  ],
+  "firebase/delete-user-data": [
+    {"type": "issue", "title": "delete-user-data kit parity tracking (closed 2026-12-01, all sub-issues done)", "url": "https://github.com/firebase/extensions/issues/3249", "checked": "2026-12-03"}
+  ],
+  "firebase/storage-resize-images": [
+    {"type": "issue", "title": "storage-resize-images kit parity tracking (closed 2026-12-01; ext:migrate not covered yet)", "url": "https://github.com/firebase/extensions/issues/3263", "checked": "2026-12-03"}
+  ],
+  "firebase/firestore-send-email": [
+    {"type": "issue", "title": "Kit cannot deploy for databases in northamerica-south1 or europe-north2 (fix in firebase-tools #11584)", "url": "https://github.com/firebase/extensions/issues/3296", "checked": "2026-12-03"}
+  ],
+  "firebase/firestore-bundle-builder": [
+    {"type": "issue", "title": "firestore-bundle-builder migration (open)", "url": "https://github.com/firebase/firestore-bundle-builder/issues/68", "checked": "2026-12-03"}
+  ],
+  "googlecloud/firestore-vector-search": [
+    {"type": "issue", "title": "firestore-vector-search migration (closed 2026-07-28)", "url": "https://github.com/GoogleCloudPlatform/firebase-extensions/issues/1124", "checked": "2026-12-03"}
+  ]
+}

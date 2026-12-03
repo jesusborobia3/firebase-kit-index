@@ -1,16 +1,73 @@
 {
-  "generated": "2026-12-03T18:53:23Z",
+  "generated": "2026-12-03T19:32:43Z",
   "shutdown": "2027-03-31",
   "source": "https://extensions.dev/extensions",
+  "runtime_calendar": {
+    "source": "https://cloud.google.com/functions/docs/runtime-support",
+    "read": "live",
+    "dates": {
+      "nodejs10": [
+        "2024-01-30",
+        "2025-01-30"
+      ],
+      "nodejs12": [
+        "2024-01-30",
+        "2025-01-30"
+      ],
+      "nodejs14": [
+        "2024-01-30",
+        "2025-01-30"
+      ],
+      "nodejs16": [
+        "2024-01-30",
+        "2025-01-30"
+      ],
+      "nodejs18": [
+        "2025-04-30",
+        "2025-10-30"
+      ],
+      "nodejs20": [
+        "2026-04-30",
+        "2026-10-30"
+      ],
+      "nodejs22": [
+        "2027-04-30",
+        "2027-10-31"
+      ],
+      "nodejs24": [
+        "2028-04-30",
+        "2028-10-31"
+      ],
+      "nodejs26": [
+        "2029-04-30",
+        "2029-10-31"
+      ],
+      "nodejs6": [
+        "2019-04-17",
+        "2020-08-01"
+      ],
+      "nodejs8": [
+        "2020-06-05",
+        "2021-02-01"
+      ]
+    }
+  },
   "summary": {
     "extensions": 112,
     "by_exit": {
-      "none": 109,
+      "kit_preview": 12,
+      "none": 97,
       "publisher_kit": 2,
       "third_party_kit": 1
     },
     "active_installs": 289040,
-    "active_installs_with_route": 147400
+    "active_installs_with_route": 241500,
+    "by_runtime": {
+      "decommissioned": 79,
+      "no_functions": 8,
+      "supported": 25
+    },
+    "active_installs_on_decommissioned_runtime": 37080
   },
   "extensions": [
     {
@@ -48,14 +105,22 @@
         {
           "name": "@firebase-function-kits/firestore-bigquery-export",
           "version": "0.1.3",
+          "next": "0.1.3-rc.0",
           "description": "Stream a Cloud Firestore collection to BigQuery as a deployable Firebase Function",
           "date": "2026-12-02",
           "keywords": [],
           "url": "https://www.npmjs.com/package/@firebase-function-kits/firestore-bigquery-export",
-          "kind": "official"
+          "kind": "official",
+          "stage": "release"
         }
       ],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
       "exit": "publisher_kit"
     },
     {
@@ -86,9 +151,29 @@
       },
       "stale": false,
       "hub_url": "https://extensions.dev/extensions/firebase/firestore-send-email",
-      "kits": [],
-      "guides": [],
-      "exit": "none"
+      "kits": [
+        {
+          "name": "@firebase-function-kits/firestore-send-email",
+          "version": "0.0.1",
+          "next": "0.0.2-rc.0",
+          "description": "Send emails based on documents written to Firestore",
+          "date": "2026-09-09",
+          "keywords": [],
+          "url": "https://www.npmjs.com/package/@firebase-function-kits/firestore-send-email",
+          "kind": "official",
+          "stage": "preview"
+        }
+      ],
+      "guides": [
+        {
+          "type": "issue",
+          "title": "Kit cannot deploy for databases in northamerica-south1 or europe-north2 (fix in firebase-tools #11584)",
+          "url": "https://github.com/firebase/extensions/issues/3296",
+          "checked": "2026-12-03"
+        }
+      ],
+      "runtime": null,
+      "exit": "kit_preview"
     },
     {
       "ref": "algolia/firestore-algolia-search",
@@ -143,10 +228,24 @@
             "firebase-extensions-migration"
           ],
           "url": "https://www.npmjs.com/package/firestore-algolia-search-kit",
-          "kind": "third_party"
+          "kind": "third_party",
+          "stage": "release"
         }
       ],
-      "guides": [],
+      "guides": [
+        {
+          "type": "issue",
+          "title": "Migrate this Firebase Extension to Cloud Functions prior to February 2027 (open, no answer from Algolia yet)",
+          "url": "https://github.com/algolia/firestore-algolia-search/issues/258",
+          "checked": "2026-12-03"
+        }
+      ],
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
       "exit": "third_party_kit"
     },
     {
@@ -179,9 +278,34 @@
       },
       "stale": false,
       "hub_url": "https://extensions.dev/extensions/firebase/storage-resize-images",
-      "kits": [],
-      "guides": [],
-      "exit": "none"
+      "kits": [
+        {
+          "name": "@firebase-function-kits/storage-resize-images",
+          "version": "0.0.1",
+          "next": "0.0.2-rc.7",
+          "description": "Resize images uploaded to Cloud Storage",
+          "date": "2026-10-19",
+          "keywords": [],
+          "url": "https://www.npmjs.com/package/@firebase-function-kits/storage-resize-images",
+          "kind": "official",
+          "stage": "preview"
+        }
+      ],
+      "guides": [
+        {
+          "type": "issue",
+          "title": "storage-resize-images kit parity tracking (closed 2026-12-01; ext:migrate not covered yet)",
+          "url": "https://github.com/firebase/extensions/issues/3263",
+          "checked": "2026-12-03"
+        }
+      ],
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
+      "exit": "kit_preview"
     },
     {
       "ref": "stripe/firestore-stripe-payments",
@@ -215,6 +339,12 @@
       "hub_url": "https://extensions.dev/extensions/stripe/firestore-stripe-payments",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs14",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -247,9 +377,34 @@
       },
       "stale": false,
       "hub_url": "https://extensions.dev/extensions/firebase/delete-user-data",
-      "kits": [],
-      "guides": [],
-      "exit": "none"
+      "kits": [
+        {
+          "name": "@firebase-function-kits/delete-user-data",
+          "version": "0.0.1",
+          "next": "0.0.2-rc.8",
+          "description": "Delete user data across Firestore, RTDB, and Storage on account deletion",
+          "date": "2026-09-14",
+          "keywords": [],
+          "url": "https://www.npmjs.com/package/@firebase-function-kits/delete-user-data",
+          "kind": "official",
+          "stage": "preview"
+        }
+      ],
+      "guides": [
+        {
+          "type": "issue",
+          "title": "delete-user-data kit parity tracking (closed 2026-12-01, all sub-issues done)",
+          "url": "https://github.com/firebase/extensions/issues/3249",
+          "checked": "2026-12-03"
+        }
+      ],
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
+      "exit": "kit_preview"
     },
     {
       "ref": "invertase/firestore-stripe-payments",
@@ -285,6 +440,12 @@
       "hub_url": "https://extensions.dev/extensions/invertase/firestore-stripe-payments",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -332,10 +493,31 @@
             "in-app-purchases"
           ],
           "url": "https://www.npmjs.com/package/@revenuecat/firestore-revenuecat-purchases",
-          "kind": "third_party"
+          "kind": "third_party",
+          "stage": "release"
         }
       ],
-      "guides": [],
+      "guides": [
+        {
+          "type": "guide",
+          "title": "Migrating from the Firebase extension to the function kit",
+          "url": "https://www.revenuecat.com/docs/integrations/third-party-integrations/firebase-extension-migration",
+          "source": "https://github.com/RevenueCat/firestore-revenuecat-purchases/issues/124",
+          "checked": "2026-12-03"
+        },
+        {
+          "type": "issue",
+          "title": "Plans for nodejs20 runtime deprecation and Firebase Extensions shutdown? (closed: kit released 2026-11-16)",
+          "url": "https://github.com/RevenueCat/firestore-revenuecat-purchases/issues/124",
+          "checked": "2026-12-03"
+        }
+      ],
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
       "exit": "publisher_kit"
     },
     {
@@ -368,6 +550,7 @@
       "hub_url": "https://extensions.dev/extensions/typesense/firestore-typesense-search",
       "kits": [],
       "guides": [],
+      "runtime": null,
       "exit": "none"
     },
     {
@@ -402,9 +585,27 @@
       },
       "stale": false,
       "hub_url": "https://extensions.dev/extensions/firebase/firestore-translate-text",
-      "kits": [],
+      "kits": [
+        {
+          "name": "@firebase-function-kits/firestore-translate-text",
+          "version": "0.0.1",
+          "next": "0.0.2-rc.4",
+          "description": "Translate text written to a Firestore collection",
+          "date": "2026-09-08",
+          "keywords": [],
+          "url": "https://www.npmjs.com/package/@firebase-function-kits/firestore-translate-text",
+          "kind": "official",
+          "stage": "preview"
+        }
+      ],
       "guides": [],
-      "exit": "none"
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
+      "exit": "kit_preview"
     },
     {
       "ref": "mailchimp/mailchimp-firebase-sync",
@@ -438,6 +639,12 @@
       "hub_url": "https://extensions.dev/extensions/mailchimp/mailchimp-firebase-sync",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs18",
+        "status": "decommissioned",
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
+      },
       "exit": "none"
     },
     {
@@ -481,9 +688,27 @@
       },
       "stale": false,
       "hub_url": "https://extensions.dev/extensions/googlecloud/firestore-genai-chatbot",
-      "kits": [],
+      "kits": [
+        {
+          "name": "@firebase-function-kits/firestore-genai-chatbot",
+          "version": "0.0.1",
+          "next": "0.0.2-rc.3",
+          "description": "Conversational GenAI chatbot backed by Firestore",
+          "date": "2026-09-08",
+          "keywords": [],
+          "url": "https://www.npmjs.com/package/@firebase-function-kits/firestore-genai-chatbot",
+          "kind": "official",
+          "stage": "preview"
+        }
+      ],
       "guides": [],
-      "exit": "none"
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
+      "exit": "kit_preview"
     },
     {
       "ref": "twilio/send-message",
@@ -517,6 +742,12 @@
       "hub_url": "https://extensions.dev/extensions/twilio/send-message",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs18",
+        "status": "decommissioned",
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
+      },
       "exit": "none"
     },
     {
@@ -549,9 +780,27 @@
       },
       "stale": false,
       "hub_url": "https://extensions.dev/extensions/firebase/firestore-counter",
-      "kits": [],
+      "kits": [
+        {
+          "name": "@firebase-function-kits/firestore-counter",
+          "version": "0.0.1",
+          "next": "0.0.2-rc.7",
+          "description": "Distributed, sharded counters for Firestore",
+          "date": "2026-09-15",
+          "keywords": [],
+          "url": "https://www.npmjs.com/package/@firebase-function-kits/firestore-counter",
+          "kind": "official",
+          "stage": "preview"
+        }
+      ],
       "guides": [],
-      "exit": "none"
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
+      "exit": "kit_preview"
     },
     {
       "ref": "googlecloud/firestore-multimodal-genai",
@@ -595,6 +844,12 @@
       "hub_url": "https://extensions.dev/extensions/googlecloud/firestore-multimodal-genai",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
       "exit": "none"
     },
     {
@@ -638,6 +893,12 @@
       "hub_url": "https://extensions.dev/extensions/kurtweston/functions-auto-stop-billing",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
       "exit": "none"
     },
     {
@@ -672,6 +933,12 @@
       "hub_url": "https://extensions.dev/extensions/meilisearch/firestore-meilisearch",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
       "exit": "none"
     },
     {
@@ -706,6 +973,12 @@
       "hub_url": "https://extensions.dev/extensions/elastic/firestore-elastic-app-search",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs14",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -738,6 +1011,7 @@
       "hub_url": "https://extensions.dev/extensions/firebase/firestore-shorten-urls-bitly",
       "kits": [],
       "guides": [],
+      "runtime": null,
       "exit": "none"
     },
     {
@@ -784,9 +1058,34 @@
       },
       "stale": false,
       "hub_url": "https://extensions.dev/extensions/googlecloud/firestore-vector-search",
-      "kits": [],
-      "guides": [],
-      "exit": "none"
+      "kits": [
+        {
+          "name": "@firebase-function-kits/firestore-vector-search",
+          "version": "0.0.1",
+          "next": "0.0.2-rc.2",
+          "description": "Vector similarity search over a Firestore collection",
+          "date": "2026-09-08",
+          "keywords": [],
+          "url": "https://www.npmjs.com/package/@firebase-function-kits/firestore-vector-search",
+          "kind": "official",
+          "stage": "preview"
+        }
+      ],
+      "guides": [
+        {
+          "type": "issue",
+          "title": "firestore-vector-search migration (closed 2026-07-28)",
+          "url": "https://github.com/GoogleCloudPlatform/firebase-extensions/issues/1124",
+          "checked": "2026-12-03"
+        }
+      ],
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
+      "exit": "kit_preview"
     },
     {
       "ref": "htsuruo/back-up-firestore-to-storage",
@@ -820,6 +1119,7 @@
       "hub_url": "https://extensions.dev/extensions/htsuruo/back-up-firestore-to-storage",
       "kits": [],
       "guides": [],
+      "runtime": null,
       "exit": "none"
     },
     {
@@ -854,6 +1154,12 @@
       "hub_url": "https://extensions.dev/extensions/invertase/export-user-data",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs14",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -890,6 +1196,12 @@
       "hub_url": "https://extensions.dev/extensions/rowy/firestore-user-document",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs16",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -922,9 +1234,34 @@
       },
       "stale": false,
       "hub_url": "https://extensions.dev/extensions/firebase/firestore-bundle-builder",
-      "kits": [],
-      "guides": [],
-      "exit": "none"
+      "kits": [
+        {
+          "name": "@firebase-function-kits/firestore-bundle-builder",
+          "version": "0.0.1",
+          "next": "0.0.2-rc.3",
+          "description": "Build and serve Firestore data bundles as a deployable Firebase Function",
+          "date": "2026-09-08",
+          "keywords": [],
+          "url": "https://www.npmjs.com/package/@firebase-function-kits/firestore-bundle-builder",
+          "kind": "official",
+          "stage": "preview"
+        }
+      ],
+      "guides": [
+        {
+          "type": "issue",
+          "title": "firestore-bundle-builder migration (open)",
+          "url": "https://github.com/firebase/firestore-bundle-builder/issues/68",
+          "checked": "2026-12-03"
+        }
+      ],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
+      "exit": "kit_preview"
     },
     {
       "ref": "mailersend/mailersend-email",
@@ -958,6 +1295,7 @@
       "hub_url": "https://extensions.dev/extensions/mailersend/mailersend-email",
       "kits": [],
       "guides": [],
+      "runtime": null,
       "exit": "none"
     },
     {
@@ -990,9 +1328,27 @@
       },
       "stale": false,
       "hub_url": "https://extensions.dev/extensions/firebase/rtdb-limit-child-nodes",
-      "kits": [],
+      "kits": [
+        {
+          "name": "@firebase-function-kits/rtdb-limit-child-nodes",
+          "version": "0.0.1",
+          "next": "0.0.2-rc.3",
+          "description": "Limit the number of child nodes under a Realtime Database path",
+          "date": "2026-09-08",
+          "keywords": [],
+          "url": "https://www.npmjs.com/package/@firebase-function-kits/rtdb-limit-child-nodes",
+          "kind": "official",
+          "stage": "preview"
+        }
+      ],
       "guides": [],
-      "exit": "none"
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
+      "exit": "kit_preview"
     },
     {
       "ref": "googlecloud/storage-extract-image-text",
@@ -1038,6 +1394,12 @@
       "hub_url": "https://extensions.dev/extensions/googlecloud/storage-extract-image-text",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
       "exit": "none"
     },
     {
@@ -1075,9 +1437,27 @@
       },
       "stale": false,
       "hub_url": "https://extensions.dev/extensions/googlecloud/speech-to-text",
-      "kits": [],
+      "kits": [
+        {
+          "name": "@firebase-function-kits/speech-to-text",
+          "version": "0.0.1",
+          "next": "0.0.2-rc.3",
+          "description": "Transcribe audio files in Cloud Storage to text using Cloud Speech-to-Text, as a deployable Firebase Function",
+          "date": "2026-09-08",
+          "keywords": [],
+          "url": "https://www.npmjs.com/package/@firebase-function-kits/speech-to-text",
+          "kind": "official",
+          "stage": "preview"
+        }
+      ],
       "guides": [],
-      "exit": "none"
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
+      "exit": "kit_preview"
     },
     {
       "ref": "invertase/image-processing-api",
@@ -1111,6 +1491,12 @@
       "hub_url": "https://extensions.dev/extensions/invertase/image-processing-api",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -1145,6 +1531,12 @@
       "hub_url": "https://extensions.dev/extensions/messagebird/firestore-messagebird-send-msg",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs10",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -1191,6 +1583,12 @@
       "hub_url": "https://extensions.dev/extensions/pdfplum/firestore-pdf-generator",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -1225,6 +1623,12 @@
       "hub_url": "https://extensions.dev/extensions/stream/auth-chat",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -1259,6 +1663,12 @@
       "hub_url": "https://extensions.dev/extensions/stripe/firestore-stripe-invoices",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs10",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -1300,6 +1710,12 @@
       "hub_url": "https://extensions.dev/extensions/googlecloud/text-to-speech",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
       "exit": "none"
     },
     {
@@ -1336,6 +1752,12 @@
       "hub_url": "https://extensions.dev/extensions/jasurbekergashev/firestore-importer",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -1373,6 +1795,12 @@
       "hub_url": "https://extensions.dev/extensions/jauntybrain/firebase-flow-links",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -1419,6 +1847,12 @@
       "hub_url": "https://extensions.dev/extensions/shiftescape/firestore-chatgpt-bot",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -1453,6 +1887,12 @@
       "hub_url": "https://extensions.dev/extensions/adamnathanlewis/ext-firestore-soft-deletes",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs16",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -1489,6 +1929,12 @@
       "hub_url": "https://extensions.dev/extensions/djawadi/http-export-sheets",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs16",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -1523,9 +1969,27 @@
       },
       "stale": false,
       "hub_url": "https://extensions.dev/extensions/googlecloud/bigquery-firestore-export",
-      "kits": [],
+      "kits": [
+        {
+          "name": "@firebase-function-kits/bigquery-firestore-export",
+          "version": "0.0.1",
+          "next": "0.0.2-rc.5",
+          "description": "Reverse-sync rows from BigQuery into Firestore",
+          "date": "2026-09-13",
+          "keywords": [],
+          "url": "https://www.npmjs.com/package/@firebase-function-kits/bigquery-firestore-export",
+          "kind": "official",
+          "stage": "preview"
+        }
+      ],
       "guides": [],
-      "exit": "none"
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
+      "exit": "kit_preview"
     },
     {
       "ref": "nickschaefer/storage-generate-thumbnails",
@@ -1564,6 +2028,12 @@
       "hub_url": "https://extensions.dev/extensions/nickschaefer/storage-generate-thumbnails",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs18",
+        "status": "decommissioned",
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
+      },
       "exit": "none"
     },
     {
@@ -1600,6 +2070,12 @@
       "hub_url": "https://extensions.dev/extensions/nushio/historian",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
       "exit": "none"
     },
     {
@@ -1646,6 +2122,12 @@
       "hub_url": "https://extensions.dev/extensions/pdfplum/http-pdf-generator",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -1680,6 +2162,12 @@
       "hub_url": "https://extensions.dev/extensions/twilio/sendgrid-sync-contacts",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs18",
+        "status": "decommissioned",
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
+      },
       "exit": "none"
     },
     {
@@ -1722,6 +2210,12 @@
       "hub_url": "https://extensions.dev/extensions/50fifty/auth-scheduled-backup",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -1758,6 +2252,12 @@
       "hub_url": "https://extensions.dev/extensions/gavinsawyer/firebase-web-authn",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs18",
+        "status": "decommissioned",
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
+      },
       "exit": "none"
     },
     {
@@ -1790,9 +2290,27 @@
       },
       "stale": false,
       "hub_url": "https://extensions.dev/extensions/googlecloud/firestore-incremental-capture",
-      "kits": [],
+      "kits": [
+        {
+          "name": "@firebase-function-kits/firestore-incremental-capture",
+          "version": "0.0.1",
+          "next": "0.0.2-rc.3",
+          "description": "Incremental point-in-time capture of Firestore changes as a deployable Firebase Function",
+          "date": "2026-09-08",
+          "keywords": [],
+          "url": "https://www.npmjs.com/package/@firebase-function-kits/firestore-incremental-capture",
+          "kind": "official",
+          "stage": "preview"
+        }
+      ],
       "guides": [],
-      "exit": "none"
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
+      "exit": "kit_preview"
     },
     {
       "ref": "googlecloud/firestore-semantic-search",
@@ -1839,6 +2357,12 @@
       "hub_url": "https://extensions.dev/extensions/googlecloud/firestore-semantic-search",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
       "exit": "none"
     },
     {
@@ -1881,6 +2405,12 @@
       "hub_url": "https://extensions.dev/extensions/googlecloud/storage-label-images",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
       "exit": "none"
     },
     {
@@ -1920,6 +2450,12 @@
       "hub_url": "https://extensions.dev/extensions/googlemapsplatform/firestore-geocode-address",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs18",
+        "status": "decommissioned",
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
+      },
       "exit": "none"
     },
     {
@@ -1960,6 +2496,12 @@
       "hub_url": "https://extensions.dev/extensions/grid/grid-cms",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -1994,6 +2536,12 @@
       "hub_url": "https://extensions.dev/extensions/jigsaw/firestore-perspective-toxicity",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs10",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -2030,6 +2578,12 @@
       "hub_url": "https://extensions.dev/extensions/mark/storage-googledrive-export",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs18",
+        "status": "decommissioned",
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
+      },
       "exit": "none"
     },
     {
@@ -2064,6 +2618,12 @@
       "hub_url": "https://extensions.dev/extensions/moralis/moralis-streams",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs14",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -2101,6 +2661,12 @@
       "hub_url": "https://extensions.dev/extensions/msg91/msg91-send-msg",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
       "exit": "none"
     },
     {
@@ -2137,6 +2703,12 @@
       "hub_url": "https://extensions.dev/extensions/yaman/firestore-connect-document",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs16",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -2178,6 +2750,12 @@
       "hub_url": "https://extensions.dev/extensions/googlemapsplatform/firestore-validate-address",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs16",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -2221,6 +2799,12 @@
       "hub_url": "https://extensions.dev/extensions/jauntybrain/storage-detect-objects",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs16",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -2255,6 +2839,12 @@
       "hub_url": "https://extensions.dev/extensions/stream/auth-activity-feeds",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -2294,6 +2884,12 @@
       "hub_url": "https://extensions.dev/extensions/cloudflare/cloudflare-turnstile-app-check-provider",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs18",
+        "status": "decommissioned",
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
+      },
       "exit": "none"
     },
     {
@@ -2335,6 +2931,12 @@
       "hub_url": "https://extensions.dev/extensions/googlecloud/storage-label-videos",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
       "exit": "none"
     },
     {
@@ -2371,6 +2973,12 @@
       "hub_url": "https://extensions.dev/extensions/invertase/firestore-stripe-invoices",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -2409,6 +3017,12 @@
       "hub_url": "https://extensions.dev/extensions/mskvitalii/auth-send-message-to-slack",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -2446,6 +3060,12 @@
       "hub_url": "https://extensions.dev/extensions/customerio/sync-customerio",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs16",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -2482,6 +3102,12 @@
       "hub_url": "https://extensions.dev/extensions/mark/auth-send-message-to-telegram",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs16",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -2516,6 +3142,12 @@
       "hub_url": "https://extensions.dev/extensions/vonage/firestore-vonage-video-express",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs14",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -2550,6 +3182,7 @@
       "hub_url": "https://extensions.dev/extensions/htsuruo/trigger-github-issues-from-crashlytics",
       "kits": [],
       "guides": [],
+      "runtime": null,
       "exit": "none"
     },
     {
@@ -2584,6 +3217,12 @@
       "hub_url": "https://extensions.dev/extensions/snap/snapchat-login",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs12",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -2618,6 +3257,12 @@
       "hub_url": "https://extensions.dev/extensions/stream/firestore-activity-feeds",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -2652,6 +3297,12 @@
       "hub_url": "https://extensions.dev/extensions/alexmamo/firestore-document-size",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs18",
+        "status": "decommissioned",
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
+      },
       "exit": "none"
     },
     {
@@ -2686,6 +3337,12 @@
       "hub_url": "https://extensions.dev/extensions/invertase/firestore-record-acknowledgments",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs14",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -2725,6 +3382,12 @@
       "hub_url": "https://extensions.dev/extensions/nuverax/nuverax-5bf48",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs16",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -2761,6 +3424,12 @@
       "hub_url": "https://extensions.dev/extensions/timeseal/firebase-timeseal-timestamp",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs16",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -2795,6 +3464,12 @@
       "hub_url": "https://extensions.dev/extensions/edgarjc/firestore-send-slack-notification",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -2834,6 +3509,12 @@
       "hub_url": "https://extensions.dev/extensions/googlemapsplatform/bigquery-geocode-address",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs18",
+        "status": "decommissioned",
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
+      },
       "exit": "none"
     },
     {
@@ -2868,6 +3549,12 @@
       "hub_url": "https://extensions.dev/extensions/justpass-me/justpass-me",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs16",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -2903,6 +3590,7 @@
       "hub_url": "https://extensions.dev/extensions/oddbit/firebase-alerts",
       "kits": [],
       "guides": [],
+      "runtime": null,
       "exit": "none"
     },
     {
@@ -2937,6 +3625,12 @@
       "hub_url": "https://extensions.dev/extensions/pangea/storage-file-intel",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -2971,6 +3665,12 @@
       "hub_url": "https://extensions.dev/extensions/shipengine/calculate-rates",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs14",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -3005,6 +3705,12 @@
       "hub_url": "https://extensions.dev/extensions/snap/snapchat-sticker-generator",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs14",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -3041,6 +3747,12 @@
       "hub_url": "https://extensions.dev/extensions/tomas-piaggio/field-uniqueness",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs14",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -3077,6 +3789,12 @@
       "hub_url": "https://extensions.dev/extensions/web3auth/web3-wallet-generator",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs18",
+        "status": "decommissioned",
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
+      },
       "exit": "none"
     },
     {
@@ -3113,6 +3831,12 @@
       "hub_url": "https://extensions.dev/extensions/yaman/generate-og-image",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs14",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -3149,6 +3873,12 @@
       "hub_url": "https://extensions.dev/extensions/elytron/firestore-search-extension",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -3192,6 +3922,12 @@
       "hub_url": "https://extensions.dev/extensions/googlecloud/storage-reverse-image-search",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -3229,6 +3965,12 @@
       "hub_url": "https://extensions.dev/extensions/inqbarna/traceback",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
       "exit": "none"
     },
     {
@@ -3263,6 +4005,12 @@
       "hub_url": "https://extensions.dev/extensions/mongodb-atlas/mongodb-functions",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs18",
+        "status": "decommissioned",
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
+      },
       "exit": "none"
     },
     {
@@ -3304,6 +4052,12 @@
       "hub_url": "https://extensions.dev/extensions/movejourney/firestore-elevenlabs-tts",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
       "exit": "none"
     },
     {
@@ -3338,6 +4092,12 @@
       "hub_url": "https://extensions.dev/extensions/pabblyconnect/firestore-pabbly-connector",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -3372,6 +4132,12 @@
       "hub_url": "https://extensions.dev/extensions/pangea/firestore-audit-document",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -3406,6 +4172,12 @@
       "hub_url": "https://extensions.dev/extensions/pangea/firestore-redact-text",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -3440,6 +4212,12 @@
       "hub_url": "https://extensions.dev/extensions/purchasely/purchasely-in-app-purchases",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs18",
+        "status": "decommissioned",
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
+      },
       "exit": "none"
     },
     {
@@ -3474,6 +4252,12 @@
       "hub_url": "https://extensions.dev/extensions/shipengine/purchase-labels",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs14",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -3508,6 +4292,12 @@
       "hub_url": "https://extensions.dev/extensions/shipengine/track-labels",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs14",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -3542,6 +4332,12 @@
       "hub_url": "https://extensions.dev/extensions/twilio/abandoned-cart-emails",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs18",
+        "status": "decommissioned",
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
+      },
       "exit": "none"
     },
     {
@@ -3579,6 +4375,12 @@
       "hub_url": "https://extensions.dev/extensions/bkrtools/firemongo-bridge",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -3617,6 +4419,12 @@
       "hub_url": "https://extensions.dev/extensions/chatkitty/chatkitty",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs18",
+        "status": "decommissioned",
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
+      },
       "exit": "none"
     },
     {
@@ -3657,6 +4465,12 @@
       "hub_url": "https://extensions.dev/extensions/huan/firegen",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -3697,6 +4511,12 @@
       "hub_url": "https://extensions.dev/extensions/invertase/firestore-huggingface-inference-api",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs18",
+        "status": "decommissioned",
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
+      },
       "exit": "none"
     },
     {
@@ -3735,6 +4555,12 @@
       "hub_url": "https://extensions.dev/extensions/invitteme/invitte-auth-sync",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -3778,6 +4604,12 @@
       "hub_url": "https://extensions.dev/extensions/iproov/auth-iproov",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs18",
+        "status": "decommissioned",
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
+      },
       "exit": "none"
     },
     {
@@ -3810,6 +4642,7 @@
       "hub_url": "https://extensions.dev/extensions/jamiecurnow/firestore-to-mongodb",
       "kits": [],
       "guides": [],
+      "runtime": null,
       "exit": "none"
     },
     {
@@ -3844,6 +4677,12 @@
       "hub_url": "https://extensions.dev/extensions/modelpilot/modelpilot-router-firebase",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -3878,6 +4717,12 @@
       "hub_url": "https://extensions.dev/extensions/nimbasmsapi/nimbasmsapi",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs18",
+        "status": "decommissioned",
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
+      },
       "exit": "none"
     },
     {
@@ -3912,6 +4757,12 @@
       "hub_url": "https://extensions.dev/extensions/openfort/firestore-openfort-transactions",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs18",
+        "status": "decommissioned",
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
+      },
       "exit": "none"
     },
     {
@@ -3947,6 +4798,12 @@
       "hub_url": "https://extensions.dev/extensions/pangea/firestore-audit-log",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
       "exit": "none"
     },
     {
@@ -3981,6 +4838,12 @@
       "hub_url": "https://extensions.dev/extensions/pushfire-subscribers-sync/pushfire-subscribers-sync",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs18",
+        "status": "decommissioned",
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
+      },
       "exit": "none"
     },
     {
@@ -4015,6 +4878,12 @@
       "hub_url": "https://extensions.dev/extensions/shipengine/validate-addresses",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs14",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -4051,6 +4920,12 @@
       "hub_url": "https://extensions.dev/extensions/summerhammer/firestore-liqpay-payments",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs18",
+        "status": "decommissioned",
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
+      },
       "exit": "none"
     },
     {
@@ -4087,6 +4962,12 @@
       "hub_url": "https://extensions.dev/extensions/tomas-piaggio/field-uniqueness-http",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs14",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -4123,6 +5004,12 @@
       "hub_url": "https://extensions.dev/extensions/vonage/firebase-vonage-messages",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs16",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     },
     {
@@ -4159,6 +5046,12 @@
       "hub_url": "https://extensions.dev/extensions/yaman/firestore-one-to-one",
       "kits": [],
       "guides": [],
+      "runtime": {
+        "runtime": "nodejs14",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
       "exit": "none"
     }
   ],

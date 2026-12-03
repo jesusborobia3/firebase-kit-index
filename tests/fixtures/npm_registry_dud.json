@@ -1,0 +1,52 @@
+{
+ "_id": "@firebase-function-kits/delete-user-data",
+ "_rev": "12-91294be6dfb3f6163152969a58ae2e67",
+ "name": "@firebase-function-kits/delete-user-data",
+ "dist-tags": {
+  "latest": "0.0.1",
+  "next": "0.0.2-rc.8"
+ },
+ "versions": {
+  "0.0.1": {
+   "name": "@firebase-function-kits/delete-user-data",
+   "version": "0.0.1",
+   "description": "Delete user data across Firestore, RTDB, and Storage on account deletion"
+  },
+  "0.0.2-rc.8": {
+   "name": "@firebase-function-kits/delete-user-data",
+   "version": "0.0.2-rc.8",
+   "description": "Delete user data across Firestore, RTDB, and Storage on account deletion"
+  }
+ },
+ "time": {
+  "created": "2026-08-20T16:54:34.958Z",
+  "modified": "2026-09-14T21:15:38.380Z",
+  "0.0.1": "2026-08-20T16:54:35.308Z",
+  "0.0.2-rc.8": "2026-09-14T21:15:38.016Z"
+ },
+ "bugs": {
+  "url": "https://github.com/firebase/extensions/issues"
+ },
+ "license": "Apache-2.0",
+ "homepage": "https://github.com/firebase/extensions#readme",
+ "repository": {
+  "url": "git+https://github.com/firebase/extensions.git",
+  "type": "git"
+ },
+ "description": "Delete user data across Firestore, RTDB, and Storage on account deletion",
+ "maintainers": [
+  {
+   "name": "ajp.google",
+   "email": "ajp@google.com"
+  },
+  {
+   "name": "inlined",
+   "email": "thomas.bouldin@gmail.com"
+  },
+  {
+   "name": "firebase-ops",
+   "email": "firebase-npm@google.com"
+  }
+ ],
+ "readmeFilename": ""
+}
