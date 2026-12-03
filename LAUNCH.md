@@ -17,6 +17,8 @@ Target: public repo `firebase-kit-index` on the project's GitHub account, site o
 4. `curl -sI https://<account>.github.io/firebase-kit-index/` returns 200 and `feed.xml` opens.
 5. Open the issues in `ISSUES.md` with the label `good first issue`.
 
+Launched 2026-12-03 (repo created with the API, Pages enabled after the first push, so the first deploy was redone with the next commit).
+
 ## Repo settings
 
 - Description: "What replaces each Firebase Extension before the 31 March 2027 shutdown: function kits, third-party kits, guides, and the Node runtime of each."
