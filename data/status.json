@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T19:32:43Z",
+  "generated": "2026-12-07T17:28:06Z",
   "ok": true,
   "errors": [],
   "extensions": 112,
@@ -9,12 +9,12 @@
     "publisher_kit": 2,
     "third_party_kit": 1
   },
-  "active_installs": 289040,
-  "active_installs_with_route": 241500,
+  "active_installs": 288330,
+  "active_installs_with_route": 241200,
   "by_runtime": {
-    "decommissioned": 79,
+    "decommissioned": 78,
     "no_functions": 8,
-    "supported": 25
+    "supported": 26
   },
-  "active_installs_on_decommissioned_runtime": 37080
+  "active_installs_on_decommissioned_runtime": 36760
 }

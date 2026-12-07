@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T19:32:43Z",
+  "generated": "2026-12-07T17:28:06Z",
   "shutdown": "2027-03-31",
   "source": "https://extensions.dev/extensions",
   "runtime_calendar": {
@@ -60,14 +60,14 @@
       "publisher_kit": 2,
       "third_party_kit": 1
     },
-    "active_installs": 289040,
-    "active_installs_with_route": 241500,
+    "active_installs": 288330,
+    "active_installs_with_route": 241200,
     "by_runtime": {
-      "decommissioned": 79,
+      "decommissioned": 78,
       "no_functions": 8,
-      "supported": 25
+      "supported": 26
     },
-    "active_installs_on_decommissioned_runtime": 37080
+    "active_installs_on_decommissioned_runtime": 36760
   },
   "extensions": [
     {
@@ -77,14 +77,14 @@
       "name": "Stream Firestore to BigQuery",
       "publisher": "Firebase",
       "description": "Sends realtime, incremental updates from a specified Cloud Firestore collection to BigQuery.",
-      "active_installs": 105000,
+      "active_installs": 104800,
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/firebase/extensions",
-      "version": "0.3.3",
+      "version": "0.3.4",
       "tags": [],
-      "released": "2026-07-15",
-      "source": "https://github.com/firebase/extensions/tree/1ac8343194b1b009bbfee5d6da492ab499d4d030",
+      "released": "2026-12-04",
+      "source": "https://github.com/firebase/extensions/tree/5e7319643e1bf16f1be85fc8795f909f407f47d2",
       "runtimes": [
         "nodejs22"
       ],
@@ -134,10 +134,10 @@
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/firebase/extensions",
-      "version": "0.2.10",
+      "version": "0.2.11",
       "tags": [],
-      "released": "2026-07-15",
-      "source": "https://github.com/firebase/extensions/tree/1ac8343194b1b009bbfee5d6da492ab499d4d030",
+      "released": "2026-12-04",
+      "source": "https://github.com/firebase/extensions/tree/5e7319643e1bf16f1be85fc8795f909f407f47d2",
       "runtimes": [],
       "functions_api": [
         "v2"
@@ -182,7 +182,7 @@
       "name": "Search Firestore with Algolia",
       "publisher": "Algolia",
       "description": "Enables full text search of your Cloud Firestore data with Algolia.",
-      "active_installs": 36700,
+      "active_installs": 36600,
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/algolia/firestore-algolia-search",
@@ -259,10 +259,10 @@
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/firebase/extensions",
-      "version": "0.3.6",
+      "version": "0.3.7",
       "tags": [],
-      "released": "2026-07-15",
-      "source": "https://github.com/firebase/extensions/tree/1ac8343194b1b009bbfee5d6da492ab499d4d030",
+      "released": "2026-12-04",
+      "source": "https://github.com/firebase/extensions/tree/5e7319643e1bf16f1be85fc8795f909f407f47d2",
       "runtimes": [
         "nodejs22"
       ],
@@ -358,10 +358,10 @@
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/firebase/extensions",
-      "version": "0.1.30",
+      "version": "0.1.32",
       "tags": [],
-      "released": "2026-07-15",
-      "source": "https://github.com/firebase/extensions/tree/1ac8343194b1b009bbfee5d6da492ab499d4d030",
+      "released": "2026-12-04",
+      "source": "https://github.com/firebase/extensions/tree/5e7319643e1bf16f1be85fc8795f909f407f47d2",
       "runtimes": [
         "nodejs22"
       ],
@@ -413,7 +413,7 @@
       "name": "Run Payments with Stripe",
       "publisher": "Invertase",
       "description": "Controls access to paid content by syncing your one-time and recurring payments with Firebase Authentication.",
-      "active_installs": 6700,
+      "active_installs": 6600,
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/invertase/stripe-firebase-extensions",
@@ -521,39 +521,6 @@
       "exit": "publisher_kit"
     },
     {
-      "ref": "typesense/firestore-typesense-search",
-      "publisher_id": "typesense",
-      "extension_id": "firestore-typesense-search",
-      "name": "Search Firestore with Typesense",
-      "publisher": "Typesense",
-      "description": "Indexes data from Firestore into Typesense for full-text search",
-      "active_installs": 4500,
-      "verified": true,
-      "deprecated": false,
-      "repo": "https://github.com/typesense/firestore-typesense-search",
-      "version": "3.0.0",
-      "tags": [],
-      "released": "2026-10-05",
-      "source": "https://github.com/typesense/firestore-typesense-search/tree/b8e04ff3ffaa4fb27015bfb799a360dee80d6014",
-      "runtimes": [],
-      "functions_api": [
-        "v2"
-      ],
-      "billing_required": true,
-      "license": "Apache-2.0",
-      "hub_kit": {
-        "status": "none",
-        "package": null,
-        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
-      },
-      "stale": false,
-      "hub_url": "https://extensions.dev/extensions/typesense/firestore-typesense-search",
-      "kits": [],
-      "guides": [],
-      "runtime": null,
-      "exit": "none"
-    },
-    {
       "ref": "firebase/firestore-translate-text",
       "publisher_id": "firebase",
       "extension_id": "firestore-translate-text",
@@ -564,12 +531,12 @@
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/firebase/extensions",
-      "version": "0.1.30",
+      "version": "0.1.31",
       "tags": [
         "ai"
       ],
-      "released": "2026-07-15",
-      "source": "https://github.com/firebase/extensions/tree/1ac8343194b1b009bbfee5d6da492ab499d4d030",
+      "released": "2026-12-04",
+      "source": "https://github.com/firebase/extensions/tree/5e7319643e1bf16f1be85fc8795f909f407f47d2",
       "runtimes": [
         "nodejs22"
       ],
@@ -608,13 +575,46 @@
       "exit": "kit_preview"
     },
     {
+      "ref": "typesense/firestore-typesense-search",
+      "publisher_id": "typesense",
+      "extension_id": "firestore-typesense-search",
+      "name": "Search Firestore with Typesense",
+      "publisher": "Typesense",
+      "description": "Indexes data from Firestore into Typesense for full-text search",
+      "active_installs": 4400,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/typesense/firestore-typesense-search",
+      "version": "3.0.0",
+      "tags": [],
+      "released": "2026-10-05",
+      "source": "https://github.com/typesense/firestore-typesense-search/tree/b8e04ff3ffaa4fb27015bfb799a360dee80d6014",
+      "runtimes": [],
+      "functions_api": [
+        "v2"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/typesense/firestore-typesense-search",
+      "kits": [],
+      "guides": [],
+      "runtime": null,
+      "exit": "none"
+    },
+    {
       "ref": "mailchimp/mailchimp-firebase-sync",
       "publisher_id": "mailchimp",
       "extension_id": "mailchimp-firebase-sync",
       "name": "Manage Marketing with Mailchimp",
       "publisher": "Mailchimp",
       "description": "Syncs user data with a Mailchimp audience for sending personalized email marketing campaigns.",
-      "active_installs": 3500,
+      "active_installs": 3400,
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/mailchimp/Firebase",
@@ -658,7 +658,7 @@
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/googlecloudplatform/firebase-extensions",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "tags": [
         "ai",
         "chatbot-ai",
@@ -671,8 +671,8 @@
         "nlp",
         "google-ai"
       ],
-      "released": "2026-09-30",
-      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/6b5ea3d0c56ab9c64d109c2d5be0428d0642b8ee",
+      "released": "2026-12-04",
+      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/106520c72e637e445c7790058c4c4bd003221a20",
       "runtimes": [
         "nodejs22"
       ],
@@ -761,10 +761,10 @@
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/firebase/extensions",
-      "version": "0.2.17",
+      "version": "0.2.18",
       "tags": [],
-      "released": "2026-07-15",
-      "source": "https://github.com/firebase/extensions/tree/1ac8343194b1b009bbfee5d6da492ab499d4d030",
+      "released": "2026-12-04",
+      "source": "https://github.com/firebase/extensions/tree/5e7319643e1bf16f1be85fc8795f909f407f47d2",
       "runtimes": [
         "nodejs22"
       ],
@@ -813,7 +813,7 @@
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/googlecloudplatform/firebase-extensions",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "tags": [
         "ai",
         "generative-ai",
@@ -825,8 +825,8 @@
         "nlp",
         "google-ai"
       ],
-      "released": "2026-12-01",
-      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/a120ca0f864f720172fdba8eb8260e8ebe6eb504",
+      "released": "2026-12-04",
+      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/106520c72e637e445c7790058c4c4bd003221a20",
       "runtimes": [
         "nodejs22"
       ],
@@ -992,10 +992,10 @@
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/firebase/extensions",
-      "version": "0.2.6",
+      "version": "0.2.7",
       "tags": [],
-      "released": "2026-07-15",
-      "source": "https://github.com/firebase/extensions/tree/1ac8343194b1b009bbfee5d6da492ab499d4d030",
+      "released": "2026-12-04",
+      "source": "https://github.com/firebase/extensions/tree/5e7319643e1bf16f1be85fc8795f909f407f47d2",
       "runtimes": [],
       "functions_api": [
         "v2"
@@ -1025,7 +1025,7 @@
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/googlecloudplatform/firebase-extensions",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "tags": [
         "ai",
         "search",
@@ -1041,8 +1041,8 @@
         "google-ai",
         "firestore"
       ],
-      "released": "2026-03-26",
-      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/99c6b644876d4f78f2167e7cf2473fbb5528c450",
+      "released": "2026-12-04",
+      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/106520c72e637e445c7790058c4c4bd003221a20",
       "runtimes": [
         "nodejs22"
       ],
@@ -1309,10 +1309,10 @@
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/firebase/extensions",
-      "version": "0.1.20",
+      "version": "0.1.21",
       "tags": [],
-      "released": "2026-07-15",
-      "source": "https://github.com/firebase/extensions/tree/1ac8343194b1b009bbfee5d6da492ab499d4d030",
+      "released": "2026-12-04",
+      "source": "https://github.com/firebase/extensions/tree/5e7319643e1bf16f1be85fc8795f909f407f47d2",
       "runtimes": [
         "nodejs22"
       ],
@@ -1804,58 +1804,6 @@
       "exit": "none"
     },
     {
-      "ref": "shiftescape/firestore-chatgpt-bot",
-      "publisher_id": "shiftescape",
-      "extension_id": "firestore-chatgpt-bot",
-      "name": "Chatbot with ChatGPT",
-      "publisher": "shiftEscape",
-      "description": "Deploy customizable chatbots using ChatGPT API and Cloud Firestore.",
-      "active_installs": 300,
-      "verified": true,
-      "deprecated": false,
-      "repo": "https://github.com/shiftEscape/firebase-extensions",
-      "version": "1.0.1",
-      "tags": [
-        "ai",
-        "chatgpt",
-        "chatbot-api",
-        "generative-ai",
-        "text-ai",
-        "language-ai",
-        "large-language-models",
-        "conversational-ai",
-        "llm",
-        "nlp",
-        "open-ai"
-      ],
-      "released": "2025-09-21",
-      "source": "https://github.com/shiftEscape/firebase-extensions/tree/16defed9fb687eac493c0c797bd8dac55cb021da",
-      "runtimes": [
-        "nodejs20"
-      ],
-      "functions_api": [
-        "v1"
-      ],
-      "billing_required": true,
-      "license": "Apache-2.0",
-      "hub_kit": {
-        "status": "none",
-        "package": null,
-        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
-      },
-      "stale": false,
-      "hub_url": "https://extensions.dev/extensions/shiftescape/firestore-chatgpt-bot",
-      "kits": [],
-      "guides": [],
-      "runtime": {
-        "runtime": "nodejs20",
-        "status": "decommissioned",
-        "deprecation": "2026-04-30",
-        "decommission": "2026-10-30"
-      },
-      "exit": "none"
-    },
-    {
       "ref": "adamnathanlewis/ext-firestore-soft-deletes",
       "publisher_id": "adamnathanlewis",
       "extension_id": "ext-firestore-soft-deletes",
@@ -1948,12 +1896,12 @@
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/googlecloudplatform/firebase-extensions",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "tags": [
         "utilities"
       ],
-      "released": "2026-03-02",
-      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/02b12c7c61c4ac7d7e0be1df966f2610e8c25fc2",
+      "released": "2026-12-04",
+      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/0bfe11815204a9ba5c32c7785679d322ca9894f8",
       "runtimes": [
         "nodejs22"
       ],
@@ -2131,6 +2079,58 @@
       "exit": "none"
     },
     {
+      "ref": "shiftescape/firestore-chatgpt-bot",
+      "publisher_id": "shiftescape",
+      "extension_id": "firestore-chatgpt-bot",
+      "name": "Chatbot with ChatGPT",
+      "publisher": "shiftEscape",
+      "description": "Deploy customizable chatbots using ChatGPT API and Cloud Firestore.",
+      "active_installs": 200,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/shiftEscape/firebase-extensions",
+      "version": "1.0.1",
+      "tags": [
+        "ai",
+        "chatgpt",
+        "chatbot-api",
+        "generative-ai",
+        "text-ai",
+        "language-ai",
+        "large-language-models",
+        "conversational-ai",
+        "llm",
+        "nlp",
+        "open-ai"
+      ],
+      "released": "2025-09-21",
+      "source": "https://github.com/shiftEscape/firebase-extensions/tree/16defed9fb687eac493c0c797bd8dac55cb021da",
+      "runtimes": [
+        "nodejs20"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/shiftescape/firestore-chatgpt-bot",
+      "kits": [],
+      "guides": [],
+      "runtime": {
+        "runtime": "nodejs20",
+        "status": "decommissioned",
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
+      },
+      "exit": "none"
+    },
+    {
       "ref": "twilio/sendgrid-sync-contacts",
       "publisher_id": "twilio",
       "extension_id": "sendgrid-sync-contacts",
@@ -2271,10 +2271,10 @@
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/googlecloudplatform/firebase-extensions",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "tags": [],
-      "released": "2026-12-02",
-      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/d802fcaba447f5a10970893f45151cfa04285133",
+      "released": "2026-12-04",
+      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/0bfe11815204a9ba5c32c7785679d322ca9894f8",
       "runtimes": [
         "nodejs22"
       ],
@@ -2323,7 +2323,7 @@
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/googlecloudplatform/firebase-extensions",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "tags": [
         "ai",
         "search",
@@ -2337,8 +2337,8 @@
         "embeddings",
         "google-ai"
       ],
-      "released": "2026-12-02",
-      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/d802fcaba447f5a10970893f45151cfa04285133",
+      "released": "2026-12-04",
+      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/0bfe11815204a9ba5c32c7785679d322ca9894f8",
       "runtimes": [
         "nodejs22"
       ],
@@ -2848,51 +2848,6 @@
       "exit": "none"
     },
     {
-      "ref": "cloudflare/cloudflare-turnstile-app-check-provider",
-      "publisher_id": "cloudflare",
-      "extension_id": "cloudflare-turnstile-app-check-provider",
-      "name": "Cloudflare Turnstile App Check Provider",
-      "publisher": "Cloudflare",
-      "description": "The Cloudflare Turnstile App Check Provider for Firebase.",
-      "active_installs": 80,
-      "verified": false,
-      "deprecated": false,
-      "repo": "https://github.com/cloudflare/turnstile-firebase-app-check-provider",
-      "version": "0.1.0",
-      "tags": [
-        "cloudflare",
-        "turnstile",
-        "appcheck",
-        "appcheck-provider"
-      ],
-      "released": "2024-07-10",
-      "source": "https://github.com/cloudflare/turnstile-firebase-app-check-provider/tree/d50a9855b424f8fc7d56626e77e3f4fbd3d81118",
-      "runtimes": [
-        "nodejs18"
-      ],
-      "functions_api": [
-        "v1"
-      ],
-      "billing_required": true,
-      "license": "Apache-2.0",
-      "hub_kit": {
-        "status": "none",
-        "package": null,
-        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
-      },
-      "stale": false,
-      "hub_url": "https://extensions.dev/extensions/cloudflare/cloudflare-turnstile-app-check-provider",
-      "kits": [],
-      "guides": [],
-      "runtime": {
-        "runtime": "nodejs18",
-        "status": "decommissioned",
-        "deprecation": "2025-04-30",
-        "decommission": "2025-10-30"
-      },
-      "exit": "none"
-    },
-    {
       "ref": "googlecloud/storage-label-videos",
       "publisher_id": "googlecloud",
       "extension_id": "storage-label-videos",
@@ -3022,6 +2977,51 @@
         "status": "decommissioned",
         "deprecation": "2026-04-30",
         "decommission": "2026-10-30"
+      },
+      "exit": "none"
+    },
+    {
+      "ref": "cloudflare/cloudflare-turnstile-app-check-provider",
+      "publisher_id": "cloudflare",
+      "extension_id": "cloudflare-turnstile-app-check-provider",
+      "name": "Cloudflare Turnstile App Check Provider",
+      "publisher": "Cloudflare",
+      "description": "The Cloudflare Turnstile App Check Provider for Firebase.",
+      "active_installs": 70,
+      "verified": false,
+      "deprecated": false,
+      "repo": "https://github.com/cloudflare/turnstile-firebase-app-check-provider",
+      "version": "0.1.0",
+      "tags": [
+        "cloudflare",
+        "turnstile",
+        "appcheck",
+        "appcheck-provider"
+      ],
+      "released": "2024-07-10",
+      "source": "https://github.com/cloudflare/turnstile-firebase-app-check-provider/tree/d50a9855b424f8fc7d56626e77e3f4fbd3d81118",
+      "runtimes": [
+        "nodejs18"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/cloudflare/cloudflare-turnstile-app-check-provider",
+      "kits": [],
+      "guides": [],
+      "runtime": {
+        "runtime": "nodejs18",
+        "status": "decommissioned",
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
       },
       "exit": "none"
     },
@@ -3892,7 +3892,7 @@
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/googlecloudplatform/firebase-extensions",
-      "version": "0.1.10",
+      "version": "0.1.12",
       "tags": [
         "ai",
         "search",
@@ -3902,10 +3902,10 @@
         "image-similarity",
         "google-ai"
       ],
-      "released": "2025-09-01",
-      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/f6c7264b757db1ca1e92ad799e207fecc0299073",
+      "released": "2026-12-04",
+      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/0bfe11815204a9ba5c32c7785679d322ca9894f8",
       "runtimes": [
-        "nodejs20"
+        "nodejs22"
       ],
       "functions_api": [
         "v1",
@@ -3923,10 +3923,10 @@
       "kits": [],
       "guides": [],
       "runtime": {
-        "runtime": "nodejs20",
-        "status": "decommissioned",
-        "deprecation": "2026-04-30",
-        "decommission": "2026-10-30"
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
       },
       "exit": "none"
     },
@@ -4817,10 +4817,10 @@
       "verified": false,
       "deprecated": false,
       "repo": "https://github.com/FlywheelStudio/pushfire-libs-firebase-extension",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "tags": [],
-      "released": "2026-01-06",
-      "source": "https://github.com/FlywheelStudio/pushfire-libs-firebase-extension/tree/7768eaffaa8288d0c6cb9a6d0ee428f0e7f8fdf7",
+      "released": "2026-12-02",
+      "source": "https://github.com/FlywheelStudio/pushfire-libs-firebase-extension/tree/3c060f5a6cd9554cacd3d33431b2ea9274cd9896",
       "runtimes": [
         "nodejs18"
       ],
@@ -5072,14 +5072,6 @@
         "analytics"
       ],
       "url": "https://www.npmjs.com/package/@war10ck222/pocket-url"
-    },
-    {
-      "name": "@aldel/test-func-kit",
-      "version": "0.0.3",
-      "description": "A minimal, experimental function kit for Firebase.",
-      "date": "2026-10-30",
-      "keywords": [],
-      "url": "https://www.npmjs.com/package/@aldel/test-func-kit"
     }
   ]
 }
