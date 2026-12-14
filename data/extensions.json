@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T17:28:06Z",
+  "generated": "2026-12-14T23:14:18Z",
   "shutdown": "2027-03-31",
   "source": "https://extensions.dev/extensions",
   "runtime_calendar": {
@@ -56,18 +56,18 @@
     "extensions": 112,
     "by_exit": {
       "kit_preview": 12,
-      "none": 97,
-      "publisher_kit": 2,
-      "third_party_kit": 1
+      "none": 93,
+      "publisher_kit": 3,
+      "third_party_kit": 4
     },
-    "active_installs": 288330,
-    "active_installs_with_route": 241200,
+    "active_installs": 287330,
+    "active_installs_with_route": 268600,
     "by_runtime": {
-      "decommissioned": 78,
+      "decommissioned": 77,
       "no_functions": 8,
-      "supported": 26
+      "supported": 27
     },
-    "active_installs_on_decommissioned_runtime": 36760
+    "active_installs_on_decommissioned_runtime": 35960
   },
   "extensions": [
     {
@@ -77,7 +77,7 @@
       "name": "Stream Firestore to BigQuery",
       "publisher": "Firebase",
       "description": "Sends realtime, incremental updates from a specified Cloud Firestore collection to BigQuery.",
-      "active_installs": 104800,
+      "active_installs": 104700,
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/firebase/extensions",
@@ -130,7 +130,7 @@
       "name": "Trigger Email from Firestore",
       "publisher": "Firebase",
       "description": "Composes and sends an email based on the contents of a document written to a specified Cloud Firestore collection.",
-      "active_installs": 47300,
+      "active_installs": 47200,
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/firebase/extensions",
@@ -182,7 +182,7 @@
       "name": "Search Firestore with Algolia",
       "publisher": "Algolia",
       "description": "Enables full text search of your Cloud Firestore data with Algolia.",
-      "active_installs": 36600,
+      "active_installs": 36400,
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/algolia/firestore-algolia-search",
@@ -205,9 +205,9 @@
       "billing_required": true,
       "license": "Apache-2.0",
       "hub_kit": {
-        "status": "none",
-        "package": null,
-        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+        "status": "publisher_kit",
+        "package": "@algolia/firestore-search",
+        "text": "A function kit replacement, @algolia/firestore-search , for this extension is available now and will be maintained after the Extensions shut down. Learn how to install it"
       },
       "stale": false,
       "hub_url": "https://extensions.dev/extensions/algolia/firestore-algolia-search",
@@ -246,7 +246,7 @@
         "deprecation": "2027-04-30",
         "decommission": "2027-10-31"
       },
-      "exit": "third_party_kit"
+      "exit": "publisher_kit"
     },
     {
       "ref": "firebase/storage-resize-images",
@@ -255,7 +255,7 @@
       "name": "Resize Images",
       "publisher": "Firebase",
       "description": "Resizes images uploaded to Cloud Storage to a specified size, and optionally keeps or deletes the original image.",
-      "active_installs": 24800,
+      "active_installs": 24700,
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/firebase/extensions",
@@ -314,7 +314,7 @@
       "name": "Run Payments with Stripe",
       "publisher": "Stripe",
       "description": "Controls access to paid content by syncing your one-time and recurring payments with Firebase Authentication.",
-      "active_installs": 16400,
+      "active_installs": 16300,
       "verified": true,
       "deprecated": true,
       "repo": "https://github.com/stripe/stripe-firebase-extensions",
@@ -337,7 +337,30 @@
       },
       "stale": false,
       "hub_url": "https://extensions.dev/extensions/stripe/firestore-stripe-payments",
-      "kits": [],
+      "kits": [
+        {
+          "name": "firestore-stripe-payments-kit",
+          "version": "0.2.0",
+          "description": "Maintained fork of the archived 'Run Payments with Stripe' Firebase Extension, as a Firebase function kit: same Firestore schema, current firebase-functions, Node 24",
+          "date": "2026-12-09",
+          "keywords": [
+            "firebase",
+            "stripe",
+            "firestore",
+            "firebase-extensions",
+            "cloud-functions",
+            "payments",
+            "subscriptions",
+            "firestore-stripe-payments",
+            "function-kit",
+            "firebase-function-kit",
+            "stripe-api-version"
+          ],
+          "url": "https://www.npmjs.com/package/firestore-stripe-payments-kit",
+          "kind": "third_party",
+          "stage": "release"
+        }
+      ],
       "guides": [],
       "runtime": {
         "runtime": "nodejs14",
@@ -345,7 +368,7 @@
         "deprecation": "2024-01-30",
         "decommission": "2025-01-30"
       },
-      "exit": "none"
+      "exit": "third_party_kit"
     },
     {
       "ref": "firebase/delete-user-data",
@@ -438,7 +461,30 @@
       },
       "stale": false,
       "hub_url": "https://extensions.dev/extensions/invertase/firestore-stripe-payments",
-      "kits": [],
+      "kits": [
+        {
+          "name": "firestore-stripe-payments-kit",
+          "version": "0.2.0",
+          "description": "Maintained fork of the archived 'Run Payments with Stripe' Firebase Extension, as a Firebase function kit: same Firestore schema, current firebase-functions, Node 24",
+          "date": "2026-12-09",
+          "keywords": [
+            "firebase",
+            "stripe",
+            "firestore",
+            "firebase-extensions",
+            "cloud-functions",
+            "payments",
+            "subscriptions",
+            "firestore-stripe-payments",
+            "function-kit",
+            "firebase-function-kit",
+            "stripe-api-version"
+          ],
+          "url": "https://www.npmjs.com/package/firestore-stripe-payments-kit",
+          "kind": "third_party",
+          "stage": "release"
+        }
+      ],
       "guides": [],
       "runtime": {
         "runtime": "nodejs20",
@@ -446,7 +492,7 @@
         "deprecation": "2026-04-30",
         "decommission": "2026-10-30"
       },
-      "exit": "none"
+      "exit": "third_party_kit"
     },
     {
       "ref": "revenuecat/firestore-revenuecat-purchases",
@@ -455,7 +501,7 @@
       "name": "Enable In-App Purchases with RevenueCat",
       "publisher": "RevenueCat",
       "description": "Facilitates in-app purchases and subscriptions, controls access to premium content, and syncs purchase information to Firestore.",
-      "active_installs": 5700,
+      "active_installs": 5600,
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/RevenueCat/firestore-revenuecat-purchases",
@@ -531,12 +577,12 @@
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/firebase/extensions",
-      "version": "0.1.31",
+      "version": "0.1.32",
       "tags": [
         "ai"
       ],
-      "released": "2026-12-04",
-      "source": "https://github.com/firebase/extensions/tree/5e7319643e1bf16f1be85fc8795f909f407f47d2",
+      "released": "2026-12-07",
+      "source": "https://github.com/firebase/extensions/tree/9178ef732227948a14ce20ba94d6cf2a4d42c70b",
       "runtimes": [
         "nodejs22"
       ],
@@ -637,7 +683,28 @@
       },
       "stale": false,
       "hub_url": "https://extensions.dev/extensions/mailchimp/mailchimp-firebase-sync",
-      "kits": [],
+      "kits": [
+        {
+          "name": "mailchimp-firebase-sync-kit",
+          "version": "0.1.0",
+          "description": "Maintained replacement for the 'Manage Marketing with Mailchimp' Firebase Extension (mailchimp-firebase-sync), as a Firebase function kit: same settings and function names, firebase-functions 7, Node 24",
+          "date": "2026-12-09",
+          "keywords": [
+            "firebase",
+            "mailchimp",
+            "firestore",
+            "firebase-extensions",
+            "mailchimp-firebase-sync",
+            "cloud-functions",
+            "email-marketing",
+            "function-kit",
+            "firebase-function-kit"
+          ],
+          "url": "https://www.npmjs.com/package/mailchimp-firebase-sync-kit",
+          "kind": "third_party",
+          "stage": "release"
+        }
+      ],
       "guides": [],
       "runtime": {
         "runtime": "nodejs18",
@@ -645,7 +712,7 @@
         "deprecation": "2025-04-30",
         "decommission": "2025-10-30"
       },
-      "exit": "none"
+      "exit": "third_party_kit"
     },
     {
       "ref": "googlecloud/firestore-genai-chatbot",
@@ -740,7 +807,29 @@
       },
       "stale": false,
       "hub_url": "https://extensions.dev/extensions/twilio/send-message",
-      "kits": [],
+      "kits": [
+        {
+          "name": "twilio-send-message-kit",
+          "version": "0.1.0",
+          "description": "Maintained replacement for the 'Send Messages with Twilio' Firebase Extension (twilio/send-message), as a Firebase function kit: same settings and function names, firebase-functions 7, Node 24",
+          "date": "2026-12-09",
+          "keywords": [
+            "firebase",
+            "twilio",
+            "sms",
+            "whatsapp",
+            "firestore",
+            "firebase-extensions",
+            "send-message",
+            "cloud-functions",
+            "function-kit",
+            "firebase-function-kit"
+          ],
+          "url": "https://www.npmjs.com/package/twilio-send-message-kit",
+          "kind": "third_party",
+          "stage": "release"
+        }
+      ],
       "guides": [],
       "runtime": {
         "runtime": "nodejs18",
@@ -748,7 +837,7 @@
         "deprecation": "2025-04-30",
         "decommission": "2025-10-30"
       },
-      "exit": "none"
+      "exit": "third_party_kit"
     },
     {
       "ref": "firebase/firestore-counter",
@@ -859,7 +948,7 @@
       "name": "Auto Stop Services",
       "publisher": "Kurt Weston",
       "description": "Stops cost overruns by disabling Firebase services when a billing threshold has been reached.",
-      "active_installs": 1000,
+      "active_installs": 900,
       "verified": false,
       "deprecated": false,
       "repo": "https://github.com/deep-rock-development/auto-stop-firebase-ext",
@@ -938,46 +1027,6 @@
         "status": "supported",
         "deprecation": "2027-04-30",
         "decommission": "2027-10-31"
-      },
-      "exit": "none"
-    },
-    {
-      "ref": "elastic/firestore-elastic-app-search",
-      "publisher_id": "elastic",
-      "extension_id": "firestore-elastic-app-search",
-      "name": "Search with Elastic App Search",
-      "publisher": "Elastic",
-      "description": "Syncs documents from a Firestore collection to Elastic App Search to enable full-text search.",
-      "active_installs": 800,
-      "verified": true,
-      "deprecated": false,
-      "repo": "",
-      "version": "0.4.1",
-      "tags": [],
-      "released": "2021-10-07",
-      "source": "",
-      "runtimes": [
-        "nodejs14"
-      ],
-      "functions_api": [
-        "v1"
-      ],
-      "billing_required": true,
-      "license": "Apache-2.0",
-      "hub_kit": {
-        "status": "none",
-        "package": null,
-        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
-      },
-      "stale": false,
-      "hub_url": "https://extensions.dev/extensions/elastic/firestore-elastic-app-search",
-      "kits": [],
-      "guides": [],
-      "runtime": {
-        "runtime": "nodejs14",
-        "status": "decommissioned",
-        "deprecation": "2024-01-30",
-        "decommission": "2025-01-30"
       },
       "exit": "none"
     },
@@ -1086,6 +1135,46 @@
         "decommission": "2027-10-31"
       },
       "exit": "kit_preview"
+    },
+    {
+      "ref": "elastic/firestore-elastic-app-search",
+      "publisher_id": "elastic",
+      "extension_id": "firestore-elastic-app-search",
+      "name": "Search with Elastic App Search",
+      "publisher": "Elastic",
+      "description": "Syncs documents from a Firestore collection to Elastic App Search to enable full-text search.",
+      "active_installs": 700,
+      "verified": true,
+      "deprecated": false,
+      "repo": "",
+      "version": "0.4.1",
+      "tags": [],
+      "released": "2021-10-07",
+      "source": "",
+      "runtimes": [
+        "nodejs14"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/elastic/firestore-elastic-app-search",
+      "kits": [],
+      "guides": [],
+      "runtime": {
+        "runtime": "nodejs14",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
+      "exit": "none"
     },
     {
       "ref": "htsuruo/back-up-firestore-to-storage",
@@ -1215,12 +1304,12 @@
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/firebase/firestore-bundle-builder",
-      "version": "0.1.7",
+      "version": "0.1.8",
       "tags": [],
-      "released": "2026-12-01",
-      "source": "https://github.com/firebase/firestore-bundle-builder/tree/1034741815452eac2f675ba76fa8e63e984a235c",
+      "released": "2026-12-07",
+      "source": "https://github.com/firebase/firestore-bundle-builder/tree/bf4beefdddebf1a57219d4f69e57566afb1ee8af",
       "runtimes": [
-        "nodejs20"
+        "nodejs22"
       ],
       "functions_api": [
         "v1"
@@ -1256,10 +1345,10 @@
         }
       ],
       "runtime": {
-        "runtime": "nodejs20",
-        "status": "decommissioned",
-        "deprecation": "2026-04-30",
-        "decommission": "2026-10-30"
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
       },
       "exit": "kit_preview"
     },
@@ -1401,63 +1490,6 @@
         "decommission": "2027-10-31"
       },
       "exit": "none"
-    },
-    {
-      "ref": "googlecloud/speech-to-text",
-      "publisher_id": "googlecloud",
-      "extension_id": "speech-to-text",
-      "name": "Transcribe Speech to Text",
-      "publisher": "Google Cloud",
-      "description": "Transcribes audio files in Cloud Storage to .txt files using Cloud Speech To Text.",
-      "active_installs": 400,
-      "verified": true,
-      "deprecated": false,
-      "repo": "https://github.com/googlecloudplatform/firebase-extensions",
-      "version": "0.1.10",
-      "tags": [
-        "ai",
-        "speech-to-text",
-        "speech-transcription",
-        "google-ai"
-      ],
-      "released": "2026-12-03",
-      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/c3b399c4bd4c84b5806b9b544bb712cdd04ab1eb",
-      "runtimes": [
-        "nodejs22"
-      ],
-      "functions_api": [
-        "v1"
-      ],
-      "billing_required": false,
-      "license": "Apache-2.0",
-      "hub_kit": {
-        "status": "none",
-        "package": null,
-        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
-      },
-      "stale": false,
-      "hub_url": "https://extensions.dev/extensions/googlecloud/speech-to-text",
-      "kits": [
-        {
-          "name": "@firebase-function-kits/speech-to-text",
-          "version": "0.0.1",
-          "next": "0.0.2-rc.3",
-          "description": "Transcribe audio files in Cloud Storage to text using Cloud Speech-to-Text, as a deployable Firebase Function",
-          "date": "2026-09-08",
-          "keywords": [],
-          "url": "https://www.npmjs.com/package/@firebase-function-kits/speech-to-text",
-          "kind": "official",
-          "stage": "preview"
-        }
-      ],
-      "guides": [],
-      "runtime": {
-        "runtime": "nodejs22",
-        "status": "supported",
-        "deprecation": "2027-04-30",
-        "decommission": "2027-10-31"
-      },
-      "exit": "kit_preview"
     },
     {
       "ref": "invertase/image-processing-api",
@@ -1670,6 +1702,63 @@
         "decommission": "2025-01-30"
       },
       "exit": "none"
+    },
+    {
+      "ref": "googlecloud/speech-to-text",
+      "publisher_id": "googlecloud",
+      "extension_id": "speech-to-text",
+      "name": "Transcribe Speech to Text",
+      "publisher": "Google Cloud",
+      "description": "Transcribes audio files in Cloud Storage to .txt files using Cloud Speech To Text.",
+      "active_installs": 300,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/googlecloudplatform/firebase-extensions",
+      "version": "0.1.10",
+      "tags": [
+        "ai",
+        "speech-to-text",
+        "speech-transcription",
+        "google-ai"
+      ],
+      "released": "2026-12-03",
+      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/c3b399c4bd4c84b5806b9b544bb712cdd04ab1eb",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": false,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/googlecloud/speech-to-text",
+      "kits": [
+        {
+          "name": "@firebase-function-kits/speech-to-text",
+          "version": "0.0.1",
+          "next": "0.0.2-rc.3",
+          "description": "Transcribe audio files in Cloud Storage to text using Cloud Speech-to-Text, as a deployable Firebase Function",
+          "date": "2026-09-08",
+          "keywords": [],
+          "url": "https://www.npmjs.com/package/@firebase-function-kits/speech-to-text",
+          "kind": "official",
+          "stage": "preview"
+        }
+      ],
+      "guides": [],
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
+      "exit": "kit_preview"
     },
     {
       "ref": "googlecloud/text-to-speech",
@@ -2808,22 +2897,27 @@
       "exit": "none"
     },
     {
-      "ref": "stream/auth-activity-feeds",
-      "publisher_id": "stream",
-      "extension_id": "auth-activity-feeds",
-      "name": "Authenticate with Stream Feeds",
-      "publisher": "Stream",
-      "description": "Synchronizes Firebase Authentication users with Stream, and creates Stream Activity Feed authentication tokens.",
-      "active_installs": 90,
-      "verified": true,
+      "ref": "cloudflare/cloudflare-turnstile-app-check-provider",
+      "publisher_id": "cloudflare",
+      "extension_id": "cloudflare-turnstile-app-check-provider",
+      "name": "Cloudflare Turnstile App Check Provider",
+      "publisher": "Cloudflare",
+      "description": "The Cloudflare Turnstile App Check Provider for Firebase.",
+      "active_installs": 80,
+      "verified": false,
       "deprecated": false,
-      "repo": "https://github.com/GetStream/stream-firebase-extensions",
-      "version": "0.2.7",
-      "tags": [],
-      "released": "2026-05-29",
-      "source": "https://github.com/GetStream/stream-firebase-extensions/tree/6291ec1f5796fe93ab3ae66493dfc5da506847ad",
+      "repo": "https://github.com/cloudflare/turnstile-firebase-app-check-provider",
+      "version": "0.1.0",
+      "tags": [
+        "cloudflare",
+        "turnstile",
+        "appcheck",
+        "appcheck-provider"
+      ],
+      "released": "2024-07-10",
+      "source": "https://github.com/cloudflare/turnstile-firebase-app-check-provider/tree/d50a9855b424f8fc7d56626e77e3f4fbd3d81118",
       "runtimes": [
-        "nodejs20"
+        "nodejs18"
       ],
       "functions_api": [
         "v1"
@@ -2836,14 +2930,14 @@
         "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
       },
       "stale": false,
-      "hub_url": "https://extensions.dev/extensions/stream/auth-activity-feeds",
+      "hub_url": "https://extensions.dev/extensions/cloudflare/cloudflare-turnstile-app-check-provider",
       "kits": [],
       "guides": [],
       "runtime": {
-        "runtime": "nodejs20",
+        "runtime": "nodejs18",
         "status": "decommissioned",
-        "deprecation": "2026-04-30",
-        "decommission": "2026-10-30"
+        "deprecation": "2025-04-30",
+        "decommission": "2025-10-30"
       },
       "exit": "none"
     },
@@ -2981,27 +3075,22 @@
       "exit": "none"
     },
     {
-      "ref": "cloudflare/cloudflare-turnstile-app-check-provider",
-      "publisher_id": "cloudflare",
-      "extension_id": "cloudflare-turnstile-app-check-provider",
-      "name": "Cloudflare Turnstile App Check Provider",
-      "publisher": "Cloudflare",
-      "description": "The Cloudflare Turnstile App Check Provider for Firebase.",
-      "active_installs": 70,
-      "verified": false,
+      "ref": "stream/auth-activity-feeds",
+      "publisher_id": "stream",
+      "extension_id": "auth-activity-feeds",
+      "name": "Authenticate with Stream Feeds",
+      "publisher": "Stream",
+      "description": "Synchronizes Firebase Authentication users with Stream, and creates Stream Activity Feed authentication tokens.",
+      "active_installs": 80,
+      "verified": true,
       "deprecated": false,
-      "repo": "https://github.com/cloudflare/turnstile-firebase-app-check-provider",
-      "version": "0.1.0",
-      "tags": [
-        "cloudflare",
-        "turnstile",
-        "appcheck",
-        "appcheck-provider"
-      ],
-      "released": "2024-07-10",
-      "source": "https://github.com/cloudflare/turnstile-firebase-app-check-provider/tree/d50a9855b424f8fc7d56626e77e3f4fbd3d81118",
+      "repo": "https://github.com/GetStream/stream-firebase-extensions",
+      "version": "0.2.7",
+      "tags": [],
+      "released": "2026-05-29",
+      "source": "https://github.com/GetStream/stream-firebase-extensions/tree/6291ec1f5796fe93ab3ae66493dfc5da506847ad",
       "runtimes": [
-        "nodejs18"
+        "nodejs20"
       ],
       "functions_api": [
         "v1"
@@ -3014,14 +3103,14 @@
         "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
       },
       "stale": false,
-      "hub_url": "https://extensions.dev/extensions/cloudflare/cloudflare-turnstile-app-check-provider",
+      "hub_url": "https://extensions.dev/extensions/stream/auth-activity-feeds",
       "kits": [],
       "guides": [],
       "runtime": {
-        "runtime": "nodejs18",
+        "runtime": "nodejs20",
         "status": "decommissioned",
-        "deprecation": "2025-04-30",
-        "decommission": "2025-10-30"
+        "deprecation": "2026-04-30",
+        "decommission": "2026-10-30"
       },
       "exit": "none"
     },

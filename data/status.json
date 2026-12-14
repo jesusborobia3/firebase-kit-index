@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-07T17:28:06Z",
+  "generated": "2026-12-14T23:14:18Z",
   "ok": true,
   "errors": [],
   "extensions": 112,
   "by_exit": {
     "kit_preview": 12,
-    "none": 97,
-    "publisher_kit": 2,
-    "third_party_kit": 1
+    "none": 93,
+    "publisher_kit": 3,
+    "third_party_kit": 4
   },
-  "active_installs": 288330,
-  "active_installs_with_route": 241200,
+  "active_installs": 287330,
+  "active_installs_with_route": 268600,
   "by_runtime": {
-    "decommissioned": 78,
+    "decommissioned": 77,
     "no_functions": 8,
-    "supported": 26
+    "supported": 27
   },
-  "active_installs_on_decommissioned_runtime": 36760
+  "active_installs_on_decommissioned_runtime": 35960
 }

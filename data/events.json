@@ -1,5 +1,77 @@
 [
  {
+  "date": "2026-12-14",
+  "kind": "exit_changed",
+  "ref": "twilio/send-message",
+  "name": "Send Messages with Twilio",
+  "text": "Send Messages with Twilio: no replacement -> third-party kit.",
+  "url": "https://extensions.dev/extensions/twilio/send-message"
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "new_kit",
+  "ref": "twilio/send-message",
+  "name": "Send Messages with Twilio",
+  "text": "New kit for Send Messages with Twilio: twilio-send-message-kit 0.1.0 from a third party.",
+  "url": "https://www.npmjs.com/package/twilio-send-message-kit"
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "exit_changed",
+  "ref": "stripe/firestore-stripe-payments",
+  "name": "Run Payments with Stripe",
+  "text": "Run Payments with Stripe: no replacement -> third-party kit.",
+  "url": "https://extensions.dev/extensions/stripe/firestore-stripe-payments"
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "new_kit",
+  "ref": "stripe/firestore-stripe-payments",
+  "name": "Run Payments with Stripe",
+  "text": "New kit for Run Payments with Stripe: firestore-stripe-payments-kit 0.2.0 from a third party.",
+  "url": "https://www.npmjs.com/package/firestore-stripe-payments-kit"
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "new_kit",
+  "ref": "mailchimp/mailchimp-firebase-sync",
+  "name": "Manage Marketing with Mailchimp",
+  "text": "New kit for Manage Marketing with Mailchimp: mailchimp-firebase-sync-kit 0.1.0 from a third party.",
+  "url": "https://www.npmjs.com/package/mailchimp-firebase-sync-kit"
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "exit_changed",
+  "ref": "mailchimp/mailchimp-firebase-sync",
+  "name": "Manage Marketing with Mailchimp",
+  "text": "Manage Marketing with Mailchimp: no replacement -> third-party kit.",
+  "url": "https://extensions.dev/extensions/mailchimp/mailchimp-firebase-sync"
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "exit_changed",
+  "ref": "invertase/firestore-stripe-payments",
+  "name": "Run Payments with Stripe",
+  "text": "Run Payments with Stripe: no replacement -> third-party kit.",
+  "url": "https://extensions.dev/extensions/invertase/firestore-stripe-payments"
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "new_kit",
+  "ref": "invertase/firestore-stripe-payments",
+  "name": "Run Payments with Stripe",
+  "text": "New kit for Run Payments with Stripe: firestore-stripe-payments-kit 0.2.0 from a third party.",
+  "url": "https://www.npmjs.com/package/firestore-stripe-payments-kit"
+ },
+ {
+  "date": "2026-12-14",
+  "kind": "exit_changed",
+  "ref": "algolia/firestore-algolia-search",
+  "name": "Search Firestore with Algolia",
+  "text": "Search Firestore with Algolia: third-party kit -> publisher kit.",
+  "url": "https://extensions.dev/extensions/algolia/firestore-algolia-search"
+ },
+ {
   "date": "2026-12-02",
   "kind": "new_kit",
   "ref": "firebase/firestore-bigquery-export",
