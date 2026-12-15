@@ -4,6 +4,8 @@ import sys
 from datetime import date
 from pathlib import Path
 
+import pytest
+
 from fki import check
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -122,8 +124,15 @@ def test_after_shutdown_wording(tmp_path):
 
 
 def test_cli_runs_isolated_with_real_data(tmp_path):
-    project(tmp_path, {"bq": "firebase/firestore-bigquery-export@0.3.3",
-                       "pay": "stripe/firestore-stripe-payments@0.3.4"}, sub="web")
+    # Real data changes every week (Stripe Payments got a kit on 2026-12-14), so pick
+    # one extension with a publisher kit and one with no way out from the current index.
+    exts = json.loads((ROOT / "data" / "extensions.json").read_text())["extensions"]
+    kit = next((e for e in exts if e["exit"] == "publisher_kit"), None)
+    none = next((e for e in exts if e["exit"] == "none"), None)
+    if not kit or not none:
+        pytest.skip("the index no longer has both cases")
+    project(tmp_path, {"kit": f"{kit['ref']}@{kit['version']}",
+                       "none": f"{none['ref']}@{none['version']}"}, sub="web")
     out = tmp_path / "out.txt"
     env = {"GITHUB_OUTPUT": str(out), "PATH": "/usr/bin:/bin"}
     p = subprocess.run([sys.executable, "-I", str(ROOT / "fki" / "check.py"), str(tmp_path),
