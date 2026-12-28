@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T13:27:54Z",
+  "generated": "2026-12-28T14:45:52Z",
   "shutdown": "2027-03-31",
   "source": "https://extensions.dev/extensions",
   "runtime_calendar": {
@@ -60,14 +60,14 @@
       "publisher_kit": 3,
       "third_party_kit": 4
     },
-    "active_installs": 286620,
-    "active_installs_with_route": 268100,
+    "active_installs": 285410,
+    "active_installs_with_route": 267000,
     "by_runtime": {
       "decommissioned": 77,
       "no_functions": 8,
       "supported": 27
     },
-    "active_installs_on_decommissioned_runtime": 35950
+    "active_installs_on_decommissioned_runtime": 35840
   },
   "extensions": [
     {
@@ -77,7 +77,7 @@
       "name": "Stream Firestore to BigQuery",
       "publisher": "Firebase",
       "description": "Sends realtime, incremental updates from a specified Cloud Firestore collection to BigQuery.",
-      "active_installs": 104600,
+      "active_installs": 103900,
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/firebase/extensions",
@@ -182,7 +182,7 @@
       "name": "Search Firestore with Algolia",
       "publisher": "Algolia",
       "description": "Enables full text search of your Cloud Firestore data with Algolia.",
-      "active_installs": 36300,
+      "active_installs": 36200,
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/algolia/firestore-algolia-search",
@@ -314,7 +314,7 @@
       "name": "Run Payments with Stripe",
       "publisher": "Stripe",
       "description": "Controls access to paid content by syncing your one-time and recurring payments with Firebase Authentication.",
-      "active_installs": 16300,
+      "active_installs": 16200,
       "verified": true,
       "deprecated": true,
       "repo": "https://github.com/stripe/stripe-firebase-extensions",
@@ -340,9 +340,9 @@
       "kits": [
         {
           "name": "firestore-stripe-payments-kit",
-          "version": "0.2.0",
-          "description": "Maintained fork of the archived 'Run Payments with Stripe' Firebase Extension, as a Firebase function kit: same Firestore schema, current firebase-functions, Node 24",
-          "date": "2026-12-09",
+          "version": "0.3.0",
+          "description": "Replacement for the deprecated Firebase Stripe extension (Run Payments with Stripe, firestore-stripe-payments) as a Firebase function kit: maintained fork, same Firestore schema and function names, Node 24",
+          "date": "2026-12-23",
           "keywords": [
             "firebase",
             "stripe",
@@ -354,7 +354,17 @@
             "firestore-stripe-payments",
             "function-kit",
             "firebase-function-kit",
-            "stripe-api-version"
+            "stripe-api-version",
+            "firestore-stripe",
+            "firebase-stripe",
+            "stripe-extension",
+            "firebase-extension",
+            "firebase-extension-replacement",
+            "run-payments-with-stripe",
+            "invertase",
+            "stripe-firebase-extensions",
+            "firebase-functions",
+            "function-kits"
           ],
           "url": "https://www.npmjs.com/package/firestore-stripe-payments-kit",
           "kind": "third_party",
@@ -464,9 +474,9 @@
       "kits": [
         {
           "name": "firestore-stripe-payments-kit",
-          "version": "0.2.0",
-          "description": "Maintained fork of the archived 'Run Payments with Stripe' Firebase Extension, as a Firebase function kit: same Firestore schema, current firebase-functions, Node 24",
-          "date": "2026-12-09",
+          "version": "0.3.0",
+          "description": "Replacement for the deprecated Firebase Stripe extension (Run Payments with Stripe, firestore-stripe-payments) as a Firebase function kit: maintained fork, same Firestore schema and function names, Node 24",
+          "date": "2026-12-23",
           "keywords": [
             "firebase",
             "stripe",
@@ -478,7 +488,17 @@
             "firestore-stripe-payments",
             "function-kit",
             "firebase-function-kit",
-            "stripe-api-version"
+            "stripe-api-version",
+            "firestore-stripe",
+            "firebase-stripe",
+            "stripe-extension",
+            "firebase-extension",
+            "firebase-extension-replacement",
+            "run-payments-with-stripe",
+            "invertase",
+            "stripe-firebase-extensions",
+            "firebase-functions",
+            "function-kits"
           ],
           "url": "https://www.npmjs.com/package/firestore-stripe-payments-kit",
           "kind": "third_party",
@@ -627,7 +647,7 @@
       "name": "Search Firestore with Typesense",
       "publisher": "Typesense",
       "description": "Indexes data from Firestore into Typesense for full-text search",
-      "active_installs": 4400,
+      "active_installs": 4300,
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/typesense/firestore-typesense-search",
@@ -686,9 +706,9 @@
       "kits": [
         {
           "name": "mailchimp-firebase-sync-kit",
-          "version": "0.1.0",
+          "version": "0.2.0",
           "description": "Maintained replacement for the 'Manage Marketing with Mailchimp' Firebase Extension (mailchimp-firebase-sync), as a Firebase function kit: same settings and function names, firebase-functions 7, Node 24",
-          "date": "2026-12-09",
+          "date": "2026-12-23",
           "keywords": [
             "firebase",
             "mailchimp",
@@ -698,7 +718,13 @@
             "cloud-functions",
             "email-marketing",
             "function-kit",
-            "firebase-function-kit"
+            "firebase-function-kit",
+            "firebase-extension",
+            "firebase-extension-replacement",
+            "mailchimp-extension",
+            "manage-marketing-with-mailchimp",
+            "firebase-functions",
+            "function-kits"
           ],
           "url": "https://www.npmjs.com/package/mailchimp-firebase-sync-kit",
           "kind": "third_party",
@@ -721,7 +747,7 @@
       "name": "Build Chatbot with the Gemini API",
       "publisher": "Google Cloud",
       "description": "Deploys customizable chatbots using Gemini models and Firestore.",
-      "active_installs": 3100,
+      "active_installs": 3000,
       "verified": true,
       "deprecated": false,
       "repo": "https://github.com/googlecloudplatform/firebase-extensions",
@@ -810,9 +836,9 @@
       "kits": [
         {
           "name": "twilio-send-message-kit",
-          "version": "0.1.0",
-          "description": "Maintained replacement for the 'Send Messages with Twilio' Firebase Extension (twilio/send-message), as a Firebase function kit: same settings and function names, firebase-functions 7, Node 24",
-          "date": "2026-12-09",
+          "version": "0.2.0",
+          "description": "Replacement for the archived Firebase Twilio extension (Send Messages with Twilio, twilio/send-message) as a Firebase function kit: same settings and function names, firebase-functions 7, Node 24",
+          "date": "2026-12-23",
           "keywords": [
             "firebase",
             "twilio",
@@ -823,7 +849,16 @@
             "send-message",
             "cloud-functions",
             "function-kit",
-            "firebase-function-kit"
+            "firebase-function-kit",
+            "firebase-twilio",
+            "twilio-extension",
+            "firebase-extension",
+            "firebase-extension-replacement",
+            "send-messages-with-twilio",
+            "twilio-firebase-extensions",
+            "firestore-twilio",
+            "function-kits",
+            "firebase-functions"
           ],
           "url": "https://www.npmjs.com/package/twilio-send-message-kit",
           "kind": "third_party",
@@ -1975,60 +2010,6 @@
       "exit": "none"
     },
     {
-      "ref": "googlecloud/bigquery-firestore-export",
-      "publisher_id": "googlecloud",
-      "extension_id": "bigquery-firestore-export",
-      "name": "Export BigQuery to Firestore",
-      "publisher": "Google Cloud",
-      "description": "Schedules BigQuery queries and exports the results to Firestore.",
-      "active_installs": 200,
-      "verified": true,
-      "deprecated": false,
-      "repo": "https://github.com/googlecloudplatform/firebase-extensions",
-      "version": "0.2.3",
-      "tags": [
-        "utilities"
-      ],
-      "released": "2026-12-04",
-      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/0bfe11815204a9ba5c32c7785679d322ca9894f8",
-      "runtimes": [
-        "nodejs22"
-      ],
-      "functions_api": [
-        "v1"
-      ],
-      "billing_required": true,
-      "license": "Apache-2.0",
-      "hub_kit": {
-        "status": "none",
-        "package": null,
-        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
-      },
-      "stale": false,
-      "hub_url": "https://extensions.dev/extensions/googlecloud/bigquery-firestore-export",
-      "kits": [
-        {
-          "name": "@firebase-function-kits/bigquery-firestore-export",
-          "version": "0.0.1",
-          "next": "0.0.2-rc.5",
-          "description": "Reverse-sync rows from BigQuery into Firestore",
-          "date": "2026-09-13",
-          "keywords": [],
-          "url": "https://www.npmjs.com/package/@firebase-function-kits/bigquery-firestore-export",
-          "kind": "official",
-          "stage": "preview"
-        }
-      ],
-      "guides": [],
-      "runtime": {
-        "runtime": "nodejs22",
-        "status": "supported",
-        "deprecation": "2027-04-30",
-        "decommission": "2027-10-31"
-      },
-      "exit": "kit_preview"
-    },
-    {
       "ref": "nickschaefer/storage-generate-thumbnails",
       "publisher_id": "nickschaefer",
       "extension_id": "storage-generate-thumbnails",
@@ -2348,6 +2329,60 @@
         "decommission": "2025-10-30"
       },
       "exit": "none"
+    },
+    {
+      "ref": "googlecloud/bigquery-firestore-export",
+      "publisher_id": "googlecloud",
+      "extension_id": "bigquery-firestore-export",
+      "name": "Export BigQuery to Firestore",
+      "publisher": "Google Cloud",
+      "description": "Schedules BigQuery queries and exports the results to Firestore.",
+      "active_installs": 100,
+      "verified": true,
+      "deprecated": false,
+      "repo": "https://github.com/googlecloudplatform/firebase-extensions",
+      "version": "0.2.3",
+      "tags": [
+        "utilities"
+      ],
+      "released": "2026-12-04",
+      "source": "https://github.com/googlecloudplatform/firebase-extensions/tree/0bfe11815204a9ba5c32c7785679d322ca9894f8",
+      "runtimes": [
+        "nodejs22"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/googlecloud/bigquery-firestore-export",
+      "kits": [
+        {
+          "name": "@firebase-function-kits/bigquery-firestore-export",
+          "version": "0.0.1",
+          "next": "0.0.2-rc.5",
+          "description": "Reverse-sync rows from BigQuery into Firestore",
+          "date": "2026-09-13",
+          "keywords": [],
+          "url": "https://www.npmjs.com/package/@firebase-function-kits/bigquery-firestore-export",
+          "kind": "official",
+          "stage": "preview"
+        }
+      ],
+      "guides": [],
+      "runtime": {
+        "runtime": "nodejs22",
+        "status": "supported",
+        "deprecation": "2027-04-30",
+        "decommission": "2027-10-31"
+      },
+      "exit": "kit_preview"
     },
     {
       "ref": "googlecloud/firestore-incremental-capture",
@@ -3275,46 +3310,6 @@
       "exit": "none"
     },
     {
-      "ref": "snap/snapchat-login",
-      "publisher_id": "snap",
-      "extension_id": "snapchat-login",
-      "name": "Authenticate with Snap Login Kit",
-      "publisher": "Snap",
-      "description": "Signs in using Snapchat as the identity provider.",
-      "active_installs": 40,
-      "verified": true,
-      "deprecated": false,
-      "repo": "",
-      "version": "0.1.0",
-      "tags": [],
-      "released": "2022-05-10",
-      "source": "",
-      "runtimes": [
-        "nodejs12"
-      ],
-      "functions_api": [
-        "v1"
-      ],
-      "billing_required": true,
-      "license": "Apache-2.0",
-      "hub_kit": {
-        "status": "none",
-        "package": null,
-        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
-      },
-      "stale": false,
-      "hub_url": "https://extensions.dev/extensions/snap/snapchat-login",
-      "kits": [],
-      "guides": [],
-      "runtime": {
-        "runtime": "nodejs12",
-        "status": "decommissioned",
-        "deprecation": "2024-01-30",
-        "decommission": "2025-01-30"
-      },
-      "exit": "none"
-    },
-    {
       "ref": "stream/firestore-activity-feeds",
       "publisher_id": "stream",
       "extension_id": "firestore-activity-feeds",
@@ -3473,6 +3468,46 @@
       "guides": [],
       "runtime": {
         "runtime": "nodejs16",
+        "status": "decommissioned",
+        "deprecation": "2024-01-30",
+        "decommission": "2025-01-30"
+      },
+      "exit": "none"
+    },
+    {
+      "ref": "snap/snapchat-login",
+      "publisher_id": "snap",
+      "extension_id": "snapchat-login",
+      "name": "Authenticate with Snap Login Kit",
+      "publisher": "Snap",
+      "description": "Signs in using Snapchat as the identity provider.",
+      "active_installs": 30,
+      "verified": true,
+      "deprecated": false,
+      "repo": "",
+      "version": "0.1.0",
+      "tags": [],
+      "released": "2022-05-10",
+      "source": "",
+      "runtimes": [
+        "nodejs12"
+      ],
+      "functions_api": [
+        "v1"
+      ],
+      "billing_required": true,
+      "license": "Apache-2.0",
+      "hub_kit": {
+        "status": "none",
+        "package": null,
+        "text": "No publisher authored function kit replacement for this extension is available. If you want to be able to update this extension after the shutdown on March 31st we recommend you follow our guide for forking the extension and maintaining it yourself as a function kit ."
+      },
+      "stale": false,
+      "hub_url": "https://extensions.dev/extensions/snap/snapchat-login",
+      "kits": [],
+      "guides": [],
+      "runtime": {
+        "runtime": "nodejs12",
         "status": "decommissioned",
         "deprecation": "2024-01-30",
         "decommission": "2025-01-30"
