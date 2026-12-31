@@ -183,6 +183,7 @@ create or update functions on it, so the extension can't be redeployed as it is.
 <p class="muted">Not affiliated with Google or Firebase. Code MIT, data CC0. Know a replacement that is missing?
 <a href="{REPO}/issues">Open an issue</a> or a PR to <code>data/guides.json</code>. Built {escape(today.isoformat())}.</p>
 <script>{JS.replace("SHUTDOWN", SHUTDOWN)}</script>
+<script data-goatcounter="https://jesusbs14.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>
 """
 
